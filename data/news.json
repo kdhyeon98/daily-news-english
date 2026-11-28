@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-11-28T08:56:32.126172+00:00",
+  "updated_at": "2026-11-28T22:54:40.338369+00:00",
   "articles": [
+    {
+      "id": "7642d2da0cab337b",
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+      "published": "Sat, 28 Nov 2026 18:01:05 GMT"
+    },
+    {
+      "id": "f4acbbbda738b3bd",
+      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+      "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+      "published": "Sat, 28 Nov 2026 16:53:20 GMT"
+    },
+    {
+      "id": "f3d70f2740f257b6",
+      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+      "published": "Sat, 28 Nov 2026 10:34:58 GMT"
+    },
+    {
+      "id": "3953d8b93f75f499",
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+      "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+      "published": "Sat, 28 Nov 2026 11:35:34 GMT"
+    },
+    {
+      "id": "7479e0f80cfc2f0e",
+      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+      "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
+      "published": "Sat, 28 Nov 2026 14:10:01 GMT"
+    },
+    {
+      "id": "43587a9eefb34108",
+      "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
+      "summary": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter.",
+      "published": "Sat, 28 Nov 2026 07:31:14 GMT"
+    },
     {
       "id": "65e067513a05324a",
       "title": "Spanish PM and rivals rally supporters in final pitch for votes",
@@ -9,15 +63,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
       "summary": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\".",
       "published": "Fri, 27 Nov 2026 21:55:53 GMT"
-    },
-    {
-      "id": "58b7ceb1a51005c1",
-      "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
-      "summary": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government.",
-      "published": "Sat, 28 Nov 2026 04:13:45 GMT"
     },
     {
       "id": "0b2a52c951b978bc",
@@ -38,13 +83,13 @@
       "published": "Sat, 28 Nov 2026 00:56:55 GMT"
     },
     {
-      "id": "43587a9eefb34108",
-      "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
+      "id": "58b7ceb1a51005c1",
+      "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
-      "summary": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter.",
-      "published": "Sat, 28 Nov 2026 07:31:14 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
+      "summary": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government.",
+      "published": "Sat, 28 Nov 2026 04:13:45 GMT"
     },
     {
       "id": "2eccc11da40e85e3",
@@ -54,6 +99,15 @@
       "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
       "summary": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
       "published": "Fri, 27 Nov 2026 18:00:40 GMT"
+    },
+    {
+      "id": "8a5b657587cfb281",
+      "title": "Two American Airlines planes clip wings before takeoff at Reagan airport",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo?at_medium=RSS&at_campaign=rss",
+      "summary": "No injuries were reported, and the FAA plans to investigate the incident, which occurred during taxiing.",
+      "published": "Sat, 28 Nov 2026 01:31:28 GMT"
     },
     {
       "id": "5813550398040e4f",
@@ -90,24 +144,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cw074p95ye5do?at_medium=RSS&at_campaign=rss",
       "summary": "More than 100 countries have outlawed marital rape, but a large part of South Asia has not.",
       "published": "Fri, 27 Nov 2026 08:13:43 GMT"
-    },
-    {
-      "id": "c8eeaea13d408f69",
-      "title": "Italy's former police chief rejected mafia inquiry allegations before death",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c69q8yjj1v0po?at_medium=RSS&at_campaign=rss",
-      "summary": "The contents of an eight-page letter by Gianni De Gennaro have been revealed days after his body was found at his Tuscany home.",
-      "published": "Fri, 27 Nov 2026 07:28:10 GMT"
-    },
-    {
-      "id": "e056cc8e97bf4372",
-      "title": "Rare turtles found inside baggage at Amsterdam airport",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1380q3vgo?at_medium=RSS&at_campaign=rss",
-      "summary": "The endangered reptiles were bound with duct tape to prevent them moving, officials say.",
-      "published": "Fri, 27 Nov 2026 13:38:07 GMT"
     },
     {
       "id": "517112579bf8b7c1",
@@ -174,12 +210,12 @@
     },
     {
       "id": "776f6dea0328e2d7",
-      "title": "A clinic is reassessing people with ADHD and autism diagnoses - but critics fear it could deepen stigma",
+      "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
       "source": "BBC",
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
       "summary": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
-      "published": "Sat, 28 Nov 2026 00:05:17 GMT"
+      "published": "Sat, 28 Nov 2026 16:18:58 GMT"
     },
     {
       "id": "d78f8d306811d4ce",
@@ -192,7 +228,7 @@
     },
     {
       "id": "5ebdf7f6465550fb",
-      "title": "Nigeria's 'ultimate hard man' who become an online meme",
+      "title": "Nigeria's acting legend who was loved across Africa and beyond",
       "source": "BBC",
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss",
@@ -551,6 +587,15 @@
       "published": "Thu, 08 Oct 2026 23:09:56 GMT"
     },
     {
+      "id": "4e174352078e4339",
+      "title": "Being scammed is 'such a challenge to overcome'",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2n8px3rko?at_medium=RSS&at_campaign=rss",
+      "summary": "Ollie Griggs says he was scammed two years ago when someone phoned him pretending to be from a bank.",
+      "published": "Sat, 28 Nov 2026 15:05:00 GMT"
+    },
+    {
       "id": "b76bc7fc35228203",
       "title": "Butcher blames costs for closure after 127 years",
       "source": "BBC",
@@ -585,15 +630,6 @@
       "url": "https://www.bbc.co.uk/news/videos/ckg5r02mqp4no?at_medium=RSS&at_campaign=rss",
       "summary": "We ask people in the UK's second biggest how much they pay for their homes.",
       "published": "Fri, 27 Nov 2026 06:11:32 GMT"
-    },
-    {
-      "id": "0132d665950843b9",
-      "title": "The food bank helping pet owners with rising bills",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/c623jgz7zmg8o?at_medium=RSS&at_campaign=rss",
-      "summary": "RSPCA hands out food, vet vouchers, cat litter and toys to pet owners struggling with bills.",
-      "published": "Fri, 27 Nov 2026 06:11:13 GMT"
     },
     {
       "id": "27179cdad45769a7",
@@ -641,22 +677,22 @@
       "published": "Tue, 30 Jun 2026 23:05:19 GMT"
     },
     {
-      "id": "bc108d345915abe2",
-      "title": "What we know about Trump's Thanksgiving tariffs",
+      "id": "44dd812133c98e9a",
+      "title": "Christmas market 'absolutely vital' for businesses",
       "source": "BBC",
       "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/videos/c3x29v11ed1xo?at_medium=RSS&at_campaign=rss",
-      "summary": "Donald Trump is targeting China, the European Union and 12 other jurisdictions in a new round of tariffs.",
-      "published": "Wed, 25 Nov 2026 19:38:05 GMT"
+      "url": "https://www.bbc.co.uk/news/videos/cx1l0evzj54qo?at_medium=RSS&at_campaign=rss",
+      "summary": "The Truro market began on 21 November.",
+      "published": "Sat, 28 Nov 2026 12:09:09 GMT"
     },
     {
-      "id": "c6bd6b20c1c71520",
-      "title": "Scots react to news of rising energy prices",
+      "id": "f9a2812c692bc3d1",
+      "title": "Poundland closure 'big loss' for former mining town",
       "source": "BBC",
       "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/videos/cmqlq07d71yko?at_medium=RSS&at_campaign=rss",
-      "summary": "Scots describe how an increase in energy bills will affect them.",
-      "published": "Wed, 25 Nov 2026 16:56:47 GMT"
+      "url": "https://www.bbc.co.uk/news/videos/ckvg20jj2r1po?at_medium=RSS&at_campaign=rss",
+      "summary": "Shoppers and staff reflect on the possible closure of the Poundland store in Camborne.",
+      "published": "Sat, 28 Nov 2026 12:07:08 GMT"
     },
     {
       "id": "6811ba22810e73a4",
@@ -665,7 +701,7 @@
       "topic": "Technology",
       "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
       "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
-      "published": "Sat, 28 Nov 2026 08:41:54 GMT"
+      "published": "Sat, 28 Nov 2026 16:01:09 GMT"
     },
     {
       "id": "bb0be17c4eefba01",
@@ -729,15 +765,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c9gkld2l38y6o?at_medium=RSS&at_campaign=rss",
       "summary": "Meta wants Muse to do for AI what WhatsApp did for messaging - here's what the BBC's technology editor found when she used it.",
       "published": "Tue, 24 Nov 2026 09:33:00 GMT"
-    },
-    {
-      "id": "66403463587777bc",
-      "title": "US to blacklist Asian AI firm Megaspeed after Nvidia scandal",
-      "source": "BBC",
-      "topic": "Technology",
-      "url": "https://www.bbc.co.uk/news/articles/cv98xpg5dg5zo?at_medium=RSS&at_campaign=rss",
-      "summary": "Megaspeed has been accused of funneling AI chips to China after a former executive's affair with Jensen Huang became public.",
-      "published": "Mon, 23 Nov 2026 23:16:08 GMT"
     },
     {
       "id": "3d8f05f75b9061b9",
@@ -812,6 +839,33 @@
       "published": "Sat, 10 Oct 2026 01:00:00 GMT"
     },
     {
+      "id": "ba4b048866b0a864",
+      "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
+      "summary": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
+      "published": "Sat, 28 Nov 2026 21:24:22 GMT"
+    },
+    {
+      "id": "9f74dc15fd75ee20",
+      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+      "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+      "published": "Sat, 28 Nov 2026 19:54:16 GMT"
+    },
+    {
+      "id": "e977f372b81bc670",
+      "title": "'Companies shouldn't need a child to tell them they're wrong' says girl on plastic toys in magazines",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/c9p83xpeegz8o?at_medium=RSS&at_campaign=rss",
+      "summary": "Skye Neville was just 10 when she started campaigning against single-use plastic in comics.",
+      "published": "Sat, 28 Nov 2026 17:30:49 GMT"
+    },
+    {
       "id": "a38c1440c2b10cd0",
       "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
       "source": "BBC",
@@ -846,60 +900,6 @@
       "url": "https://www.bbc.co.uk/news/videos/cmx29qd8ew4xo?at_medium=RSS&at_campaign=rss",
       "summary": "Macy's postpones its 100th annual Thanksgiving Day Parade in New York because of severe weather.",
       "published": "Fri, 27 Nov 2026 15:27:00 GMT"
-    },
-    {
-      "id": "a5556aea40d460a3",
-      "title": "Floating nature islands installed in parks as Glasgow Games legacy",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/cwe9kxdm1k4lo?at_medium=RSS&at_campaign=rss",
-      "summary": "The islands, being planted in five Glasgow parks, are designed to encourage wildlife and help clean the water.",
-      "published": "Fri, 27 Nov 2026 06:19:13 GMT"
-    },
-    {
-      "id": "a067c0da2f1d9669",
-      "title": "Major Thanksgiving storm brings flooding, flight delays across US",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/ckm2mz3prq77o?at_medium=RSS&at_campaign=rss",
-      "summary": "Almost one million customers in the US had no power on Thursday evening as storms descended on both US coasts, bringing wind gusts, heavy rain and flooding.",
-      "published": "Fri, 27 Nov 2026 05:15:26 GMT"
-    },
-    {
-      "id": "795c7e877b7dc8e4",
-      "title": "Watch: Truck hangs in the balance after losing control in wet conditions",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/videos/cq9vwdjp7kw3o?at_medium=RSS&at_campaign=rss",
-      "summary": "A semi-truck carrying mail was left straddling an off-ramp and an overpass in Toledo, Ohio on Thanksgiving Day during severe weather in the US.",
-      "published": "Fri, 27 Nov 2026 04:43:49 GMT"
-    },
-    {
-      "id": "56e060825ff9cd09",
-      "title": "Inside the control room feeding your weather app",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/weather/videos/c6y0xq8y757ko?at_medium=RSS&at_campaign=rss",
-      "summary": "BBC Weather's Matt Taylor takes us on a tour of the Met Office control room.",
-      "published": "Fri, 27 Nov 2026 00:09:30 GMT"
-    },
-    {
-      "id": "85a2dcdf151ac842",
-      "title": "Watch: Man and dog narrowly escape powerful king tide in Oregon",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/videos/cm4gnje836x2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Both the man and his dog escaped unharmed, the police department says.",
-      "published": "Thu, 26 Nov 2026 21:51:16 GMT"
-    },
-    {
-      "id": "a61b694cddafa7ab",
-      "title": "Second court defeat for Trump's deep-sea mining ambitions",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/c6y4jyx2m172o?at_medium=RSS&at_campaign=rss",
-      "summary": "Second judge rules against Trump administration's plans to lease areas of ocean floor and survey for mining.",
-      "published": "Thu, 26 Nov 2026 18:22:28 GMT"
     }
   ],
   "audio_lessons": {
@@ -924,11 +924,11 @@
       "title": "BBC News",
       "description": "실제 뉴스 앵커의 5분 뉴스 보도",
       "feed_url": "https://podcast.voice.api.bbci.co.uk/rss/audio/p002vsmz?api_key=JqAy8fGqi8lpxLsr3WaGxyG31AZ5URMr",
-      "episode_title": "28/11/2026 08:01 GMT",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vdw4730w1.mp3",
+      "episode_title": "28/11/2026 22:01 GMT",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vdw474q9v.mp3",
       "transcript_url": "",
-      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl02zx40gf",
-      "published": "Sat, 28 Nov 2026 08:06:00 GMT",
+      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl02zx5px7",
+      "published": "Sat, 28 Nov 2026 22:06:00 GMT",
       "duration": "300",
       "audio_available": true,
       "transcript_available": false
