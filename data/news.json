@@ -1,14 +1,50 @@
 {
-  "updated_at": "2026-11-28T22:54:40.338369+00:00",
+  "updated_at": "2026-11-29T08:55:30.697870+00:00",
   "articles": [
     {
-      "id": "7642d2da0cab337b",
-      "title": "Argentina's bid to stop Falklands oil drilling rejected",
+      "id": "b3db4424cbd388a4",
+      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-      "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-      "published": "Sat, 28 Nov 2026 18:01:05 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+      "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
+      "published": "Sun, 29 Nov 2026 07:19:21 GMT"
+    },
+    {
+      "id": "3e3eb4501096b622",
+      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+      "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+      "published": "Sat, 28 Nov 2026 23:14:55 GMT"
+    },
+    {
+      "id": "74fa12b82a96aadd",
+      "title": "Spaniards vote in general election with PM Sanchez in tight race",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+      "summary": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws.",
+      "published": "Sun, 29 Nov 2026 08:04:28 GMT"
+    },
+    {
+      "id": "67d2b7ab9c5749dc",
+      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+      "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
+      "published": "Sun, 29 Nov 2026 02:17:31 GMT"
+    },
+    {
+      "id": "8707fbef11199b0b",
+      "title": "Google halts 'illegal construction' of Belgian AI data centre",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+      "summary": "The legal row comes as global backlash against data centres grows over environmental concerns.",
+      "published": "Sun, 29 Nov 2026 02:28:05 GMT"
     },
     {
       "id": "f4acbbbda738b3bd",
@@ -20,6 +56,24 @@
       "published": "Sat, 28 Nov 2026 16:53:20 GMT"
     },
     {
+      "id": "9f74dc15fd75ee20",
+      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+      "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+      "published": "Sat, 28 Nov 2026 19:54:16 GMT"
+    },
+    {
+      "id": "7642d2da0cab337b",
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+      "published": "Sat, 28 Nov 2026 18:01:05 GMT"
+    },
+    {
       "id": "f3d70f2740f257b6",
       "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
       "source": "BBC",
@@ -27,6 +81,15 @@
       "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
       "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
       "published": "Sat, 28 Nov 2026 10:34:58 GMT"
+    },
+    {
+      "id": "4b58b1108ce0ef72",
+      "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
+      "summary": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.",
+      "published": "Sat, 28 Nov 2026 20:57:51 GMT"
     },
     {
       "id": "3953d8b93f75f499",
@@ -56,94 +119,13 @@
       "published": "Sat, 28 Nov 2026 07:31:14 GMT"
     },
     {
-      "id": "65e067513a05324a",
-      "title": "Spanish PM and rivals rally supporters in final pitch for votes",
+      "id": "d65d3fd3e4555177",
+      "title": "Watch: Flight aborts landing at LAX due to earthquake",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-      "summary": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\".",
-      "published": "Fri, 27 Nov 2026 21:55:53 GMT"
-    },
-    {
-      "id": "0b2a52c951b978bc",
-      "title": "Eight killed in Peruvian military helicopter crash",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
-      "summary": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
-      "published": "Sat, 28 Nov 2026 04:19:16 GMT"
-    },
-    {
-      "id": "6ccc7c31dee7390a",
-      "title": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Canadian man, who pleaded guilty to 14 counts of aiding and abetting suicide earlier this year, said he was remorseful for his actions.",
-      "published": "Sat, 28 Nov 2026 00:56:55 GMT"
-    },
-    {
-      "id": "58b7ceb1a51005c1",
-      "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
-      "summary": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government.",
-      "published": "Sat, 28 Nov 2026 04:13:45 GMT"
-    },
-    {
-      "id": "2eccc11da40e85e3",
-      "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
-      "published": "Fri, 27 Nov 2026 18:00:40 GMT"
-    },
-    {
-      "id": "8a5b657587cfb281",
-      "title": "Two American Airlines planes clip wings before takeoff at Reagan airport",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo?at_medium=RSS&at_campaign=rss",
-      "summary": "No injuries were reported, and the FAA plans to investigate the incident, which occurred during taxiing.",
-      "published": "Sat, 28 Nov 2026 01:31:28 GMT"
-    },
-    {
-      "id": "5813550398040e4f",
-      "title": "'We couldn't give up that easily': Marching bands scramble to cover costs after Thanksgiving parade rearranged",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Stormy weather in New York City prompted organisers to push back the Macy's parade by two days - leaving some musicians stuck.",
-      "published": "Fri, 27 Nov 2026 20:06:31 GMT"
-    },
-    {
-      "id": "5ef4be14e1a178df",
-      "title": "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss",
-      "summary": "The law faced legal challenges from a range of groups, including female Muslim, Sikh and Catholic teachers, who argued it violated their fundamental rights.",
-      "published": "Fri, 27 Nov 2026 16:53:46 GMT"
-    },
-    {
-      "id": "60bd6b1a9655a231",
-      "title": "Kenyan doomsday cult leader convicted over further 123 deaths",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&at_campaign=rss",
-      "summary": "Paul Mackenzie is found guilty of killing his followers, weeks after being jailed for the mass murder of children.",
-      "published": "Fri, 27 Nov 2026 17:19:31 GMT"
-    },
-    {
-      "id": "1c0565d52f665d4b",
-      "title": "Millions of wives in South Asia unprotected from marital rape - study",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cw074p95ye5do?at_medium=RSS&at_campaign=rss",
-      "summary": "More than 100 countries have outlawed marital rape, but a large part of South Asia has not.",
-      "published": "Fri, 27 Nov 2026 08:13:43 GMT"
+      "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
+      "published": "Sun, 29 Nov 2026 00:15:37 GMT"
     },
     {
       "id": "517112579bf8b7c1",
@@ -162,33 +144,6 @@
       "url": "https://www.bbc.co.uk/news/videos/cm9w9y8947xqo?at_medium=RSS&at_campaign=rss",
       "summary": "Europe correspondent Nick Beake speaks to one couple kept apart by high rents in Valencia.",
       "published": "Fri, 27 Nov 2026 06:09:31 GMT"
-    },
-    {
-      "id": "84c0a249884bc4ed",
-      "title": "Zelensky questions 'strange' Trump-Putin friendship in BBC interview",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/videos/cm9309nwk7x9o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Ukrainian president tells the BBC that Russia's Vladimir Putin should not be treated as a friend.",
-      "published": "Thu, 26 Nov 2026 22:06:20 GMT"
-    },
-    {
-      "id": "e4297a5a2ecfdc50",
-      "title": "Watch: BBC confronts German man suspected of supplying migrant gangs with small boats",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/videos/cvglrz5yr79go?at_medium=RSS&at_campaign=rss",
-      "summary": "Marvin Reuter is contesting extradition to France, where he could face smuggling, criminal conspiracy and involuntary manslaughter charges.",
-      "published": "Thu, 26 Nov 2026 05:00:27 GMT"
-    },
-    {
-      "id": "531caf503c7fef54",
-      "title": "Watch: Roofs torn off and streets under water as severe weather hits US",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/videos/cq808d704m22o?at_medium=RSS&at_campaign=rss",
-      "summary": "Hundreds of thousands have been affected by storms in the country as the Thanksgiving holiday weekend begins.",
-      "published": "Thu, 26 Nov 2026 19:26:16 GMT"
     },
     {
       "id": "1eab93bf7e54c93e",
@@ -587,6 +542,42 @@
       "published": "Thu, 08 Oct 2026 23:09:56 GMT"
     },
     {
+      "id": "c25df519a7eb9801",
+      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+      "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+      "published": "Sun, 29 Nov 2026 08:54:20 GMT"
+    },
+    {
+      "id": "8d18e84e714c958d",
+      "title": "Independent shops pin hopes on Christmas events",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/ckregvpv2de5o?at_medium=RSS&at_campaign=rss",
+      "summary": "Some traders in uphill Lincoln expect people to shop closer to Christmas due to financial pressures.",
+      "published": "Sun, 29 Nov 2026 07:36:49 GMT"
+    },
+    {
+      "id": "21777efac7c510ea",
+      "title": "How to cut the cost of Christmas, from dinners to days out",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cqn70d8n50jxo?at_medium=RSS&at_campaign=rss",
+      "summary": "Three content creators from the West Midlands who post about budgeting online share their top tips.",
+      "published": "Sun, 29 Nov 2026 07:08:06 GMT"
+    },
+    {
+      "id": "56b9dc6fdc2429a3",
+      "title": "What do people think of Translink's off-peak discount ending?",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/videos/cqly4vxekgpdo?at_medium=RSS&at_campaign=rss",
+      "summary": "There will no longer be a 25% discount on fares after 09:30 due to financial pressures, Translink says.",
+      "published": "Sun, 29 Nov 2026 06:50:21 GMT"
+    },
+    {
       "id": "4e174352078e4339",
       "title": "Being scammed is 'such a challenge to overcome'",
       "source": "BBC",
@@ -594,42 +585,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c6vg2n8px3rko?at_medium=RSS&at_campaign=rss",
       "summary": "Ollie Griggs says he was scammed two years ago when someone phoned him pretending to be from a bank.",
       "published": "Sat, 28 Nov 2026 15:05:00 GMT"
-    },
-    {
-      "id": "b76bc7fc35228203",
-      "title": "Butcher blames costs for closure after 127 years",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cqe9k3m9mvexo?at_medium=RSS&at_campaign=rss",
-      "summary": "Bennett Butchers in Spalding says rises in National Insurance and energy have made it \"unviable\".",
-      "published": "Sat, 28 Nov 2026 07:18:47 GMT"
-    },
-    {
-      "id": "79656fdd26d2e6ca",
-      "title": "Will new energy fixes cost more in January?",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/videos/cwjd7y4jk581o?at_medium=RSS&at_campaign=rss",
-      "summary": "Energy bills will soar by 26% for millions of households in January after a surge in gas prices sparked by the Iran war.",
-      "published": "Fri, 27 Nov 2026 16:05:32 GMT"
-    },
-    {
-      "id": "a0408bf03b3e3651",
-      "title": "'We're scared to turn our heating on'",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/videos/c6jd7yj4ve9xo?at_medium=RSS&at_campaign=rss",
-      "summary": "Energy bills will soar by 26% for millions of households in January after a surge in gas prices sparked by the Iran war.",
-      "published": "Fri, 27 Nov 2026 08:47:00 GMT"
-    },
-    {
-      "id": "82f8f2258d3c12d7",
-      "title": "How much is your rent in Birmingham?",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/videos/ckg5r02mqp4no?at_medium=RSS&at_campaign=rss",
-      "summary": "We ask people in the UK's second biggest how much they pay for their homes.",
-      "published": "Fri, 27 Nov 2026 06:11:32 GMT"
     },
     {
       "id": "27179cdad45769a7",
@@ -693,6 +648,24 @@
       "url": "https://www.bbc.co.uk/news/videos/ckvg20jj2r1po?at_medium=RSS&at_campaign=rss",
       "summary": "Shoppers and staff reflect on the possible closure of the Poundland store in Camborne.",
       "published": "Sat, 28 Nov 2026 12:07:08 GMT"
+    },
+    {
+      "id": "79656fdd26d2e6ca",
+      "title": "Will new energy fixes cost more in January?",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/videos/cwjd7y4jk581o?at_medium=RSS&at_campaign=rss",
+      "summary": "Energy bills will soar by 26% for millions of households in January after a surge in gas prices sparked by the Iran war.",
+      "published": "Fri, 27 Nov 2026 16:05:32 GMT"
+    },
+    {
+      "id": "82f8f2258d3c12d7",
+      "title": "How much is your rent in Birmingham?",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/videos/ckg5r02mqp4no?at_medium=RSS&at_campaign=rss",
+      "summary": "We ask people in the UK's second biggest how much they pay for their homes.",
+      "published": "Fri, 27 Nov 2026 06:11:32 GMT"
     },
     {
       "id": "6811ba22810e73a4",
@@ -848,15 +821,6 @@
       "published": "Sat, 28 Nov 2026 21:24:22 GMT"
     },
     {
-      "id": "9f74dc15fd75ee20",
-      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
-      "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
-      "published": "Sat, 28 Nov 2026 19:54:16 GMT"
-    },
-    {
       "id": "e977f372b81bc670",
       "title": "'Companies shouldn't need a child to tell them they're wrong' says girl on plastic toys in magazines",
       "source": "BBC",
@@ -900,6 +864,42 @@
       "url": "https://www.bbc.co.uk/news/videos/cmx29qd8ew4xo?at_medium=RSS&at_campaign=rss",
       "summary": "Macy's postpones its 100th annual Thanksgiving Day Parade in New York because of severe weather.",
       "published": "Fri, 27 Nov 2026 15:27:00 GMT"
+    },
+    {
+      "id": "e056cc8e97bf4372",
+      "title": "Rare turtles found inside baggage at Amsterdam airport",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1380q3vgo?at_medium=RSS&at_campaign=rss",
+      "summary": "The endangered reptiles were bound with duct tape to prevent them moving, officials say.",
+      "published": "Fri, 27 Nov 2026 13:38:07 GMT"
+    },
+    {
+      "id": "a5556aea40d460a3",
+      "title": "Floating nature islands installed in parks as Glasgow Games legacy",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/cwe9kxdm1k4lo?at_medium=RSS&at_campaign=rss",
+      "summary": "The islands, being planted in five Glasgow parks, are designed to encourage wildlife and help clean the water.",
+      "published": "Fri, 27 Nov 2026 06:19:13 GMT"
+    },
+    {
+      "id": "a067c0da2f1d9669",
+      "title": "Major Thanksgiving storm brings flooding, flight delays across US",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/ckm2mz3prq77o?at_medium=RSS&at_campaign=rss",
+      "summary": "Almost one million customers in the US had no power on Thursday evening as storms descended on both US coasts, bringing wind gusts, heavy rain and flooding.",
+      "published": "Fri, 27 Nov 2026 05:15:26 GMT"
+    },
+    {
+      "id": "795c7e877b7dc8e4",
+      "title": "Watch: Truck hangs in the balance after losing control in wet conditions",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/videos/cq9vwdjp7kw3o?at_medium=RSS&at_campaign=rss",
+      "summary": "A semi-truck carrying mail was left straddling an off-ramp and an overpass in Toledo, Ohio on Thanksgiving Day during severe weather in the US.",
+      "published": "Fri, 27 Nov 2026 04:43:49 GMT"
     }
   ],
   "audio_lessons": {
@@ -924,11 +924,11 @@
       "title": "BBC News",
       "description": "실제 뉴스 앵커의 5분 뉴스 보도",
       "feed_url": "https://podcast.voice.api.bbci.co.uk/rss/audio/p002vsmz?api_key=JqAy8fGqi8lpxLsr3WaGxyG31AZ5URMr",
-      "episode_title": "28/11/2026 22:01 GMT",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vdw474q9v.mp3",
+      "episode_title": "29/11/2026 08:01 GMT",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vdw475xs4.mp3",
       "transcript_url": "",
-      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl02zx5px7",
-      "published": "Sat, 28 Nov 2026 22:06:00 GMT",
+      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl02zx6xcj",
+      "published": "Sun, 29 Nov 2026 08:06:00 GMT",
       "duration": "300",
       "audio_available": true,
       "transcript_available": false
