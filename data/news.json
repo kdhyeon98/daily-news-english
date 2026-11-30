@@ -1,14 +1,104 @@
 {
-  "updated_at": "2026-11-30T09:34:44.640077+00:00",
+  "updated_at": "2026-11-30T23:22:35.137601+00:00",
   "articles": [
     {
-      "id": "b34a3319dd875a0c",
-      "title": "Spain's far right eyeing role in power for first time in 51 years",
+      "id": "df94b34a4f57cbb9",
+      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
-      "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
-      "published": "Mon, 30 Nov 2026 06:03:19 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+      "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+      "published": "Mon, 30 Nov 2026 15:46:43 GMT"
+    },
+    {
+      "id": "4fc12a77f8d14e1b",
+      "title": "What Spain's election means for Europe",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+      "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
+      "published": "Mon, 30 Nov 2026 19:23:04 GMT"
+    },
+    {
+      "id": "981cddc0c3af7f5e",
+      "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
+      "summary": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign.",
+      "published": "Mon, 30 Nov 2026 17:12:42 GMT"
+    },
+    {
+      "id": "f0576d29dffcc118",
+      "title": "Estonia's border shutdown with Russia poses dilemma for families",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+      "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+      "published": "Mon, 30 Nov 2026 22:03:24 GMT"
+    },
+    {
+      "id": "7643c67b0895d7ce",
+      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
+      "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
+      "published": "Mon, 30 Nov 2026 18:41:40 GMT"
+    },
+    {
+      "id": "5705bfa9dfb6552e",
+      "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+      "summary": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
+      "published": "Mon, 30 Nov 2026 15:42:06 GMT"
+    },
+    {
+      "id": "b6ef1a714dc9891f",
+      "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
+      "summary": "A 36-year-old woman has been charged with attempted murder for the shooting in March.",
+      "published": "Mon, 30 Nov 2026 20:25:07 GMT"
+    },
+    {
+      "id": "707f68e8f347778e",
+      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
+      "published": "Mon, 30 Nov 2026 19:37:09 GMT"
+    },
+    {
+      "id": "40f44c984d683e77",
+      "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
+      "summary": "Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.",
+      "published": "Mon, 30 Nov 2026 12:15:33 GMT"
+    },
+    {
+      "id": "f01f5a94a766dc1b",
+      "title": "Modi revives bill to dramatically redraw India's political map",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+      "summary": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map.",
+      "published": "Mon, 30 Nov 2026 10:07:27 GMT"
+    },
+    {
+      "id": "c0d731c610d1cc9e",
+      "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+      "summary": "Expert suggest the follow-up quakes after Saturday's tremors could last a week or two, while weakening over time.",
+      "published": "Mon, 30 Nov 2026 10:37:42 GMT"
     },
     {
       "id": "430606413d5f2a5d",
@@ -17,7 +107,7 @@
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
       "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
-      "published": "Mon, 30 Nov 2026 06:37:43 GMT"
+      "published": "Mon, 30 Nov 2026 22:11:04 GMT"
     },
     {
       "id": "66b4b1540f2a7802",
@@ -27,6 +117,33 @@
       "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
       "summary": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
       "published": "Mon, 30 Nov 2026 06:29:34 GMT"
+    },
+    {
+      "id": "f804501c545a6d2f",
+      "title": "Russian tourist killed in South Africa hippo attack",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
+      "summary": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC.",
+      "published": "Mon, 30 Nov 2026 12:09:09 GMT"
+    },
+    {
+      "id": "19ae9714de6e80f5",
+      "title": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
+      "summary": "The move follows days of disruption to digital payments through banks and payment platforms.",
+      "published": "Mon, 30 Nov 2026 12:45:13 GMT"
+    },
+    {
+      "id": "c9c7c6e5f09c030c",
+      "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
+      "summary": "Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say.",
+      "published": "Mon, 30 Nov 2026 14:28:39 GMT"
     },
     {
       "id": "d76ae12e8ce8ffeb",
@@ -56,67 +173,22 @@
       "published": "Mon, 30 Nov 2026 08:07:46 GMT"
     },
     {
-      "id": "47c5ecbc05f07e77",
-      "title": "Harry Styles fan injured after falling from balcony at concert",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
-      "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
-      "published": "Sun, 29 Nov 2026 21:00:57 GMT"
-    },
-    {
-      "id": "9fed1dea1be17427",
-      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-      "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
-      "published": "Sun, 29 Nov 2026 14:47:03 GMT"
-    },
-    {
-      "id": "12d9485fccc14b68",
-      "title": "Blaze at Hong Kong warehouse triggers probe and inspections",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cwe9kdn0g3mro?at_medium=RSS&at_campaign=rss",
-      "summary": "The blaze occured just days after the first anniversary of the Wang Fuk Court fire which killed 168 people.",
-      "published": "Mon, 30 Nov 2026 03:06:39 GMT"
-    },
-    {
-      "id": "6aee9d60456b7905",
-      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
-      "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
-      "published": "Sun, 29 Nov 2026 21:25:49 GMT"
-    },
-    {
-      "id": "280d002e42020d82",
-      "title": "Switzerland votes to ease strict arms export rules",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-      "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
-      "published": "Sun, 29 Nov 2026 14:09:46 GMT"
-    },
-    {
-      "id": "79709eca2daeebb8",
-      "title": "The Beach Boys co-founder Mike Love dies aged 85",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
-      "summary": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
-      "published": "Sun, 29 Nov 2026 10:50:34 GMT"
-    },
-    {
       "id": "927a5bdb4c9cdc35",
-      "title": "Why is N Korea's Kim Jong Un going to China?",
+      "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
       "source": "BBC",
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
       "summary": "China correspondent Laura Bicker looks at Kim's trip to China, and what it could mean for US-North Korean relations.",
       "published": "Mon, 30 Nov 2026 09:12:54 GMT"
+    },
+    {
+      "id": "b34a3319dd875a0c",
+      "title": "Spain's far right eyeing role in power for first time in 51 years",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+      "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+      "published": "Mon, 30 Nov 2026 06:03:19 GMT"
     },
     {
       "id": "231581bed343f383",
@@ -146,13 +218,13 @@
       "published": "Sun, 29 Nov 2026 08:41:47 GMT"
     },
     {
-      "id": "83682a69cad580bb",
-      "title": "Spain's conservatives celebrate win, but can they reach deal to govern with Vox?",
+      "id": "835dad6354822dca",
+      "title": "Spain's likely new leader looks to his right as coalition looms",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo?at_medium=RSS&at_campaign=rss",
-      "summary": "The PP already works with the far right party in four regions, but governing nationally would be very different.",
-      "published": "Mon, 30 Nov 2026 05:19:34 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo?at_medium=RSS&at_campaign=rss",
+      "summary": "Ties between the two forces must now intensify in order to form a new government - but their past relationship has been bumpy.",
+      "published": "Mon, 30 Nov 2026 15:36:37 GMT"
     },
     {
       "id": "9491479373814c2c",
@@ -161,7 +233,7 @@
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
       "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
-      "published": "Mon, 30 Nov 2026 06:02:15 GMT"
+      "published": "Mon, 30 Nov 2026 10:17:10 GMT"
     },
     {
       "id": "d18a41808fa5bbed",
@@ -191,13 +263,13 @@
       "published": "Mon, 30 Nov 2026 06:28:29 GMT"
     },
     {
-      "id": "7e859990d8b81747",
-      "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
+      "id": "280d2ba53590fc29",
+      "title": "Why Senegal's president is threatening to dissolve parliament",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss",
-      "summary": "The 44-year-old politician has gained a youthful following for his fierce criticism of President William Ruto.",
-      "published": "Sun, 29 Nov 2026 00:58:01 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Senegal's proposed $2.2bn IMF loan remains pending amid disputes over its budget and debt plans",
+      "published": "Mon, 30 Nov 2026 11:35:34 GMT"
     },
     {
       "id": "3a4a7c9ea785e816",
@@ -209,22 +281,31 @@
       "published": "Mon, 30 Nov 2026 07:52:13 GMT"
     },
     {
+      "id": "ea4a6f618532f789",
+      "title": "Should I fix my energy bill? Four things to consider as prices soar",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+      "published": "Mon, 30 Nov 2026 10:13:20 GMT"
+    },
+    {
       "id": "bdc18cf4bb158701",
       "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
       "source": "BBC",
       "topic": "Business",
       "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
       "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
-      "published": "Mon, 30 Nov 2026 09:13:09 GMT"
+      "published": "Mon, 30 Nov 2026 15:11:54 GMT"
     },
     {
-      "id": "4eb533d5e5267c01",
-      "title": "Graduates from poor backgrounds earn £6,000 a year less over their careers, think tank says",
+      "id": "18b616802817d040",
+      "title": "East Midlands Railway to enter public ownership in May",
       "source": "BBC",
       "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
-      "summary": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
-      "published": "Mon, 30 Nov 2026 00:02:13 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&at_campaign=rss",
+      "summary": "The transfer comes as part of the government's programme to move passenger rail services into public ownership.",
+      "published": "Mon, 30 Nov 2026 18:28:22 GMT"
     },
     {
       "id": "171888ebee3fcfe7",
@@ -236,6 +317,42 @@
       "published": "Mon, 30 Nov 2026 09:33:20 GMT"
     },
     {
+      "id": "3c01055c44d74eef",
+      "title": "Why is there a shortage of 'wizard' elevator mechanics?",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
+      "summary": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?",
+      "published": "Fri, 27 Nov 2026 00:02:19 GMT"
+    },
+    {
+      "id": "4eb533d5e5267c01",
+      "title": "Graduates from poor backgrounds earn £6,000 a year less over their careers, think tank says",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
+      "published": "Mon, 30 Nov 2026 00:02:13 GMT"
+    },
+    {
+      "id": "90af51f5a65f98b1",
+      "title": "Flights resume at Edinburgh Airport after 'scary' EasyJet plane incident",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
+      "summary": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.",
+      "published": "Mon, 30 Nov 2026 18:40:42 GMT"
+    },
+    {
+      "id": "a17c2fe3e57f93bf",
+      "title": "Some Scots in higher council tax bands to get £100 energy payment",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
+      "summary": "The support is to be passed on to lower-income households in council tax bands E to H, John Swinney says.",
+      "published": "Mon, 30 Nov 2026 16:04:08 GMT"
+    },
+    {
       "id": "5c32b6e94fa6821f",
       "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
       "source": "BBC",
@@ -245,13 +362,13 @@
       "published": "Mon, 30 Nov 2026 06:07:45 GMT"
     },
     {
-      "id": "3c01055c44d74eef",
-      "title": "Why is there a shortage of 'wizard' elevator mechanics?",
+      "id": "893f5773cc180517",
+      "title": "DWP deploys 600 extra staff with services still offline after cyber attack",
       "source": "BBC",
       "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
-      "summary": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?",
-      "published": "Fri, 27 Nov 2026 00:02:19 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
+      "summary": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
+      "published": "Mon, 30 Nov 2026 09:30:36 GMT"
     },
     {
       "id": "c25df519a7eb9801",
@@ -524,15 +641,6 @@
       "published": "Mon, 30 Nov 2026 05:57:57 GMT"
     },
     {
-      "id": "8d18e84e714c958d",
-      "title": "Independent shops pin hopes on Christmas events",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/ckregvpv2de5o?at_medium=RSS&at_campaign=rss",
-      "summary": "Some traders in uphill Lincoln expect people to shop closer to Christmas due to financial pressures.",
-      "published": "Sun, 29 Nov 2026 07:36:49 GMT"
-    },
-    {
       "id": "27179cdad45769a7",
       "title": "My hometown shows that high streets have to change or die",
       "source": "BBC",
@@ -614,6 +722,15 @@
       "published": "Fri, 27 Nov 2026 06:11:32 GMT"
     },
     {
+      "id": "c9140ea065c2ad0a",
+      "title": "DWP cyber attack likely carried out using AI, says Burnham",
+      "source": "BBC",
+      "topic": "Technology",
+      "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+      "summary": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
+      "published": "Mon, 30 Nov 2026 18:23:03 GMT"
+    },
+    {
       "id": "6811ba22810e73a4",
       "title": "Pensions and benefits services still down after 'cyber incident'",
       "source": "BBC",
@@ -684,15 +801,6 @@
       "url": "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss",
       "summary": "Nvidia's share price have fallen 7% as lawmakers demand answers about President Donald Trump's involvement in Huang's reinstatement.",
       "published": "Wed, 25 Nov 2026 03:44:07 GMT"
-    },
-    {
-      "id": "a4e986911abd23a3",
-      "title": "Faisal Islam: Fears over the AI boom haven't gone away",
-      "source": "BBC",
-      "topic": "Technology",
-      "url": "https://www.bbc.co.uk/news/articles/c6894evgpel5o?at_medium=RSS&at_campaign=rss",
-      "summary": "There were legitimate fears before Huang's abrupt exit from Nvidia - and his return won't fix it",
-      "published": "Tue, 24 Nov 2026 18:21:43 GMT"
     },
     {
       "id": "3d8f05f75b9061b9",
@@ -767,139 +875,31 @@
       "published": "Sat, 10 Oct 2026 01:00:00 GMT"
     },
     {
+      "id": "be51ef5dcbfe708a",
+      "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+      "summary": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
+      "published": "Mon, 30 Nov 2026 22:57:15 GMT"
+    },
+    {
       "id": "9ca69284c1b4a39d",
-      "title": "Rail and ferries disrupted as heavy rain sweeps across country",
+      "title": "Nearly 200 rescued from flooded retail park as rain sweeps across Scotland",
       "source": "BBC",
       "topic": "Science",
       "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
-      "summary": "A Met Office yellow warning is in place from the southern coast to the Highlands for heavy rain.",
-      "published": "Mon, 30 Nov 2026 07:42:50 GMT"
+      "summary": "Firefighters used inflatable boats to ferry dozens of people to safety after they were stranded at the Queen's Drive Retail Park in Kilmarnock.",
+      "published": "Mon, 30 Nov 2026 22:53:20 GMT"
     },
     {
-      "id": "6cc4961c45865af3",
-      "title": "Flights delayed across US on one of busiest travel days of the year",
+      "id": "427efd95d4ebc3f8",
+      "title": "Watch: Moment jack-knifed lorry crashes into SUV in Colorado",
       "source": "BBC",
       "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
-      "summary": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays.",
-      "published": "Mon, 30 Nov 2026 01:28:40 GMT"
-    },
-    {
-      "id": "ba4b048866b0a864",
-      "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
-      "summary": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
-      "published": "Sat, 28 Nov 2026 21:24:22 GMT"
-    },
-    {
-      "id": "9f74dc15fd75ee20",
-      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
-      "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
-      "published": "Sat, 28 Nov 2026 19:54:16 GMT"
-    },
-    {
-      "id": "e977f372b81bc670",
-      "title": "'Companies shouldn't need a child to tell them they're wrong' says girl on plastic toys in magazines",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/c9p83xpeegz8o?at_medium=RSS&at_campaign=rss",
-      "summary": "Skye Neville was just 10 when she started campaigning against single-use plastic in comics.",
-      "published": "Sat, 28 Nov 2026 17:30:49 GMT"
-    },
-    {
-      "id": "a38c1440c2b10cd0",
-      "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss",
-      "summary": "Pennsylvania and neighbouring states remained badly affected on Friday after both coasts were lashed with wind and rain.",
-      "published": "Sat, 28 Nov 2026 01:55:33 GMT"
-    },
-    {
-      "id": "1bc3f2e2255b4e74",
-      "title": "Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo?at_medium=RSS&at_campaign=rss",
-      "summary": "There are fears of a major oil spillage off Ibiza but the ship's fuel tanks are so far intact.",
-      "published": "Fri, 27 Nov 2026 20:34:45 GMT"
-    },
-    {
-      "id": "a84f71235d1a87c8",
-      "title": "New satellite data shows how fast some African cities are sinking",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/cq074p95z4llo?at_medium=RSS&at_campaign=rss",
-      "summary": "Cities including Lagos and Alexandria are sinking faster than previously thought, a new study shows.",
-      "published": "Fri, 27 Nov 2026 19:03:18 GMT"
-    },
-    {
-      "id": "517112579bf8b7c1",
-      "title": "Severe Thanksgiving storms leave roads flooded and trees fallen",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=RSS&at_campaign=rss",
-      "summary": "Hundreds of thousands of people were without power after severe weather hit both coasts of the United States during the Thanksgiving holiday.",
-      "published": "Fri, 27 Nov 2026 16:46:47 GMT"
-    },
-    {
-      "id": "7392b241432b2c16",
-      "title": "'Can't control the weather': Sadness as Macy's Thanksgiving parade postponed",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/videos/cmx29qd8ew4xo?at_medium=RSS&at_campaign=rss",
-      "summary": "Macy's postpones its 100th annual Thanksgiving Day Parade in New York because of severe weather.",
-      "published": "Fri, 27 Nov 2026 15:27:00 GMT"
-    },
-    {
-      "id": "e056cc8e97bf4372",
-      "title": "Rare turtles found inside baggage at Amsterdam airport",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1380q3vgo?at_medium=RSS&at_campaign=rss",
-      "summary": "The endangered reptiles were bound with duct tape to prevent them moving, officials say.",
-      "published": "Fri, 27 Nov 2026 13:38:07 GMT"
-    },
-    {
-      "id": "a5556aea40d460a3",
-      "title": "Floating nature islands installed in parks as Glasgow Games legacy",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/cwe9kxdm1k4lo?at_medium=RSS&at_campaign=rss",
-      "summary": "The islands, being planted in five Glasgow parks, are designed to encourage wildlife and help clean the water.",
-      "published": "Fri, 27 Nov 2026 06:19:13 GMT"
-    },
-    {
-      "id": "981ce62de5b8b7e4",
-      "title": "'Artificial light threatens bat populations'",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/cmn0lrpgd5k9o?at_medium=RSS&at_campaign=rss",
-      "summary": "A new study finds 251 genes are more active in bats exposed to lighting, including stress triggers.",
-      "published": "Mon, 30 Nov 2026 06:28:01 GMT"
-    },
-    {
-      "id": "2c042a48d1c452b4",
-      "title": "Scientist, 100, protects rare plant 70 years on",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2vw4mee9o?at_medium=RSS&at_campaign=rss",
-      "summary": "Teams are working to survey and conserve rare species of Lady's mantle in Teesdale and Weardale.",
-      "published": "Mon, 30 Nov 2026 06:09:29 GMT"
-    },
-    {
-      "id": "3dcf1baca15f670e",
-      "title": "Nature chiefs to 'remove barriers' for jobseekers",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/ck4gn0y44gqqo?at_medium=RSS&at_campaign=rss",
-      "summary": "Dozens of young people are to be helped gain skills in climate and conservation roles.",
-      "published": "Mon, 30 Nov 2026 06:05:48 GMT"
+      "url": "https://www.bbc.co.uk/news/videos/c539g7w8lmjno?at_medium=RSS&at_campaign=rss",
+      "summary": "No one was injured in the crash, and the lorry driver was cited for careless driving after state troopers said speed was a factor.",
+      "published": "Mon, 30 Nov 2026 19:38:01 GMT"
     }
   ],
   "audio_lessons": {
@@ -924,11 +924,11 @@
       "title": "BBC News",
       "description": "실제 뉴스 앵커의 5분 뉴스 보도",
       "feed_url": "https://podcast.voice.api.bbci.co.uk/rss/audio/p002vsmz?api_key=JqAy8fGqi8lpxLsr3WaGxyG31AZ5URMr",
-      "episode_title": "30/11/2026 09:01 GMT",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vf7djdspj.mp3",
+      "episode_title": "30/11/2026 23:01 GMT",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vf7djgh4b.mp3",
       "transcript_url": "",
-      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl0g86fs8x",
-      "published": "Mon, 30 Nov 2026 09:06:00 GMT",
+      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl0g86hgqq",
+      "published": "Mon, 30 Nov 2026 23:06:00 GMT",
       "duration": "300",
       "audio_available": true,
       "transcript_available": false
