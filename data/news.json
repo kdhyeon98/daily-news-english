@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-03T23:56:11.643873+00:00",
+  "updated_at": "2026-12-04T09:15:49.136340+00:00",
   "articles": [
+    {
+      "id": "eed61d06ca0882ed",
+      "title": "Five reported dead in serious incident at Russian nuclear centre",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "summary": "A key research facility in the closed town of Sarov has reported an accident, but local officials say there is no cause for concern.",
+      "published": "Fri, 04 Dec 2026 09:00:43 GMT"
+    },
     {
       "id": "45661b8941e1b127",
       "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
@@ -8,7 +17,34 @@
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
       "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-      "published": "Thu, 03 Dec 2026 23:02:31 GMT"
+      "published": "Fri, 04 Dec 2026 07:16:32 GMT"
+    },
+    {
+      "id": "c5d260915a648773",
+      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+      "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.",
+      "published": "Fri, 04 Dec 2026 04:38:48 GMT"
+    },
+    {
+      "id": "c898fbbaef292e48",
+      "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+      "summary": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
+      "published": "Fri, 04 Dec 2026 07:12:22 GMT"
+    },
+    {
+      "id": "eecec51205fb75d6",
+      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+      "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
+      "published": "Fri, 04 Dec 2026 04:22:31 GMT"
     },
     {
       "id": "9432b5d458c1ec37",
@@ -17,34 +53,25 @@
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
       "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
-      "published": "Thu, 03 Dec 2026 22:01:10 GMT"
+      "published": "Fri, 04 Dec 2026 01:41:18 GMT"
     },
     {
-      "id": "8bc605da2301a014",
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "id": "07acc67ccdb246e9",
+      "title": "Number of billionaires hits record high, banking giant says",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-      "published": "Thu, 03 Dec 2026 22:21:29 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+      "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
+      "published": "Fri, 04 Dec 2026 01:51:56 GMT"
     },
     {
-      "id": "e371d90fc56ed95e",
-      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "id": "875743a342808f42",
+      "title": "New York City to ban fast e-bikes after fatal crashes",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-      "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
-      "published": "Thu, 03 Dec 2026 19:10:57 GMT"
-    },
-    {
-      "id": "2d657c117149f420",
-      "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
-      "summary": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
-      "published": "Thu, 03 Dec 2026 18:50:25 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
+      "summary": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles.",
+      "published": "Fri, 04 Dec 2026 00:19:25 GMT"
     },
     {
       "id": "3e132c1ef0fc0360",
@@ -56,6 +83,24 @@
       "published": "Thu, 03 Dec 2026 18:53:03 GMT"
     },
     {
+      "id": "e371d90fc56ed95e",
+      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+      "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
+      "published": "Thu, 03 Dec 2026 19:10:57 GMT"
+    },
+    {
+      "id": "8bc605da2301a014",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+      "published": "Thu, 03 Dec 2026 22:21:29 GMT"
+    },
+    {
       "id": "e7b5089f466e3084",
       "title": "Race to form new Israeli governing coalition hit by ultimatum",
       "source": "BBC",
@@ -63,6 +108,15 @@
       "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
       "summary": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
       "published": "Thu, 03 Dec 2026 13:51:18 GMT"
+    },
+    {
+      "id": "0ac5084823f82723",
+      "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
+      "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
+      "published": "Fri, 04 Dec 2026 05:10:30 GMT"
     },
     {
       "id": "af55a975da928b2d",
@@ -90,6 +144,15 @@
       "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
       "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
       "published": "Thu, 03 Dec 2026 09:49:12 GMT"
+    },
+    {
+      "id": "2d657c117149f420",
+      "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
+      "summary": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
+      "published": "Thu, 03 Dec 2026 18:50:25 GMT"
     },
     {
       "id": "826ef9426116b1d1",
@@ -182,67 +245,13 @@
       "published": "Thu, 03 Dec 2026 03:46:06 GMT"
     },
     {
-      "id": "d9a45e1bbe361f80",
-      "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+      "id": "fccba60f291b772e",
+      "title": "What we learned from Jensen Huang's tense Senate hearing",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
-      "summary": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
-      "published": "Wed, 02 Dec 2026 10:18:44 GMT"
-    },
-    {
-      "id": "83c8a4f291b3a1a8",
-      "title": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cqkg7dpwe4dgo?at_medium=RSS&at_campaign=rss",
-      "summary": "Police had accused the long-distance runners of trespassing at the archaeological area in the Atacama desert.",
-      "published": "Wed, 02 Dec 2026 16:57:18 GMT"
-    },
-    {
-      "id": "c6b7270b3c34250b",
-      "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
-      "summary": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
-      "published": "Wed, 02 Dec 2026 14:53:53 GMT"
-    },
-    {
-      "id": "7a66fb271fcde1f9",
-      "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
-      "summary": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
-      "published": "Thu, 03 Dec 2026 11:04:20 GMT"
-    },
-    {
-      "id": "c601ecbf7dc5212c",
-      "title": "North Korea and China pledged closer ties in Kim's first state visit",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
-      "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
-      "published": "Wed, 02 Dec 2026 05:04:02 GMT"
-    },
-    {
-      "id": "140b49210fd9ddc7",
-      "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
-      "summary": "Leticia Ocampos, wife of jailed former President Santiago Peña, denies being a co-perpetrator in the collapse which triggered a financial crisis.",
-      "published": "Wed, 02 Dec 2026 17:17:36 GMT"
-    },
-    {
-      "id": "cfddc00e86d9fad3",
-      "title": "Two children and police officer killed by man in New Jersey",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c8qlqkpr4n0wo?at_medium=RSS&at_campaign=rss",
-      "summary": "The suspect, Landy Acevedo-Rodriguez, was later killed after he fired at police, the authorities say.",
-      "published": "Wed, 02 Dec 2026 16:11:27 GMT"
+      "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+      "summary": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
+      "published": "Thu, 03 Dec 2026 22:57:43 GMT"
     },
     {
       "id": "cfca6cb6de9dac77",
@@ -254,31 +263,22 @@
       "published": "Thu, 03 Dec 2026 17:17:29 GMT"
     },
     {
-      "id": "e2f9e0b34f2c09d4",
-      "title": "Senegal families mourn after more than 100 dead in migrant boat tragedy",
+      "id": "e65024ab68853c8b",
+      "title": "How El Niño is impacting global weather",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/videos/cqx2wgrjzeejo?at_medium=RSS&at_campaign=rss",
-      "summary": "Families in Senegal tell the BBC of their grief after the overcrowded boat carrying migrants ran aground off the coast of Mauritania.",
-      "published": "Thu, 03 Dec 2026 13:58:20 GMT"
+      "url": "https://www.bbc.co.uk/news/videos/crz6qygx4n65o?at_medium=RSS&at_campaign=rss",
+      "summary": "The climate phenomenon will bring more floods and extreme heat, according to the UN's weather and climate body.",
+      "published": "Thu, 03 Dec 2026 18:02:08 GMT"
     },
     {
-      "id": "2b189eab73f032cb",
-      "title": "Watch: Moment drone strike hits near Kyiv Opera House",
+      "id": "f6ce0a0facef2c79",
+      "title": "What we know about the Senegal migrant boat tragedy",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&at_campaign=rss",
-      "summary": "Dashcam footage captured the moment a Russian drone struck central Kyiv.",
-      "published": "Thu, 03 Dec 2026 05:11:47 GMT"
-    },
-    {
-      "id": "ace7d919b81e740e",
-      "title": "Watch: How Warren Buffett became a billionaire through investing",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss",
-      "summary": "US businessman and philanthropist Warren Buffett has died aged 96, here's how he made his fortune through investing.",
-      "published": "Wed, 02 Dec 2026 04:49:26 GMT"
+      "url": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
+      "summary": "More than 100 people are feared to have died after an overcrowded boat carrying migrants from Senegal ran aground.",
+      "published": "Thu, 03 Dec 2026 16:26:47 GMT"
     },
     {
       "id": "75899c338b382718",
@@ -317,15 +317,6 @@
       "published": "Thu, 03 Dec 2026 03:32:31 GMT"
     },
     {
-      "id": "f6ce0a0facef2c79",
-      "title": "What we know about the Senegal migrant boat tragedy",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
-      "summary": "More than 100 people are feared to have died after an overcrowded boat carrying migrants from Senegal ran aground.",
-      "published": "Thu, 03 Dec 2026 16:26:47 GMT"
-    },
-    {
       "id": "927a504edd9bb20f",
       "title": "Malawi motorists spend days in queues as shortages drive up prices",
       "source": "BBC",
@@ -353,6 +344,42 @@
       "published": "Thu, 03 Dec 2026 22:51:27 GMT"
     },
     {
+      "id": "832660188153288c",
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+      "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+      "published": "Fri, 04 Dec 2026 08:48:49 GMT"
+    },
+    {
+      "id": "4c4c834d357c65f1",
+      "title": "From spending limits to wacky gifts: What makes a good Secret Santa present?",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
+      "summary": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
+      "published": "Fri, 04 Dec 2026 00:09:49 GMT"
+    },
+    {
+      "id": "0ee167329570a7e3",
+      "title": "Why people see totally different social media comments",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+      "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+      "published": "Fri, 04 Dec 2026 00:14:54 GMT"
+    },
+    {
+      "id": "f507dd8766dd5dc2",
+      "title": "Who are the winners and losers from the Scottish Budget?",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
+      "summary": "BBC Verify has examined what we know about how the Scottish Budget is likely to affect different groups across the country.",
+      "published": "Fri, 04 Dec 2026 06:26:00 GMT"
+    },
+    {
       "id": "74482f51809718c0",
       "title": "Electricity grid operator boss resigns as government backs fresh leadership",
       "source": "BBC",
@@ -369,15 +396,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
       "summary": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
       "published": "Thu, 03 Dec 2026 07:12:58 GMT"
-    },
-    {
-      "id": "e8e679ef89a883b3",
-      "title": "'It used to be against my morals': The young defence entrepreneurs",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
-      "summary": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
-      "published": "Thu, 03 Dec 2026 00:08:05 GMT"
     },
     {
       "id": "634b84fb29184978",
@@ -497,58 +515,13 @@
       "published": "Tue, 01 Dec 2026 13:54:09 GMT"
     },
     {
-      "id": "ad347817a1433584",
-      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "id": "e8e679ef89a883b3",
+      "title": "'It used to be against my morals': The young defence entrepreneurs",
       "source": "BBC",
       "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-      "published": "Wed, 02 Dec 2026 04:40:45 GMT"
-    },
-    {
-      "id": "5e246c9f10a09020",
-      "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
-      "summary": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
-      "published": "Tue, 01 Dec 2026 22:23:25 GMT"
-    },
-    {
-      "id": "7597a6bf36f05f67",
-      "title": "How Nvidia became a money-making machine worth trillions",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-      "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
-      "published": "Tue, 01 Dec 2026 10:22:28 GMT"
-    },
-    {
-      "id": "9d0347110d12c0dc",
-      "title": "Thames Water's lenders submit last ditch rescue plan",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
-      "summary": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
-      "published": "Tue, 01 Dec 2026 10:46:08 GMT"
-    },
-    {
-      "id": "f7b72fdc559fb777",
-      "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
-      "summary": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
-      "published": "Tue, 01 Dec 2026 08:40:34 GMT"
-    },
-    {
-      "id": "9cabf9024c2038c9",
-      "title": "Post Office Horizon scandal victim calls for action as inquiry focuses on 15 suspects",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
-      "summary": "More than 900 sub-postmasters were wrongly prosecuted due to incorrect information provided by the Horizon computer system.",
-      "published": "Tue, 01 Dec 2026 11:49:59 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
+      "summary": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
+      "published": "Thu, 03 Dec 2026 00:08:05 GMT"
     },
     {
       "id": "d14b20c7af53ad46",
@@ -648,51 +621,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cj5yn24llxd6o?at_medium=RSS&at_campaign=rss",
       "summary": "The conflict in the Gulf is an opportunity for the US to test its autonomous mine-hunting systems.",
       "published": "Wed, 11 Nov 2026 00:19:13 GMT"
-    },
-    {
-      "id": "3880731809dbbf5e",
-      "title": "The engine parts that 'fight the laws of the universe'",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cwe9lmp1pyyxo?at_medium=RSS&at_campaign=rss",
-      "summary": "Investment has surged into the making of jet turbine blades - an extremely difficult component to make.",
-      "published": "Fri, 06 Nov 2026 00:06:06 GMT"
-    },
-    {
-      "id": "4f07d3c53b716ad9",
-      "title": "Graduates are managing AI - but are they learning much else?",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/c820vz6wyp65o?at_medium=RSS&at_campaign=rss",
-      "summary": "Graduates are spending more time managing AI, but are they missing out on other work experience?",
-      "published": "Wed, 04 Nov 2026 00:04:35 GMT"
-    },
-    {
-      "id": "809b0a58997163d1",
-      "title": "How video game remakes tap the power of nostalgia",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cm9qz428nnljo?at_medium=RSS&at_campaign=rss",
-      "summary": "Video games are good at triggering nostalgia, a key reason why classic games keep getting remade.",
-      "published": "Fri, 30 Oct 2026 07:45:00 GMT"
-    },
-    {
-      "id": "2eb401fedf29c3ec",
-      "title": "'I live with a ghost' - inside the haunted homes attracting bargain hunters",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cqwy78elyrlzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Properties where someone has died in tragic circumstances can have big reductions in price.",
-      "published": "Thu, 29 Oct 2026 09:30:03 GMT"
-    },
-    {
-      "id": "2c43e290abc0f3c1",
-      "title": "'An annoying buzz': The search for stealthier drones",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/ck1exgejq3xvo?at_medium=RSS&at_campaign=rss",
-      "summary": "As drone deliveries become more commonplace, their makers are looking for ways to make them quieter.",
-      "published": "Wed, 28 Oct 2026 00:01:10 GMT"
     },
     {
       "id": "88766cab8a0555b3",
@@ -839,15 +767,6 @@
       "published": "Wed, 02 Dec 2026 13:10:16 GMT"
     },
     {
-      "id": "e3dc8018b805f07f",
-      "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
-      "source": "BBC",
-      "topic": "Technology",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
-      "summary": "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
-      "published": "Wed, 02 Dec 2026 07:15:18 GMT"
-    },
-    {
       "id": "4808b42aaf2604f8",
       "title": "Tech Life",
       "source": "BBC",
@@ -900,6 +819,87 @@
       "url": "https://www.bbc.co.uk/iplayer/episode/m0034tjc?at_medium=RSS&at_campaign=rss",
       "summary": "Alasdair Keane is in Naples exploring how tech is transforming the America's Cup race.",
       "published": "Sat, 21 Nov 2026 01:00:00 GMT"
+    },
+    {
+      "id": "332f7fa7e6f224cf",
+      "title": "Tech Now",
+      "source": "BBC",
+      "topic": "Technology",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0034hf1?at_medium=RSS&at_campaign=rss",
+      "summary": "Yasmin Morgan-Griffiths follows a team testing AI early warning systems for landslides.",
+      "published": "Sat, 14 Nov 2026 01:00:00 GMT"
+    },
+    {
+      "id": "a0e77a89b85a6f25",
+      "title": "Tech Now",
+      "source": "BBC",
+      "topic": "Technology",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0032yng?at_medium=RSS&at_campaign=rss",
+      "summary": "Shiona McCallum visits Cairngorms National Park to see tech monitor wildfire damage.",
+      "published": "Sat, 10 Oct 2026 01:00:00 GMT"
+    },
+    {
+      "id": "b72f5d039e372dcd",
+      "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss",
+      "summary": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas.",
+      "published": "Fri, 04 Dec 2026 06:28:28 GMT"
+    },
+    {
+      "id": "89720f035239e431",
+      "title": "The survivor who still can't go home 100 days after Nepal flood",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/videos/cm2d975e95wgo?at_medium=RSS&at_campaign=rss",
+      "summary": "Laxmi Pandey and her family were filmed huddled on their balcony during the flood that swept through the Nepal-Tibet border in August.",
+      "published": "Fri, 04 Dec 2026 06:01:06 GMT"
+    },
+    {
+      "id": "dedfb664df4dab3e",
+      "title": "How 2026 became one of the most extraordinary weather years on record",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
+      "summary": "From severe storms, drought, wildfires and extreme summer heatwaves, 2026 has seen some remarkable weather conditions, as Simon King explains",
+      "published": "Fri, 04 Dec 2026 00:56:00 GMT"
+    },
+    {
+      "id": "3c7a1ce060fdacf4",
+      "title": "How raising cows taught city kids about their food",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/ck0j0llv83nno?at_medium=RSS&at_campaign=rss",
+      "summary": "Taking their animals to the abattoir and grading their meat hasn't put them off eating burgers.",
+      "published": "Fri, 04 Dec 2026 00:00:08 GMT"
+    },
+    {
+      "id": "e8b52f3173eef930",
+      "title": "Watch: World's largest wildlife crossing opens in California",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss",
+      "summary": "The Wallis Annenberg Wildlife Crossing near Los Angeles cost $114 million and took more than four years to complete.",
+      "published": "Thu, 03 Dec 2026 20:03:29 GMT"
+    },
+    {
+      "id": "ce448666ebe4e0a6",
+      "title": "Unusual yellow warning for fog could cause longer journey times",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/cqr7gj95rxp8o?at_medium=RSS&at_campaign=rss",
+      "summary": "The weather warning covers most of the central belt and is expected to last until 06:00 on Friday.",
+      "published": "Thu, 03 Dec 2026 18:34:15 GMT"
+    },
+    {
+      "id": "53d5619e2849e936",
+      "title": "Farmers could be 'legally exposed' unless water pollution rules approved",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/cqm2jvm4dg0mo?at_medium=RSS&at_campaign=rss",
+      "summary": "Andrew Muir has called on the first and deputy first ministers to urgently approve regulations aimed at reducing water pollution from farming.",
+      "published": "Thu, 03 Dec 2026 17:14:10 GMT"
     }
   ],
   "audio_lessons": {
@@ -924,11 +924,11 @@
       "title": "BBC News",
       "description": "실제 뉴스 앵커의 5분 뉴스 보도",
       "feed_url": "https://podcast.voice.api.bbci.co.uk/rss/audio/p002vsmz?api_key=JqAy8fGqi8lpxLsr3WaGxyG31AZ5URMr",
-      "episode_title": "03/12/2026 23:01 GMT",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vf7djr5vm.mp3",
+      "episode_title": "04/12/2026 09:01 GMT",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vf7djsd9x.mp3",
       "transcript_url": "",
-      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl0g86s5g0",
-      "published": "Thu, 03 Dec 2026 23:06:00 GMT",
+      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl0g86tcx9",
+      "published": "Fri, 04 Dec 2026 09:06:00 GMT",
       "duration": "300",
       "audio_available": true,
       "transcript_available": false
