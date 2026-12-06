@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-05T22:54:54.781841+00:00",
+  "updated_at": "2026-12-06T08:57:08.537614+00:00",
   "articles": [
+    {
+      "id": "a3442e871461726f",
+      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "summary": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "published": "Sun, 06 Dec 2026 08:13:55 GMT"
+    },
     {
       "id": "b957c5cd42e58a3e",
       "title": "US military executes Fort Hood attacker by firing squad",
@@ -11,13 +20,22 @@
       "published": "Sat, 05 Dec 2026 21:48:29 GMT"
     },
     {
+      "id": "9d250f0c64fef8b3",
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+      "published": "Sun, 06 Dec 2026 03:04:45 GMT"
+    },
+    {
       "id": "29736c0cc5db0efa",
       "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "source": "BBC",
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
       "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "published": "Sat, 05 Dec 2026 22:02:07 GMT"
+      "published": "Sun, 06 Dec 2026 03:21:21 GMT"
     },
     {
       "id": "4148ddd94ea90e07",
@@ -30,7 +48,7 @@
     },
     {
       "id": "2e96244ecf15393b",
-      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
       "source": "BBC",
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
@@ -48,7 +66,7 @@
     },
     {
       "id": "aca18c82d4e59638",
-      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "title": "Hezbollah says it is launching political campaign to defend its existence",
       "source": "BBC",
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
@@ -101,13 +119,22 @@
       "published": "Sat, 05 Dec 2026 03:48:08 GMT"
     },
     {
-      "id": "bfdb02c04794e9c2",
-      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "id": "50fb741a5f0be058",
+      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-      "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
-      "published": "Sat, 05 Dec 2026 03:44:06 GMT"
+      "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+      "summary": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
+      "published": "Sun, 06 Dec 2026 02:39:16 GMT"
+    },
+    {
+      "id": "48e074b2ed4502f3",
+      "title": "Watch: What we know about attack on Pakistan mine",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+      "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+      "published": "Sat, 05 Dec 2026 22:59:01 GMT"
     },
     {
       "id": "d361e8fadad22647",
@@ -135,24 +162,6 @@
       "url": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss",
       "summary": "The BBC's Will Grant explains what washed up and why - and how locals in the country's northwestern coast are responding.",
       "published": "Fri, 04 Dec 2026 23:00:13 GMT"
-    },
-    {
-      "id": "683f50580c8c4dd8",
-      "title": "How deadly riots in Indonesia's Papua region unfolded",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Police say at least 62 people were killed and more than 50 of them were civilians.",
-      "published": "Fri, 04 Dec 2026 16:00:32 GMT"
-    },
-    {
-      "id": "cfca6cb6de9dac77",
-      "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
-      "published": "Thu, 03 Dec 2026 17:17:29 GMT"
     },
     {
       "id": "be71bc8c69a7089f",
@@ -218,22 +227,40 @@
       "published": "Sat, 05 Dec 2026 01:42:21 GMT"
     },
     {
-      "id": "4e61f0147b23a2a0",
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "id": "24b1467680a609e6",
+      "title": "Do you need a back-up bank account? Why millions of people already have one",
       "source": "BBC",
       "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-      "published": "Fri, 04 Dec 2026 21:14:42 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+      "summary": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+      "published": "Sun, 06 Dec 2026 00:57:49 GMT"
     },
     {
-      "id": "a0c200bd362face4",
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "id": "bf7e44cba3785cad",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
       "source": "BBC",
       "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-      "published": "Sat, 05 Dec 2026 02:34:15 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+      "published": "Sat, 05 Dec 2026 10:59:40 GMT"
+    },
+    {
+      "id": "a18e9b2f9841394b",
+      "title": "Two British men freed after 18 years in Dubai prison",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Ryan Cornelius and Charles Ridley completed their original 10-year prison sentences in 2018, but UAE authorities extended their detention",
+      "published": "Sun, 06 Dec 2026 07:34:17 GMT"
+    },
+    {
+      "id": "bfdb02c04794e9c2",
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+      "published": "Sat, 05 Dec 2026 03:44:06 GMT"
     },
     {
       "id": "a96dc7cd6ecaeb80",
@@ -254,22 +281,13 @@
       "published": "Fri, 04 Dec 2026 13:26:00 GMT"
     },
     {
-      "id": "201b02b6042d536e",
-      "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+      "id": "4e61f0147b23a2a0",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
       "source": "BBC",
       "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
-      "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
-      "published": "Fri, 04 Dec 2026 12:17:21 GMT"
-    },
-    {
-      "id": "0ee167329570a7e3",
-      "title": "Why people see totally different social media comments",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
-      "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
-      "published": "Fri, 04 Dec 2026 00:14:54 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+      "published": "Fri, 04 Dec 2026 21:14:42 GMT"
     },
     {
       "id": "a41b47309b24b5dd",
@@ -279,6 +297,15 @@
       "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
       "summary": "Millions were affected by services being pulled offline, with officials slowly restoring systems.",
       "published": "Fri, 04 Dec 2026 19:29:18 GMT"
+    },
+    {
+      "id": "201b02b6042d536e",
+      "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+      "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+      "published": "Fri, 04 Dec 2026 12:17:21 GMT"
     },
     {
       "id": "4c22d08b0607c3d4",
@@ -434,31 +461,13 @@
       "published": "Thu, 03 Dec 2026 00:52:38 GMT"
     },
     {
-      "id": "1fc9d902cc71bf03",
-      "title": "Decision on Rosebank oil field likely to be pushed into next year",
+      "id": "0ee167329570a7e3",
+      "title": "Why people see totally different social media comments",
       "source": "BBC",
       "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
-      "summary": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
-      "published": "Wed, 02 Dec 2026 22:37:03 GMT"
-    },
-    {
-      "id": "38241f8adddb75a6",
-      "title": "Open second bank account in case of cyber shutdown, Britons told",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
-      "summary": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
-      "published": "Wed, 02 Dec 2026 14:48:03 GMT"
-    },
-    {
-      "id": "46d522bc06ac8acc",
-      "title": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
-      "summary": "Ford said owners \"can continue to drive their vehicles\" however urged people to stay alert for issues including the smell of exhaust fumes.",
-      "published": "Wed, 02 Dec 2026 21:35:09 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+      "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+      "published": "Fri, 04 Dec 2026 00:14:54 GMT"
     },
     {
       "id": "e8e679ef89a883b3",
@@ -569,6 +578,24 @@
       "published": "Wed, 11 Nov 2026 00:19:13 GMT"
     },
     {
+      "id": "ca9e2f32e64f9cd2",
+      "title": "'Mixed emotions' as bed poverty charity makes 20,000th delivery",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cqy0e56j442jo?at_medium=RSS&at_campaign=rss",
+      "summary": "Zarach founder Bex Wilson says she's gutted there's still such a need for support.",
+      "published": "Sun, 06 Dec 2026 07:30:21 GMT"
+    },
+    {
+      "id": "97bb51707a3fd383",
+      "title": "People going without heating due to 'diabolical' price of oil",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
+      "summary": "The latest data from the consumer council suggests 500 litres of home heating oil this week costs £485.36.",
+      "published": "Sun, 06 Dec 2026 00:04:01 GMT"
+    },
+    {
       "id": "910fc832c43b39dc",
       "title": "Community cafe tackles food poverty and isolation",
       "source": "BBC",
@@ -585,24 +612,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo?at_medium=RSS&at_campaign=rss",
       "summary": "Jacob's Well Appeal says it wants to help families who are struggling financially over Christmas.",
       "published": "Sat, 05 Dec 2026 07:16:33 GMT"
-    },
-    {
-      "id": "968cb8368f3a978c",
-      "title": "How much do you spend on a Secret Santa present?",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/videos/cv4gnr6kp3eeo?at_medium=RSS&at_campaign=rss",
-      "summary": "For this week's Money Question, we're asking people about Secret Santa presents - how much to spend and the worst present they've received.",
-      "published": "Fri, 04 Dec 2026 15:31:24 GMT"
-    },
-    {
-      "id": "fc5b4e85c67f3612",
-      "title": "'It's powerful to see yourself reflected on screen': Anthony Boyle on new film centring working-class voices",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/crq5vywwg971o?at_medium=RSS&at_campaign=rss",
-      "summary": "A new film set in Birmingham shows a group of friends realising that dreams and reality don't always match.",
-      "published": "Fri, 04 Dec 2026 11:44:26 GMT"
     },
     {
       "id": "27179cdad45769a7",
@@ -659,6 +668,15 @@
       "published": "Fri, 04 Dec 2026 18:04:45 GMT"
     },
     {
+      "id": "968cb8368f3a978c",
+      "title": "How much do you spend on a Secret Santa present?",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/videos/cv4gnr6kp3eeo?at_medium=RSS&at_campaign=rss",
+      "summary": "For this week's Money Question, we're asking people about Secret Santa presents - how much to spend and the worst present they've received.",
+      "published": "Fri, 04 Dec 2026 15:31:24 GMT"
+    },
+    {
       "id": "993f4e5de6bebd93",
       "title": "The Briefing Room",
       "source": "BBC",
@@ -686,6 +704,15 @@
       "published": "Tue, 01 Dec 2026 14:30:00 GMT"
     },
     {
+      "id": "854ff28b59ce9c27",
+      "title": "Hits, misses and hidden gems - the games that made 2026",
+      "source": "BBC",
+      "topic": "Technology",
+      "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+      "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
+      "published": "Sun, 06 Dec 2026 00:37:46 GMT"
+    },
+    {
       "id": "96345447d4b1c3cf",
       "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
       "source": "BBC",
@@ -693,15 +720,6 @@
       "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
       "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
       "published": "Sat, 05 Dec 2026 20:56:26 GMT"
-    },
-    {
-      "id": "bf7e44cba3785cad",
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "source": "BBC",
-      "topic": "Technology",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-      "published": "Sat, 05 Dec 2026 10:59:40 GMT"
     },
     {
       "id": "e4b76c62bde271b9",
@@ -738,15 +756,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
       "summary": "The government says agreements with game companies are not working, but stops short of legislation.",
       "published": "Fri, 04 Dec 2026 10:31:29 GMT"
-    },
-    {
-      "id": "4dfaa953d317f11c",
-      "title": "What is the threat to online security and how worried should we be?",
-      "source": "BBC",
-      "topic": "Technology",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
-      "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
-      "published": "Thu, 03 Dec 2026 17:33:59 GMT"
     },
     {
       "id": "4808b42aaf2604f8",
@@ -827,7 +836,25 @@
       "topic": "Science",
       "url": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss",
       "summary": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life.",
-      "published": "Sat, 05 Dec 2026 22:37:56 GMT"
+      "published": "Sun, 06 Dec 2026 08:02:46 GMT"
+    },
+    {
+      "id": "21498ff22f6a0260",
+      "title": "'An extraordinary year' for UK weather",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o?at_medium=RSS&at_campaign=rss",
+      "summary": "While November was the first colder-than-average month since January, temperatures for most of the year have been much higher than normal.",
+      "published": "Sun, 06 Dec 2026 06:25:01 GMT"
+    },
+    {
+      "id": "856d54ac13081c20",
+      "title": "Five celestial events to look out for this winter",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
+      "summary": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
+      "published": "Sun, 06 Dec 2026 00:49:54 GMT"
     },
     {
       "id": "56bb0e950f8f5415",
@@ -873,33 +900,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss",
       "summary": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas.",
       "published": "Fri, 04 Dec 2026 06:28:28 GMT"
-    },
-    {
-      "id": "89720f035239e431",
-      "title": "The survivor who still can't go home 100 days after Nepal flood",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/videos/cm2d975e95wgo?at_medium=RSS&at_campaign=rss",
-      "summary": "Laxmi Pandey and her family were filmed huddled on their balcony during the flood that swept through the Nepal-Tibet border in August.",
-      "published": "Fri, 04 Dec 2026 06:01:06 GMT"
-    },
-    {
-      "id": "9432b5d458c1ec37",
-      "title": "Carney abandons 2030 climate target as his major projects bill advances",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-      "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
-      "published": "Fri, 04 Dec 2026 01:41:18 GMT"
-    },
-    {
-      "id": "dedfb664df4dab3e",
-      "title": "How 2026 became one of the most extraordinary weather years on record",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
-      "summary": "From severe storms, drought, wildfires and extreme summer heatwaves, 2026 has seen some remarkable weather conditions, as Simon King explains",
-      "published": "Fri, 04 Dec 2026 00:56:00 GMT"
     }
   ],
   "audio_lessons": {
@@ -924,11 +924,11 @@
       "title": "BBC News",
       "description": "실제 뉴스 앵커의 5분 뉴스 보도",
       "feed_url": "https://podcast.voice.api.bbci.co.uk/rss/audio/p002vsmz?api_key=JqAy8fGqi8lpxLsr3WaGxyG31AZ5URMr",
-      "episode_title": "05/12/2026 22:01 GMT",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vf7djxvxp.mp3",
+      "episode_title": "06/12/2026 08:01 GMT",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vf7djz2cz.mp3",
       "transcript_url": "",
-      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl0g86yvj2",
-      "published": "Sat, 05 Dec 2026 22:06:00 GMT",
+      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl0g8701zc",
+      "published": "Sun, 06 Dec 2026 08:06:00 GMT",
       "duration": "300",
       "audio_available": true,
       "transcript_available": false
