@@ -1,23 +1,95 @@
 {
-  "updated_at": "2026-12-06T08:57:08.537614+00:00",
+  "updated_at": "2026-12-06T22:56:58.403323+00:00",
   "articles": [
     {
+      "id": "01e7f5ae70206ba2",
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+      "published": "Sun, 06 Dec 2026 10:51:18 GMT"
+    },
+    {
+      "id": "d9d7ff00c41bd3a3",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+      "published": "Sun, 06 Dec 2026 18:02:44 GMT"
+    },
+    {
+      "id": "d9e7646d830c6a25",
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+      "published": "Sun, 06 Dec 2026 16:45:33 GMT"
+    },
+    {
       "id": "a3442e871461726f",
-      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+      "title": "Hamas military chief killed in overnight Gaza strike",
       "source": "BBC",
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "summary": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-      "published": "Sun, 06 Dec 2026 08:13:55 GMT"
+      "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "published": "Sun, 06 Dec 2026 12:17:02 GMT"
     },
     {
-      "id": "b957c5cd42e58a3e",
-      "title": "US military executes Fort Hood attacker by firing squad",
+      "id": "8506ae9e444a904e",
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-      "published": "Sat, 05 Dec 2026 21:48:29 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+      "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
+      "published": "Sun, 06 Dec 2026 16:45:42 GMT"
+    },
+    {
+      "id": "e62fb43ae96eaa54",
+      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+      "summary": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
+      "published": "Sun, 06 Dec 2026 17:18:09 GMT"
+    },
+    {
+      "id": "a4810f2e19057d3b",
+      "title": "Gambian president wins third term in tight election",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+      "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
+      "published": "Sun, 06 Dec 2026 18:53:33 GMT"
+    },
+    {
+      "id": "49da557deb91c6cb",
+      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
+      "summary": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
+      "published": "Sun, 06 Dec 2026 17:18:08 GMT"
+    },
+    {
+      "id": "a77bafeba14f6b47",
+      "title": "Chicago Med star Marlyne Barrett dies aged 48",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+      "summary": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
+      "published": "Sun, 06 Dec 2026 12:09:52 GMT"
+    },
+    {
+      "id": "5ca97fd2359d7df0",
+      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
+      "published": "Sun, 06 Dec 2026 14:08:35 GMT"
     },
     {
       "id": "9d250f0c64fef8b3",
@@ -25,8 +97,8 @@
       "source": "BBC",
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
-      "published": "Sun, 06 Dec 2026 03:04:45 GMT"
+      "summary": "Police identified the surfer as 22-year-old Phillip Davies, local media report.",
+      "published": "Sun, 06 Dec 2026 13:24:41 GMT"
     },
     {
       "id": "29736c0cc5db0efa",
@@ -38,13 +110,22 @@
       "published": "Sun, 06 Dec 2026 03:21:21 GMT"
     },
     {
-      "id": "4148ddd94ea90e07",
-      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "id": "cc96f4e0924db413",
+      "title": "'Cutting contact with my family was devastating, but I found peace'",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-      "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
-      "published": "Sat, 05 Dec 2026 10:04:08 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
+      "summary": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
+      "published": "Sun, 06 Dec 2026 08:58:29 GMT"
+    },
+    {
+      "id": "bb4d5605ba5dc990",
+      "title": "Runner hurt in Colombia crash improving, say team",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Mike Humphreys is \"battling through states of consciousness\", reports his support team.",
+      "published": "Sun, 06 Dec 2026 19:42:03 GMT"
     },
     {
       "id": "2e96244ecf15393b",
@@ -54,6 +135,24 @@
       "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
       "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
       "published": "Sat, 05 Dec 2026 20:46:13 GMT"
+    },
+    {
+      "id": "b957c5cd42e58a3e",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "published": "Sat, 05 Dec 2026 21:48:29 GMT"
+    },
+    {
+      "id": "4148ddd94ea90e07",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+      "published": "Sat, 05 Dec 2026 10:04:08 GMT"
     },
     {
       "id": "796a49dbbd704344",
@@ -119,6 +218,24 @@
       "published": "Sat, 05 Dec 2026 03:48:08 GMT"
     },
     {
+      "id": "2bb11b63dd9f3c4c",
+      "title": "Watch: Destruction as tornadoes hit southern US states",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.",
+      "published": "Sun, 06 Dec 2026 21:27:27 GMT"
+    },
+    {
+      "id": "05dfc9c5994350df",
+      "title": "One year on from Bondi Beach shooting, Australia remembers",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+      "summary": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+      "published": "Sun, 06 Dec 2026 13:04:25 GMT"
+    },
+    {
       "id": "50fb741a5f0be058",
       "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
       "source": "BBC",
@@ -146,22 +263,13 @@
       "published": "Sat, 05 Dec 2026 06:56:25 GMT"
     },
     {
-      "id": "e0d9110ab9e5458e",
-      "title": "What we know about deadly accident at Russian nuclear centre",
+      "id": "6706288ddad515d3",
+      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
-      "summary": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
-      "published": "Fri, 04 Dec 2026 14:19:25 GMT"
-    },
-    {
-      "id": "4f232840cebf8139",
-      "title": "Why are Cubans scavenging for goods on a beach?",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss",
-      "summary": "The BBC's Will Grant explains what washed up and why - and how locals in the country's northwestern coast are responding.",
-      "published": "Fri, 04 Dec 2026 23:00:13 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+      "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
+      "published": "Sun, 06 Dec 2026 01:04:36 GMT"
     },
     {
       "id": "be71bc8c69a7089f",
@@ -191,40 +299,31 @@
       "published": "Fri, 04 Dec 2026 19:02:19 GMT"
     },
     {
-      "id": "905effc3bc8c7499",
-      "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+      "id": "05e9b670ee7a44ab",
+      "title": "The Pakistani dramas winning fans in India – despite the divide",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
-      "summary": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
-      "published": "Sat, 05 Dec 2026 06:02:51 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o?at_medium=RSS&at_campaign=rss",
+      "summary": "Indian viewers are embracing Pakistani dramas, drawn by relatable stories despite growing political tensions.",
+      "published": "Sat, 05 Dec 2026 23:02:49 GMT"
     },
     {
-      "id": "2d5db39382855437",
-      "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+      "id": "5a85df9b200eb199",
+      "title": "Business secretary warns against laws to slow AI development",
       "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
-      "summary": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy.",
-      "published": "Fri, 04 Dec 2026 20:03:12 GMT"
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+      "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+      "published": "Sun, 06 Dec 2026 14:43:37 GMT"
     },
     {
-      "id": "e34e03f9591091d8",
-      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+      "id": "0cb2467172f72104",
+      "title": "The powerful figures and detail behind Man City deception - over 958 pages",
       "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
-      "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
-      "published": "Sat, 05 Dec 2026 01:32:28 GMT"
-    },
-    {
-      "id": "1e8c40fd83659f39",
-      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
-      "summary": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
-      "published": "Sat, 05 Dec 2026 01:42:21 GMT"
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+      "summary": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
+      "published": "Sun, 06 Dec 2026 18:46:09 GMT"
     },
     {
       "id": "24b1467680a609e6",
@@ -236,40 +335,13 @@
       "published": "Sun, 06 Dec 2026 00:57:49 GMT"
     },
     {
-      "id": "bf7e44cba3785cad",
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-      "published": "Sat, 05 Dec 2026 10:59:40 GMT"
-    },
-    {
       "id": "a18e9b2f9841394b",
       "title": "Two British men freed after 18 years in Dubai prison",
       "source": "BBC",
       "topic": "Business",
       "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
-      "summary": "Ryan Cornelius and Charles Ridley completed their original 10-year prison sentences in 2018, but UAE authorities extended their detention",
-      "published": "Sun, 06 Dec 2026 07:34:17 GMT"
-    },
-    {
-      "id": "bfdb02c04794e9c2",
-      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-      "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
-      "published": "Sat, 05 Dec 2026 03:44:06 GMT"
-    },
-    {
-      "id": "a96dc7cd6ecaeb80",
-      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-      "summary": "Economists had expected the economy to add 90,000 in the month.",
-      "published": "Fri, 04 Dec 2026 14:59:42 GMT"
+      "summary": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.",
+      "published": "Sun, 06 Dec 2026 11:04:08 GMT"
     },
     {
       "id": "270f2503c36147f2",
@@ -279,6 +351,42 @@
       "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
       "summary": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
       "published": "Fri, 04 Dec 2026 13:26:00 GMT"
+    },
+    {
+      "id": "e34e03f9591091d8",
+      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+      "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+      "published": "Sat, 05 Dec 2026 01:32:28 GMT"
+    },
+    {
+      "id": "e1191c6b55f81d81",
+      "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
+      "summary": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
+      "published": "Sun, 06 Dec 2026 12:58:27 GMT"
+    },
+    {
+      "id": "bf7e44cba3785cad",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+      "published": "Sat, 05 Dec 2026 10:59:40 GMT"
+    },
+    {
+      "id": "a96dc7cd6ecaeb80",
+      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+      "summary": "Economists had expected the economy to add 90,000 in the month.",
+      "published": "Fri, 04 Dec 2026 14:59:42 GMT"
     },
     {
       "id": "4e61f0147b23a2a0",
@@ -306,6 +414,15 @@
       "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
       "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
       "published": "Fri, 04 Dec 2026 12:17:21 GMT"
+    },
+    {
+      "id": "bfdb02c04794e9c2",
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+      "published": "Sat, 05 Dec 2026 03:44:06 GMT"
     },
     {
       "id": "4c22d08b0607c3d4",
@@ -423,42 +540,6 @@
       "url": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
       "summary": "The Candy Kittens founder on the cost of taking shortcuts, and building a personal brand.",
       "published": "Thu, 03 Dec 2026 00:01:33 GMT"
-    },
-    {
-      "id": "1dff0333c380764a",
-      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
-      "summary": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
-      "published": "Thu, 03 Dec 2026 10:18:30 GMT"
-    },
-    {
-      "id": "cd47c0b504039c9d",
-      "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
-      "summary": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
-      "published": "Thu, 03 Dec 2026 00:31:07 GMT"
-    },
-    {
-      "id": "873fa9a5a2665fcf",
-      "title": "'Christmas arrives' for Alstom with £1.7bn rail deal",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
-      "summary": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.",
-      "published": "Thu, 03 Dec 2026 12:36:41 GMT"
-    },
-    {
-      "id": "07b45413380ff5bf",
-      "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
-      "summary": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
-      "published": "Thu, 03 Dec 2026 00:52:38 GMT"
     },
     {
       "id": "0ee167329570a7e3",
@@ -710,7 +791,7 @@
       "topic": "Technology",
       "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
       "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
-      "published": "Sun, 06 Dec 2026 00:37:46 GMT"
+      "published": "Sun, 06 Dec 2026 10:17:43 GMT"
     },
     {
       "id": "96345447d4b1c3cf",
@@ -819,87 +900,6 @@
       "url": "https://www.bbc.co.uk/iplayer/episode/m0034tjc?at_medium=RSS&at_campaign=rss",
       "summary": "Alasdair Keane is in Naples exploring how tech is transforming the America's Cup race.",
       "published": "Sat, 21 Nov 2026 01:00:00 GMT"
-    },
-    {
-      "id": "332f7fa7e6f224cf",
-      "title": "Tech Now",
-      "source": "BBC",
-      "topic": "Technology",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m0034hf1?at_medium=RSS&at_campaign=rss",
-      "summary": "Yasmin Morgan-Griffiths follows a team testing AI early warning systems for landslides.",
-      "published": "Sat, 14 Nov 2026 01:00:00 GMT"
-    },
-    {
-      "id": "c936d047427187dd",
-      "title": "Meet the goats soft-launching Scottish-grown cashmere",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss",
-      "summary": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life.",
-      "published": "Sun, 06 Dec 2026 08:02:46 GMT"
-    },
-    {
-      "id": "21498ff22f6a0260",
-      "title": "'An extraordinary year' for UK weather",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o?at_medium=RSS&at_campaign=rss",
-      "summary": "While November was the first colder-than-average month since January, temperatures for most of the year have been much higher than normal.",
-      "published": "Sun, 06 Dec 2026 06:25:01 GMT"
-    },
-    {
-      "id": "856d54ac13081c20",
-      "title": "Five celestial events to look out for this winter",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
-      "summary": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
-      "published": "Sun, 06 Dec 2026 00:49:54 GMT"
-    },
-    {
-      "id": "56bb0e950f8f5415",
-      "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
-      "summary": "The strongest El Niño on record is helping to drive extremes of weather around the world as Ben Rich explains.",
-      "published": "Sat, 05 Dec 2026 10:09:33 GMT"
-    },
-    {
-      "id": "5edfae8738ebfa0f",
-      "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroof.",
-      "published": "Fri, 04 Dec 2026 14:52:51 GMT"
-    },
-    {
-      "id": "46d0d0f8b122dc3a",
-      "title": "'I can't go home', Nepal flood survivor recalls",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Laxmi Pandey told BBC Verify she believed she would die as floodwaters swept around her family's home.",
-      "published": "Fri, 04 Dec 2026 11:37:49 GMT"
-    },
-    {
-      "id": "0ca701f4cf15a3df",
-      "title": "Dolphin sightings hit record levels off west coast of Scotland",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&at_campaign=rss",
-      "summary": "Common dolphins are also now the most frequently recorded cetacean – the collective name for whales, dolphins and porpoise - for the first time in the Hebrides.",
-      "published": "Fri, 04 Dec 2026 11:36:23 GMT"
-    },
-    {
-      "id": "b72f5d039e372dcd",
-      "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss",
-      "summary": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas.",
-      "published": "Fri, 04 Dec 2026 06:28:28 GMT"
     }
   ],
   "audio_lessons": {
@@ -924,11 +924,11 @@
       "title": "BBC News",
       "description": "실제 뉴스 앵커의 5분 뉴스 보도",
       "feed_url": "https://podcast.voice.api.bbci.co.uk/rss/audio/p002vsmz?api_key=JqAy8fGqi8lpxLsr3WaGxyG31AZ5URMr",
-      "episode_title": "06/12/2026 08:01 GMT",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vf7djz2cz.mp3",
+      "episode_title": "06/12/2026 22:01 GMT",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vf7dk0rts.mp3",
       "transcript_url": "",
-      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl0g8701zc",
-      "published": "Sun, 06 Dec 2026 08:06:00 GMT",
+      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl0g871rf5",
+      "published": "Sun, 06 Dec 2026 22:06:00 GMT",
       "duration": "300",
       "audio_available": true,
       "transcript_available": false
