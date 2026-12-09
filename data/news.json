@@ -1,14 +1,77 @@
 {
-  "updated_at": "2026-12-09T09:58:16.561717+00:00",
+  "updated_at": "2026-12-09T23:18:41.098109+00:00",
   "articles": [
+    {
+      "id": "f9e09f50a23d32d3",
+      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+      "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+      "published": "Wed, 09 Dec 2026 21:41:34 GMT"
+    },
+    {
+      "id": "93d435af5717f8b3",
+      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+      "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
+      "published": "Wed, 09 Dec 2026 19:25:51 GMT"
+    },
+    {
+      "id": "dba091e26113d886",
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+      "published": "Wed, 09 Dec 2026 21:02:37 GMT"
+    },
     {
       "id": "b6f7d6d4d5f93ecb",
       "title": "Iran in public shutdown over flu outbreak and gas shortages",
       "source": "BBC",
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-      "summary": "This comes ahead of a winter Iran says will be worse because of attacks on its gas infrastructure.",
-      "published": "Wed, 09 Dec 2026 07:55:55 GMT"
+      "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+      "published": "Wed, 09 Dec 2026 12:49:43 GMT"
+    },
+    {
+      "id": "b1e3fe24fc008abf",
+      "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+      "summary": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record.",
+      "published": "Wed, 09 Dec 2026 19:29:10 GMT"
+    },
+    {
+      "id": "65896e5cac3a46d5",
+      "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+      "summary": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
+      "published": "Wed, 09 Dec 2026 15:45:58 GMT"
+    },
+    {
+      "id": "245c981f48d89547",
+      "title": "Elephant grave offers rare glimpse into life of early humans",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
+      "summary": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
+      "published": "Wed, 09 Dec 2026 16:15:16 GMT"
+    },
+    {
+      "id": "df6ebe13072f3d78",
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "published": "Wed, 09 Dec 2026 13:08:04 GMT"
     },
     {
       "id": "168b07007d8d5ae1",
@@ -17,34 +80,16 @@
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
       "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
-      "published": "Wed, 09 Dec 2026 08:23:34 GMT"
+      "published": "Wed, 09 Dec 2026 10:33:42 GMT"
     },
     {
-      "id": "a108088d9a5d68a9",
-      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "id": "9c48e4c91b4fcdf0",
+      "title": "TikTok first company to be fined under Australia's social media ban",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-      "published": "Tue, 08 Dec 2026 17:47:05 GMT"
-    },
-    {
-      "id": "f415deb6a9ac9647",
-      "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
-      "summary": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
-      "published": "Wed, 09 Dec 2026 05:54:58 GMT"
-    },
-    {
-      "id": "ba8f0df3ef454fe1",
-      "title": "Far right takes power in German state for first time since World War Two",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
-      "published": "Tue, 08 Dec 2026 16:56:50 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+      "summary": "The firm failed to hand over documents as Australia investigates breaches of its law, the government says.",
+      "published": "Wed, 09 Dec 2026 11:01:36 GMT"
     },
     {
       "id": "35bebc41092bb514",
@@ -56,6 +101,15 @@
       "published": "Tue, 08 Dec 2026 18:58:15 GMT"
     },
     {
+      "id": "a753af5c5c67479d",
+      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+      "summary": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
+      "published": "Wed, 09 Dec 2026 14:14:29 GMT"
+    },
+    {
       "id": "e613078a766525c7",
       "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
       "source": "BBC",
@@ -63,6 +117,15 @@
       "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
       "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
       "published": "Tue, 08 Dec 2026 19:15:56 GMT"
+    },
+    {
+      "id": "a108088d9a5d68a9",
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "published": "Tue, 08 Dec 2026 17:47:05 GMT"
     },
     {
       "id": "2a0f1a58dc388972",
@@ -182,40 +245,13 @@
       "published": "Mon, 07 Dec 2026 17:08:23 GMT"
     },
     {
-      "id": "07954f8d14719eb5",
-      "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+      "id": "2a9d5ea791951a7c",
+      "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
-      "summary": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
-      "published": "Tue, 08 Dec 2026 12:34:08 GMT"
-    },
-    {
-      "id": "881b34dbb2639003",
-      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-      "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
-      "published": "Tue, 08 Dec 2026 10:17:17 GMT"
-    },
-    {
-      "id": "7adb4eb252630644",
-      "title": "Snubs and surprises from this year's Golden Globe nominations",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/videos/crq8lw1p87y4o?at_medium=RSS&at_campaign=rss",
-      "summary": "Christopher Nolan's film epic The Odyssey leads with nine nominations, as Hollywood's awards season gets fully under way.",
-      "published": "Mon, 07 Dec 2026 21:19:41 GMT"
-    },
-    {
-      "id": "ba93798e5fc92a56",
-      "title": "White House uses $300m in settlement funds for Trump's DC projects",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
-      "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
-      "published": "Mon, 07 Dec 2026 20:59:09 GMT"
+      "url": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
+      "summary": "The strapless evening dress was worn by the princess to a dinner in 1994, hours after the then-Prince Charles admitted to an affair during their marriage.",
+      "published": "Wed, 09 Dec 2026 16:55:04 GMT"
     },
     {
       "id": "dd79db1d4a28682a",
@@ -227,22 +263,13 @@
       "published": "Wed, 09 Dec 2026 09:31:05 GMT"
     },
     {
-      "id": "b096552947a5dfaa",
-      "title": "How AfD's Ulrich Siegmund made history in Germany after election win",
+      "id": "6d0092230c09a859",
+      "title": "Watch: Rare twin tropical cyclones in the Indian Ocean",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss",
-      "summary": "The former air freshener salesman became the first state premier from a far-right party in the country's post-war era.",
-      "published": "Tue, 08 Dec 2026 16:34:44 GMT"
-    },
-    {
-      "id": "24c743fc6882a798",
-      "title": "Moment French billionaire is slapped in the face as he arrives at court",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
-      "summary": "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.",
-      "published": "Tue, 08 Dec 2026 02:05:35 GMT"
+      "url": "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss",
+      "summary": "Rare twin tropical cyclones have formed in the Indian Ocean as Tomasz Schafernaker explains.",
+      "published": "Wed, 09 Dec 2026 13:41:24 GMT"
     },
     {
       "id": "27a300c7270482f4",
@@ -261,6 +288,15 @@
       "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
       "summary": "President Trump has posted several AI-generated images of a proposed promenade in Washington DC.",
       "published": "Tue, 08 Dec 2026 22:09:55 GMT"
+    },
+    {
+      "id": "6bccadd5bec8f95f",
+      "title": "They exposed alleged corruption, now two Nigerian journalists face prison",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c6grepy1xyxxo?at_medium=RSS&at_campaign=rss",
+      "summary": "The two journalists initially faced 12 charges, including criminal defamation and conspiracy but prosecutors dropped seven after the defence challenged them.",
+      "published": "Wed, 09 Dec 2026 12:16:54 GMT"
     },
     {
       "id": "ff1d22b157083b40",
@@ -299,40 +335,40 @@
       "published": "Tue, 08 Dec 2026 23:10:52 GMT"
     },
     {
-      "id": "a677ba5900d56ab6",
-      "title": "India wants to be a chip powerhouse. What's standing in its way?",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
-      "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
-      "published": "Mon, 07 Dec 2026 00:28:13 GMT"
-    },
-    {
-      "id": "387e00ce4f74415c",
-      "title": "JCB boss called before MPs over claims its diggers are being sold to Russia",
+      "id": "29b07a9029c8bee2",
+      "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
       "source": "BBC",
       "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
-      "summary": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
-      "published": "Wed, 09 Dec 2026 07:34:38 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
+      "published": "Wed, 09 Dec 2026 23:14:14 GMT"
     },
     {
-      "id": "842ef9e7b689cf99",
-      "title": "Are you one of the millions who will get a £10 Christmas bonus?",
+      "id": "099188dc1b6a7766",
+      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
       "source": "BBC",
       "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.",
-      "published": "Wed, 09 Dec 2026 00:00:11 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+      "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+      "published": "Wed, 09 Dec 2026 19:05:08 GMT"
     },
     {
-      "id": "df6ebe13072f3d78",
-      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "id": "505938985f46da93",
+      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
       "source": "BBC",
       "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-      "published": "Wed, 09 Dec 2026 09:49:37 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+      "summary": "Other personal information including names and dates of birth was compromised in the incident.",
+      "published": "Wed, 09 Dec 2026 19:19:54 GMT"
+    },
+    {
+      "id": "cb47a0395a2aefc6",
+      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+      "summary": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
+      "published": "Wed, 09 Dec 2026 17:45:48 GMT"
     },
     {
       "id": "977a6aca51c18642",
@@ -344,6 +380,42 @@
       "published": "Wed, 09 Dec 2026 00:00:08 GMT"
     },
     {
+      "id": "387e00ce4f74415c",
+      "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+      "summary": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
+      "published": "Wed, 09 Dec 2026 20:30:14 GMT"
+    },
+    {
+      "id": "417e8ea5f8739dd6",
+      "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
+      "published": "Wed, 09 Dec 2026 21:05:59 GMT"
+    },
+    {
+      "id": "8cb15b294d6cd3f1",
+      "title": "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss",
+      "summary": "The scandal hasn't done Abu Dhabi's reputation in the UK any good, but whether that applies more broadly is up for debate.",
+      "published": "Wed, 09 Dec 2026 14:44:10 GMT"
+    },
+    {
+      "id": "842ef9e7b689cf99",
+      "title": "Are you one of the millions who will get a £10 Christmas bonus?",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
+      "summary": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.",
+      "published": "Wed, 09 Dec 2026 00:00:11 GMT"
+    },
+    {
       "id": "f2a11b9a957d6668",
       "title": "Ferrari boss says controversial EV was launched in wrong colour",
       "source": "BBC",
@@ -351,6 +423,15 @@
       "url": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
       "summary": "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.",
       "published": "Wed, 09 Dec 2026 09:57:07 GMT"
+    },
+    {
+      "id": "4d072d73ae752ba4",
+      "title": "L&G confirms it will lose more than 300 staff",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cqly4prvdv36o?at_medium=RSS&at_campaign=rss",
+      "summary": "The latest announcement is part of the company's job cuts plan unveiled in September.",
+      "published": "Wed, 09 Dec 2026 11:17:27 GMT"
     },
     {
       "id": "55f95a1336324c25",
@@ -369,6 +450,15 @@
       "url": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
       "summary": "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year.",
       "published": "Tue, 08 Dec 2026 15:47:05 GMT"
+    },
+    {
+      "id": "881b34dbb2639003",
+      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+      "published": "Tue, 08 Dec 2026 10:17:17 GMT"
     },
     {
       "id": "9953666cc23a9b4b",
@@ -416,6 +506,15 @@
       "published": "Mon, 07 Dec 2026 14:50:45 GMT"
     },
     {
+      "id": "24c743fc6882a798",
+      "title": "Moment French billionaire is slapped in the face as he arrives at court",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
+      "summary": "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.",
+      "published": "Tue, 08 Dec 2026 02:05:35 GMT"
+    },
+    {
       "id": "e298c5fdaa780e12",
       "title": "Warning ticket prices will rise if more budget airlines collapse",
       "source": "BBC",
@@ -423,69 +522,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
       "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
       "published": "Mon, 07 Dec 2026 09:09:20 GMT"
-    },
-    {
-      "id": "493b00bdfd78656b",
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-      "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
-      "published": "Mon, 07 Dec 2026 21:16:30 GMT"
-    },
-    {
-      "id": "e734eea94b9ac7f5",
-      "title": "Are you already spending too much? Here's how to stop",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
-      "summary": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
-      "published": "Mon, 07 Dec 2026 09:11:39 GMT"
-    },
-    {
-      "id": "1aa0712a85eb8ebd",
-      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
-      "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
-      "published": "Mon, 07 Dec 2026 10:47:52 GMT"
-    },
-    {
-      "id": "423c82f667c90a75",
-      "title": "New 23-hour-a-day Wall Street trading kicks off",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
-      "published": "Mon, 07 Dec 2026 11:56:44 GMT"
-    },
-    {
-      "id": "6706288ddad515d3",
-      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-      "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
-      "published": "Sun, 06 Dec 2026 01:04:36 GMT"
-    },
-    {
-      "id": "5a85df9b200eb199",
-      "title": "Business secretary warns against laws to slow AI development",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
-      "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
-      "published": "Sun, 06 Dec 2026 14:43:37 GMT"
-    },
-    {
-      "id": "24b1467680a609e6",
-      "title": "Do you need a back-up bank account? Why millions of people already have one",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
-      "summary": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
-      "published": "Sun, 06 Dec 2026 00:57:49 GMT"
     },
     {
       "id": "0ee167329570a7e3",
@@ -578,13 +614,31 @@
       "published": "Fri, 20 Nov 2026 07:32:19 GMT"
     },
     {
+      "id": "9047e0562381dc82",
+      "title": "Third of adults struggle financially, survey says",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/c6x291k9198go?at_medium=RSS&at_campaign=rss",
+      "summary": "A survey says 31% of adults reported financial difficulties, a similar proportion to 2025 (30%).",
+      "published": "Wed, 09 Dec 2026 15:52:06 GMT"
+    },
+    {
       "id": "0fd4af9e1bc2c4e4",
       "title": "Living wage campaign sets higher rate for 2027",
       "source": "BBC",
       "topic": "Business",
       "url": "https://www.bbc.co.uk/news/articles/ck79248w3077o?at_medium=RSS&at_campaign=rss",
       "summary": "The Jersey Living Wage Campaign has decided what minimum income is needed to meet basic needs.",
-      "published": "Wed, 09 Dec 2026 07:55:27 GMT"
+      "published": "Wed, 09 Dec 2026 15:40:05 GMT"
+    },
+    {
+      "id": "993af833b5a6b966",
+      "title": "How could you get a £10 Christmas bonus?",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/videos/ck9d7327qj26o?at_medium=RSS&at_campaign=rss",
+      "summary": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas",
+      "published": "Wed, 09 Dec 2026 14:56:28 GMT"
     },
     {
       "id": "6863c154b711d5f5",
@@ -597,30 +651,12 @@
     },
     {
       "id": "bb87ee4d5437b37e",
-      "title": "Fears over climate change impact on sugar prices",
+      "title": "Could climate change push up sugar prices?",
       "source": "BBC",
       "topic": "Business",
       "url": "https://www.bbc.co.uk/news/articles/cj4gndlx5e7wo?at_medium=RSS&at_campaign=rss",
       "summary": "Slough sugar factory warns climate change could drive up prices.",
       "published": "Wed, 09 Dec 2026 06:25:53 GMT"
-    },
-    {
-      "id": "80e31cf8108e0b7a",
-      "title": "Toy swap event cuts Christmas costs and waste",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2z40dzllo?at_medium=RSS&at_campaign=rss",
-      "summary": "Organisers described the event as \"heaving\" and a \"win-win\" for families.",
-      "published": "Wed, 09 Dec 2026 06:23:37 GMT"
-    },
-    {
-      "id": "af8244470c2855d6",
-      "title": "'Sikh temple helped my mum at Christmas'",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cwdr105045xno?at_medium=RSS&at_campaign=rss",
-      "summary": "Families in one of the most deprived areas of Warwickshire are benefiting from local goodwill.",
-      "published": "Wed, 09 Dec 2026 06:08:25 GMT"
     },
     {
       "id": "27179cdad45769a7",
@@ -668,6 +704,15 @@
       "published": "Tue, 30 Jun 2026 23:05:19 GMT"
     },
     {
+      "id": "6c82dcd614ef4a94",
+      "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+      "summary": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\".",
+      "published": "Wed, 09 Dec 2026 19:12:42 GMT"
+    },
+    {
       "id": "afeeb9f50018a3db",
       "title": "Trump given NBA championship ring",
       "source": "BBC",
@@ -677,49 +722,22 @@
       "published": "Tue, 08 Dec 2026 12:59:47 GMT"
     },
     {
-      "id": "a993c7ac86833196",
-      "title": "What does Bezos investment mean for Liverpool?",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ck4gnxrxz34qo?at_medium=RSS&at_campaign=rss",
-      "summary": "BBC Sport's Sam Harris breaks down Jeff Bezos' new investment into Liverpool.",
-      "published": "Mon, 07 Dec 2026 14:06:15 GMT"
-    },
-    {
-      "id": "502c63d02c085c1f",
-      "title": "Business Daily",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct8ggw?at_medium=RSS&at_campaign=rss",
-      "summary": "What does Jensen Huang's return at Nvidia reveal about the tech sector's star founders?",
-      "published": "Sun, 06 Dec 2026 21:30:00 GMT"
-    },
-    {
-      "id": "33f3a79f6d62fa56",
-      "title": "Money Box",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/sounds/play/m003584k?at_medium=RSS&at_campaign=rss",
-      "summary": "Help for more water customers as consumers get more powers.",
-      "published": "Sat, 05 Dec 2026 12:30:00 GMT"
-    },
-    {
-      "id": "dbb67e0c2b1ee3e9",
-      "title": "Hacking suspects face online curbs in UK cyber crime action plan",
-      "source": "BBC",
-      "topic": "Technology",
-      "url": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
-      "summary": "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan.",
-      "published": "Wed, 09 Dec 2026 09:55:25 GMT"
-    },
-    {
       "id": "68361ac2a332c337",
       "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
       "source": "BBC",
       "topic": "Technology",
       "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
       "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
-      "published": "Wed, 09 Dec 2026 06:45:37 GMT"
+      "published": "Wed, 09 Dec 2026 13:09:45 GMT"
+    },
+    {
+      "id": "dbb67e0c2b1ee3e9",
+      "title": "Hacking suspects face online curbs in UK cyber-crime action plan",
+      "source": "BBC",
+      "topic": "Technology",
+      "url": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
+      "summary": "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan.",
+      "published": "Wed, 09 Dec 2026 10:44:41 GMT"
     },
     {
       "id": "6f1bfabc393813c0",
@@ -738,15 +756,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
       "summary": "The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube.",
       "published": "Tue, 08 Dec 2026 17:14:28 GMT"
-    },
-    {
-      "id": "c60445c896fe722a",
-      "title": "Seven key questions about the UK's social media ban for under-16s",
-      "source": "BBC",
-      "topic": "Technology",
-      "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
-      "summary": "When will the social media ban come in, what's included, how will age checks work and other questions answered.",
-      "published": "Tue, 08 Dec 2026 09:59:39 GMT"
     },
     {
       "id": "f4a451ae733af4bc",
@@ -821,6 +830,15 @@
       "published": "Sat, 14 Nov 2026 01:00:00 GMT"
     },
     {
+      "id": "e7659e0547650a4f",
+      "title": "Tiny footprints lead to new nests of the elusive dormouse",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/cmz742w13v29o?at_medium=RSS&at_campaign=rss",
+      "summary": "More than 30 volunteers spent six months on the Gower Peninsula looking for signs of the fluffy creature.",
+      "published": "Wed, 09 Dec 2026 11:25:28 GMT"
+    },
+    {
       "id": "903b3273a21cff31",
       "title": "Scotland's climate risk outpacing preparedness, advisors warn",
       "source": "BBC",
@@ -882,24 +900,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo?at_medium=RSS&at_campaign=rss",
       "summary": "Recovery is driven by legal protections, reduced pollution and wider conservation, an environmental body says.",
       "published": "Mon, 07 Dec 2026 06:30:24 GMT"
-    },
-    {
-      "id": "856d54ac13081c20",
-      "title": "Five celestial events to look out for this winter",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
-      "summary": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
-      "published": "Sun, 06 Dec 2026 09:49:06 GMT"
-    },
-    {
-      "id": "c936d047427187dd",
-      "title": "Meet the goats soft-launching Scottish-grown cashmere",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss",
-      "summary": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life.",
-      "published": "Sun, 06 Dec 2026 08:02:46 GMT"
     }
   ],
   "audio_lessons": {
@@ -909,12 +909,12 @@
       "title": "Learning English from the News",
       "description": "학습자를 위한 뉴스 영어 콘텐츠",
       "feed_url": "https://podcasts.files.bbci.co.uk/p05hw4bq.rss",
-      "episode_title": "Spain's election explained",
-      "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pr15xs.mp3",
+      "episode_title": "Social media ban for under 16s in UK",
+      "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps8wjq.mp3",
       "transcript_url": "",
-      "episode_url": "http://www.bbc.co.uk/programmes/p0pr17tr",
-      "published": "Wed, 02 Dec 2026 12:46:00 +0000",
-      "duration": "523",
+      "episode_url": "http://www.bbc.co.uk/programmes/p0ps8y33",
+      "published": "Wed, 09 Dec 2026 12:01:00 +0000",
+      "duration": "440",
       "audio_available": true,
       "transcript_available": false
     },
@@ -924,11 +924,11 @@
       "title": "BBC News",
       "description": "실제 뉴스 앵커의 5분 뉴스 보도",
       "feed_url": "https://podcast.voice.api.bbci.co.uk/rss/audio/p002vsmz?api_key=JqAy8fGqi8lpxLsr3WaGxyG31AZ5URMr",
-      "episode_title": "09/12/2026 09:01 GMT",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vflnvcr3k.mp3",
+      "episode_title": "09/12/2026 23:01 GMT",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vflnvffkc.mp3",
       "transcript_url": "",
-      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl0tjjdqpy",
-      "published": "Wed, 09 Dec 2026 09:06:00 GMT",
+      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl0tjjgf4r",
+      "published": "Wed, 09 Dec 2026 23:06:00 GMT",
       "duration": "300",
       "audio_available": true,
       "transcript_available": false
