@@ -3,17 +3,17 @@
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#f5f5f7"><meta name="apple-mobile-web-app-capable" content="yes">
-  <link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css?v=3">
   <title>Expression Lab</title>
 </head>
 <body>
 <main class="app">
-  <header class="topbar"><div><p class="eyebrow">DAILY NEWS ENGLISH</p><h1>Expression Lab</h1><p class="subtitle">오늘 배운 표현을 내 것으로.</p></div><div class="avatar" aria-hidden="true">Aa</div></header>
+  <header class="topbar"><div><p class="eyebrow">DAILY NEWS ENGLISH</p><h1>Expression Lab</h1><p class="subtitle">오늘 배운 표현을 내 것으로.</p></div></header>
   <nav class="tabs" aria-label="메인 메뉴"><button data-tab="home" class="active">홈</button><button data-tab="learn">탐색</button><button data-tab="practice">연습</button><button data-tab="archive">보관함</button></nav>
   <section id="home" class="view">
-    <div class="welcome"><div class="welcome-copy"><p class="eyebrow">YOUR DAILY PRACTICE</p><h2>조금씩 익히고,<br>자연스럽게 말하기.</h2><p>표현을 발견하고 직접 문장으로 만들어 보세요.</p><button id="startPractice" class="primary">오늘의 연습 시작 <span>→</span></button></div><div class="welcome-mark" aria-hidden="true">A<span>↗</span></div></div>
+    <div class="welcome"><div class="welcome-copy"><p class="eyebrow">YOUR DAILY PRACTICE</p><h2>조금씩 익히고,<br>자연스럽게 말하기.</h2><p>표현을 발견하고 직접 문장으로 만들어 보세요.</p><button id="startPractice" class="primary">오늘의 연습 시작 <span>→</span></button></div></div>
     <div class="section-heading"><div><p class="eyebrow">YOUR LIBRARY</p><h2>나의 학습 현황</h2></div></div>
-    <div class="stats"><article><span class="stat-icon">Aa</span><strong id="total">0</strong><span>전체 표현</span></article><article><span class="stat-icon">♡</span><strong id="savedCount">0</strong><span>저장한 표현</span></article><article><span class="stat-icon">↻</span><strong id="wrongCount">0</strong><span>다시 볼 표현</span></article></div>
+    <div class="stats"><article><span class="stat-icon">✳</span><strong id="total">0</strong><span>전체 표현</span></article><article><span class="stat-icon">♡</span><strong id="savedCount">0</strong><span>저장한 표현</span></article><article><span class="stat-icon">↻</span><strong id="wrongCount">0</strong><span>다시 볼 표현</span></article></div>
     <div class="section-heading"><div><p class="eyebrow">PICKED FOR YOU</p><h2>오늘의 표현</h2></div><button class="text-button" data-go="learn">모두 보기 <span>→</span></button></div>
     <div id="daily" class="expression-stack"></div>
   </section>
