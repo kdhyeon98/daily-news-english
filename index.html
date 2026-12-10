@@ -1,9 +1,26 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5f5f7"><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css"><title>Daily News English · Expression Lab</title></head>
-<body><main class="app"><header><p class="eyebrow">DAILY NEWS ENGLISH</p><h1>Expression Lab</h1><p>뉴스와 대화에서 배운 표현을 저장하고 익혀요.</p></header>
-<nav><button data-tab="home" class="active">홈</button><button data-tab="learn">표현 학습</button><button data-tab="practice">연습</button><button data-tab="archive">보관함</button></nav>
-<section id="home" class="view"><div class="hero"><h2>오늘의 표현 공부</h2><p id="summary">표현을 익히고 직접 써보세요.</p><button id="startPractice">퀴즈 시작</button></div><div class="stats"><article><strong id="total">0</strong><span>전체 표현</span></article><article><strong id="savedCount">0</strong><span>저장한 표현</span></article><article><strong id="wrongCount">0</strong><span>복습할 표현</span></article></div><h2>오늘 추천</h2><div id="daily"></div></section>
-<section id="learn" class="view hidden"><input id="search" placeholder="표현·뜻 검색"><select id="filter"><option value="all">전체 유형</option><option value="phrase">구문</option><option value="collocation">콜로케이션</option><option value="idiom">숙어</option></select><div id="expressionList"></div></section>
-<section id="practice" class="view hidden"><div class="panel"><p class="eyebrow">RECALL PRACTICE</p><h2 id="quizMeaning">뜻을 보고 영어 표현을 떠올려 보세요.</h2><div id="choices"></div><p id="feedback"></p><button id="next">다음 문제</button></div><div class="panel"><h2>직접 영작</h2><p id="writingPrompt">오늘 배운 표현을 사용해 문장을 만들어 보세요.</p><textarea id="writing" placeholder="Write your own sentence..."></textarea><button id="saveWriting">문장 기록</button><p id="writingFeedback"></p></div></section>
-<section id="archive" class="view hidden"><h2>저장한 표현</h2><div id="savedList"></div><h2>ChatGPT에서 표현 가져오기</h2><p>한 줄에 하나씩 <code>표현 | 뜻 | 예문</code> 형식으로 붙여넣으세요.</p><textarea id="importText" placeholder="to make ends meet | 생활비를 벌다 | They work two jobs to make ends meet."></textarea><button id="import">가져오기</button><button id="export">JSON 백업</button><label class="upload">JSON 복원 <input type="file" id="restore" accept=".json,application/json"></label><p id="archiveFeedback"></p><h2>내 학습 기록</h2><div id="records"></div></section>
-</main><dialog id="detail"><div id="detailContent"></div><button id="closeDetail">닫기</button></dialog><script src="app.js"></script></body></html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f5f5f7"><meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+  <title>Expression Lab</title>
+</head>
+<body>
+<main class="app">
+  <header class="topbar"><div><p class="eyebrow">DAILY NEWS ENGLISH</p><h1>Expression Lab</h1><p class="subtitle">오늘 배운 표현을 내 것으로.</p></div><div class="avatar" aria-hidden="true">Aa</div></header>
+  <nav class="tabs" aria-label="메인 메뉴"><button data-tab="home" class="active">홈</button><button data-tab="learn">탐색</button><button data-tab="practice">연습</button><button data-tab="archive">보관함</button></nav>
+  <section id="home" class="view">
+    <div class="welcome"><div class="welcome-copy"><p class="eyebrow">YOUR DAILY PRACTICE</p><h2>조금씩 익히고,<br>자연스럽게 말하기.</h2><p>표현을 발견하고 직접 문장으로 만들어 보세요.</p><button id="startPractice" class="primary">오늘의 연습 시작 <span>→</span></button></div><div class="welcome-mark" aria-hidden="true">A<span>↗</span></div></div>
+    <div class="section-heading"><div><p class="eyebrow">YOUR LIBRARY</p><h2>나의 학습 현황</h2></div></div>
+    <div class="stats"><article><span class="stat-icon">Aa</span><strong id="total">0</strong><span>전체 표현</span></article><article><span class="stat-icon">♡</span><strong id="savedCount">0</strong><span>저장한 표현</span></article><article><span class="stat-icon">↻</span><strong id="wrongCount">0</strong><span>다시 볼 표현</span></article></div>
+    <div class="section-heading"><div><p class="eyebrow">PICKED FOR YOU</p><h2>오늘의 표현</h2></div><button class="text-button" data-go="learn">모두 보기 <span>→</span></button></div>
+    <div id="daily" class="expression-stack"></div>
+  </section>
+  <section id="learn" class="view hidden"><div class="page-heading"><p class="eyebrow">DISCOVER</p><h2>표현 탐색</h2><p>뉴스와 일상에서 자주 쓰이는 자연스러운 표현.</p></div><div class="search-wrap"><span>⌕</span><input id="search" placeholder="표현이나 뜻 검색" autocomplete="off"></div><select id="filter" aria-label="표현 유형"><option value="all">모든 유형</option><option value="phrase">실전 구문</option><option value="collocation">콜로케이션</option><option value="idiom">숙어</option></select><div id="expressionList" class="expression-stack"></div></section>
+  <section id="practice" class="view hidden"><div class="page-heading"><p class="eyebrow">PRACTICE</p><h2>기억에서 꺼내기</h2><p>뜻을 보고 알맞은 영어 표현을 선택하세요.</p></div><div class="panel quiz-panel"><div class="question-label">MEANING</div><h3 id="quizMeaning">뜻을 보고 영어 표현을 떠올려 보세요.</h3><div id="choices" class="choices"></div><p id="feedback" class="feedback" aria-live="polite"></p><button id="next" class="secondary full">다음 문제 <span>→</span></button></div><div class="panel writing-panel"><p class="eyebrow">MAKE IT YOURS</p><h3>직접 문장 만들기</h3><p id="writingPrompt">오늘 배운 표현을 사용해 나만의 문장을 써보세요.</p><textarea id="writing" placeholder="Write your own sentence..."></textarea><button id="saveWriting" class="primary full">문장 기록하기</button><p id="writingFeedback" class="feedback"></p></div></section>
+  <section id="archive" class="view hidden"><div class="page-heading"><p class="eyebrow">YOUR COLLECTION</p><h2>보관함</h2><p>저장한 표현과 나의 학습 기록.</p></div><div id="savedList" class="expression-stack"></div><div class="panel import-panel"><p class="eyebrow">QUICK IMPORT</p><h3>표현 한 번에 가져오기</h3><p>ChatGPT에서 배운 표현을 아래 형식으로 붙여넣으세요.</p><p class="format">표현 <span>|</span> 뜻 <span>|</span> 예문</p><textarea id="importText" placeholder="to make ends meet | 생활비를 벌다 | They work two jobs to make ends meet."></textarea><button id="import" class="primary full">표현 가져오기</button><p id="archiveFeedback" class="feedback"></p></div><div class="panel data-panel"><h3>데이터 관리</h3><p>기기에 저장된 학습 데이터를 백업하거나 복원할 수 있어요.</p><div class="button-row"><button id="export" class="secondary">JSON 백업</button><label class="upload secondary">JSON 복원<input type="file" id="restore" accept=".json,application/json"></label></div></div><div class="section-heading"><div><p class="eyebrow">RECENT ACTIVITY</p><h2>최근 기록</h2></div></div><div id="records" class="expression-stack"></div></section>
+</main>
+<dialog id="detail"><div id="detailContent"></div><button id="closeDetail" class="secondary full">닫기</button></dialog>
+<script src="app.js"></script>
+</body></html>

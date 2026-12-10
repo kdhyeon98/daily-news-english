@@ -11,4 +11,4 @@ $('saveWriting').onclick=()=>{let text=$('writing').value.trim();if(text){state.
 $('import').onclick=()=>{let n=0;for(let line of $('importText').value.split('\n')){let [term,meaning,example]=line.split('|').map(x=>x.trim());if(term&&meaning){state.custom.push({id:'c'+Date.now()+n++,term,meaning,example:example||'',type:'custom',level:'saved'});}}persist();$('archiveFeedback').textContent=`${n}개 표현을 가져왔어요.`;$('importText').value=''};
 $('export').onclick=()=>{let blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='expression-lab-backup.json';a.click();URL.revokeObjectURL(a.href)};
 $('restore').onchange=async e=>{try{state=JSON.parse(await e.target.files[0].text());persist();$('archiveFeedback').textContent='복원 완료'}catch{$('archiveFeedback').textContent='JSON 파일을 읽지 못했어요'}};
-init();
+init();document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>document.querySelector(`[data-tab="${b.dataset.go}"]`).click());
