@@ -1,0 +1,272 @@
+[
+  {
+    "id": "e001",
+    "term": "to put something into perspective",
+    "meaning": "어떤 것을 더 넓은 맥락에서 이해하게 하다",
+    "pattern": "put + something + into perspective",
+    "example": "The report puts the recent rise in prices into perspective.",
+    "type": "phrase",
+    "level": "advanced"
+  },
+  {
+    "id": "e002",
+    "term": "a case in point",
+    "meaning": "대표적인 사례",
+    "pattern": "A case in point is + noun / clause",
+    "example": "A case in point is the growing use of AI in healthcare.",
+    "type": "collocation",
+    "level": "advanced"
+  },
+  {
+    "id": "e003",
+    "term": "to be at odds with",
+    "meaning": "~와 상충하다, 맞지 않다",
+    "pattern": "be at odds with + noun",
+    "example": "The findings are at odds with earlier research.",
+    "type": "phrase",
+    "level": "advanced"
+  },
+  {
+    "id": "e004",
+    "term": "to shed light on",
+    "meaning": "~을 밝히다, 이해하는 데 도움을 주다",
+    "pattern": "shed light on + topic",
+    "example": "The study sheds light on how people make decisions.",
+    "type": "phrase",
+    "level": "advanced"
+  },
+  {
+    "id": "e005",
+    "term": "to take a toll on",
+    "meaning": "~에 악영향을 주다, 부담을 주다",
+    "pattern": "take a toll on + person/thing",
+    "example": "Long working hours can take a toll on mental health.",
+    "type": "phrase",
+    "level": "advanced"
+  },
+  {
+    "id": "e006",
+    "term": "to gain traction",
+    "meaning": "관심·지지·인기를 얻기 시작하다",
+    "pattern": "gain traction among/with + group",
+    "example": "The proposal is gaining traction among younger voters.",
+    "type": "phrase",
+    "level": "advanced"
+  },
+  {
+    "id": "e007",
+    "term": "to grapple with",
+    "meaning": "어려운 문제를 해결하려 애쓰다",
+    "pattern": "grapple with + issue",
+    "example": "Cities are grappling with the effects of climate change.",
+    "type": "phrase",
+    "level": "advanced"
+  },
+  {
+    "id": "e008",
+    "term": "to fall short of",
+    "meaning": "~에 미치지 못하다",
+    "pattern": "fall short of + expectation/goal",
+    "example": "The new policy fell short of expectations.",
+    "type": "phrase",
+    "level": "advanced"
+  },
+  {
+    "id": "e009",
+    "term": "a growing body of evidence",
+    "meaning": "점점 축적되는 증거",
+    "pattern": "a growing body of evidence suggests/shows that...",
+    "example": "A growing body of evidence suggests that sleep affects memory.",
+    "type": "collocation",
+    "level": "advanced"
+  },
+  {
+    "id": "e010",
+    "term": "to make a compelling case",
+    "meaning": "설득력 있는 주장을 펼치다",
+    "pattern": "make a compelling case for/against + noun",
+    "example": "She made a compelling case for investing in public transport.",
+    "type": "collocation",
+    "level": "advanced"
+  },
+  {
+    "id": "e011",
+    "term": "to come at a cost",
+    "meaning": "대가·희생을 수반하다",
+    "pattern": "come at a cost to + person/thing",
+    "example": "Convenience can come at a cost to privacy.",
+    "type": "phrase",
+    "level": "advanced"
+  },
+  {
+    "id": "e012",
+    "term": "to raise concerns about",
+    "meaning": "~에 대한 우려를 제기하다",
+    "pattern": "raise concerns about + noun",
+    "example": "The decision has raised concerns about transparency.",
+    "type": "collocation",
+    "level": "advanced"
+  },
+  {
+    "id": "e013",
+    "term": "to be widely regarded as",
+    "meaning": "널리 ~로 여겨지다",
+    "pattern": "be widely regarded as + noun/adjective",
+    "example": "The city is widely regarded as a hub for innovation.",
+    "type": "phrase",
+    "level": "advanced"
+  },
+  {
+    "id": "e014",
+    "term": "to hinge on",
+    "meaning": "~에 달려 있다",
+    "pattern": "hinge on + factor/decision",
+    "example": "The outcome may hinge on public support.",
+    "type": "phrase",
+    "level": "advanced"
+  },
+  {
+    "id": "e015",
+    "term": "to strike a balance",
+    "meaning": "균형을 맞추다",
+    "pattern": "strike a balance between A and B",
+    "example": "Governments must strike a balance between growth and sustainability.",
+    "type": "collocation",
+    "level": "advanced"
+  },
+  {
+    "id": "e016",
+    "term": "to be more nuanced",
+    "meaning": "더 미묘하고 복합적인 관점이다",
+    "pattern": "a more nuanced view/understanding",
+    "example": "The issue requires a more nuanced understanding.",
+    "type": "phrase",
+    "level": "advanced"
+  },
+  {
+    "id": "e017",
+    "term": "to bring about",
+    "meaning": "~을 초래하다, 일으키다",
+    "pattern": "bring about + change/result",
+    "example": "The reforms brought about significant changes.",
+    "type": "phrase",
+    "level": "advanced"
+  },
+  {
+    "id": "e018",
+    "term": "to draw a distinction between",
+    "meaning": "A와 B를 구분하다",
+    "pattern": "draw a distinction between A and B",
+    "example": "We should draw a distinction between risk and uncertainty.",
+    "type": "phrase",
+    "level": "advanced"
+  },
+  {
+    "id": "e019",
+    "term": "to be prone to",
+    "meaning": "~하기 쉽다, ~의 경향이 있다",
+    "pattern": "be prone to + noun/gerund",
+    "example": "People are prone to overestimate risks they can easily imagine.",
+    "type": "phrase",
+    "level": "advanced"
+  },
+  {
+    "id": "e020",
+    "term": "to have far-reaching implications",
+    "meaning": "광범위한 영향을 미치다",
+    "pattern": "have far-reaching implications for + noun",
+    "example": "The ruling could have far-reaching implications for digital privacy.",
+    "type": "collocation",
+    "level": "advanced"
+  },
+  {
+    "id": "e021",
+    "term": "to build on",
+    "meaning": "~을 바탕으로 발전시키다",
+    "pattern": "build on + success/work/idea",
+    "example": "The team hopes to build on its early success.",
+    "type": "phrase",
+    "level": "advanced"
+  },
+  {
+    "id": "e022",
+    "term": "to call into question",
+    "meaning": "~에 의문을 제기하다",
+    "pattern": "call + something + into question",
+    "example": "The results call into question the reliability of the test.",
+    "type": "phrase",
+    "level": "advanced"
+  },
+  {
+    "id": "e023",
+    "term": "to be in the pipeline",
+    "meaning": "계획·개발·진행 중이다",
+    "pattern": "something is in the pipeline",
+    "example": "Several new features are already in the pipeline.",
+    "type": "phrase",
+    "level": "advanced"
+  },
+  {
+    "id": "e024",
+    "term": "to move the needle",
+    "meaning": "실질적인 변화를 만들다",
+    "pattern": "move the needle on + issue",
+    "example": "Small adjustments won't move the needle on emissions.",
+    "type": "idiom",
+    "level": "advanced"
+  },
+  {
+    "id": "e025",
+    "term": "to frame an issue",
+    "meaning": "문제의 관점·방식을 설정하다",
+    "pattern": "frame + issue/question + as...",
+    "example": "The debate is often framed as a choice between jobs and the environment.",
+    "type": "phrase",
+    "level": "advanced"
+  },
+  {
+    "id": "e026",
+    "term": "to be subject to",
+    "meaning": "~의 영향을 받다, ~의 적용 대상이다",
+    "pattern": "be subject to + noun",
+    "example": "The figures are subject to revision.",
+    "type": "phrase",
+    "level": "advanced"
+  },
+  {
+    "id": "e027",
+    "term": "to account for",
+    "meaning": "설명하다; 비중을 차지하다",
+    "pattern": "account for + result/share",
+    "example": "The report accounts for the sharp increase in demand.",
+    "type": "phrase",
+    "level": "advanced"
+  },
+  {
+    "id": "e028",
+    "term": "to pave the way for",
+    "meaning": "~의 길을 열다",
+    "pattern": "pave the way for + noun",
+    "example": "The agreement paved the way for further cooperation.",
+    "type": "phrase",
+    "level": "advanced"
+  },
+  {
+    "id": "e029",
+    "term": "to push back against",
+    "meaning": "~에 반대하거나 저항하다",
+    "pattern": "push back against + proposal/pressure",
+    "example": "Residents are pushing back against the proposed development.",
+    "type": "phrase",
+    "level": "advanced"
+  },
+  {
+    "id": "e030",
+    "term": "to remain to be seen",
+    "meaning": "아직 지켜봐야 한다",
+    "pattern": "Whether/how... remains to be seen",
+    "example": "Whether the changes will work remains to be seen.",
+    "type": "phrase",
+    "level": "advanced"
+  }
+]
