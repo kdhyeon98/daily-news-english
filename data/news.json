@@ -1,41 +1,59 @@
 {
-  "updated_at": "2026-12-12T09:28:09.718206+00:00",
+  "updated_at": "2026-12-12T23:09:17.422335+00:00",
   "articles": [
     {
-      "id": "50366b7f7c561a56",
-      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "id": "3e5905856a4b1c21",
+      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-      "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-      "published": "Sat, 12 Dec 2026 06:02:14 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+      "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+      "published": "Sat, 12 Dec 2026 21:08:28 GMT"
     },
     {
-      "id": "965922785f88724e",
-      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "id": "896a178419f20f3c",
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-      "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
-      "published": "Sat, 12 Dec 2026 01:25:30 GMT"
+      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+      "summary": "A number of people are dead and hundreds injured, local officials say.",
+      "published": "Sat, 12 Dec 2026 11:33:13 GMT"
     },
     {
-      "id": "ca87558896d427ad",
-      "title": "Senate passes funding bill to avert US government shutdown",
+      "id": "b3368552e6ac8c46",
+      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
-      "published": "Sat, 12 Dec 2026 03:54:14 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+      "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
+      "published": "Sat, 12 Dec 2026 19:36:43 GMT"
     },
     {
-      "id": "d3d12ce9908fa365",
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "id": "8d645032e189785d",
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
-      "published": "Sat, 12 Dec 2026 07:37:42 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+      "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+      "published": "Sat, 12 Dec 2026 19:03:04 GMT"
+    },
+    {
+      "id": "324c403773b102aa",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "published": "Sat, 12 Dec 2026 12:44:39 GMT"
+    },
+    {
+      "id": "cdd37e6f9873bb22",
+      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+      "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
+      "published": "Sat, 12 Dec 2026 13:56:31 GMT"
     },
     {
       "id": "3dc512f6ed40f902",
@@ -47,13 +65,40 @@
       "published": "Sat, 12 Dec 2026 07:42:08 GMT"
     },
     {
-      "id": "a710a1e8b6ad0c57",
-      "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
+      "id": "965922785f88724e",
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
-      "summary": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
-      "published": "Fri, 11 Dec 2026 17:48:41 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+      "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+      "published": "Sat, 12 Dec 2026 14:21:38 GMT"
+    },
+    {
+      "id": "d3d12ce9908fa365",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+      "published": "Sat, 12 Dec 2026 11:14:55 GMT"
+    },
+    {
+      "id": "50366b7f7c561a56",
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+      "published": "Sat, 12 Dec 2026 06:02:14 GMT"
+    },
+    {
+      "id": "ca87558896d427ad",
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+      "summary": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
+      "published": "Sat, 12 Dec 2026 18:35:31 GMT"
     },
     {
       "id": "494d059b2ae15664",
@@ -63,6 +108,15 @@
       "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
       "summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
       "published": "Fri, 11 Dec 2026 19:32:10 GMT"
+    },
+    {
+      "id": "a710a1e8b6ad0c57",
+      "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
+      "summary": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
+      "published": "Fri, 11 Dec 2026 17:48:41 GMT"
     },
     {
       "id": "000e27fe00d2d32f",
@@ -101,15 +155,6 @@
       "published": "Fri, 11 Dec 2026 00:42:04 GMT"
     },
     {
-      "id": "e3cbb0a81d1ae18c",
-      "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
-      "summary": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
-      "published": "Thu, 10 Dec 2026 18:01:01 GMT"
-    },
-    {
       "id": "e59bede90fe8c00e",
       "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
       "source": "BBC",
@@ -119,40 +164,13 @@
       "published": "Fri, 11 Dec 2026 20:56:01 GMT"
     },
     {
-      "id": "1404fd2528955dc1",
-      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "id": "d20510b778b486d6",
+      "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
-      "published": "Fri, 11 Dec 2026 11:40:39 GMT"
-    },
-    {
-      "id": "0f3cefb3748ab584",
-      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
-      "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
-      "published": "Thu, 10 Dec 2026 21:05:53 GMT"
-    },
-    {
-      "id": "ef40cdfebef04471",
-      "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
-      "summary": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
-      "published": "Thu, 10 Dec 2026 23:43:05 GMT"
-    },
-    {
-      "id": "5826dd277e5b5c59",
-      "title": "Men posing as hockey players for US visas admit never playing hockey, Pakistan police say",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy50qyqydzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Police in Pakistan have arrested six men who they said posed as part of a hockey team to travel to the US but were rumbled after revealing they knew little about the sport.",
-      "published": "Thu, 10 Dec 2026 22:23:13 GMT"
+      "url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
+      "summary": "A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says.",
+      "published": "Sat, 12 Dec 2026 17:59:21 GMT"
     },
     {
       "id": "4170dbe39dfe476e",
@@ -207,15 +225,6 @@
       "url": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
       "summary": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
       "published": "Fri, 11 Dec 2026 00:57:03 GMT"
-    },
-    {
-      "id": "38ff8f972a1dc87d",
-      "title": "President Trump is now an FBI Special Agent. What does that mean?",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/videos/c61k9yw283veo?at_medium=RSS&at_campaign=rss",
-      "summary": "The BBC's Bernd Debusmann explains why the US president's new badge might be real - but the powers are not.",
-      "published": "Thu, 10 Dec 2026 18:59:39 GMT"
     },
     {
       "id": "5bf2e3c6aa65f5b4",
@@ -281,6 +290,15 @@
       "published": "Fri, 11 Dec 2026 10:07:51 GMT"
     },
     {
+      "id": "7537fdd6ab01ce61",
+      "title": "Lego owner set to take over UK theme park giant",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
+      "summary": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
+      "published": "Sat, 12 Dec 2026 07:25:38 GMT"
+    },
+    {
       "id": "1a60548a624e68ba",
       "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
       "source": "BBC",
@@ -290,15 +308,6 @@
       "published": "Fri, 11 Dec 2026 13:47:05 GMT"
     },
     {
-      "id": "97eca2b4e87b9908",
-      "title": "From Christmas parties to leaving dos: Should you always go to work socials?",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
-      "summary": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.",
-      "published": "Fri, 11 Dec 2026 00:01:36 GMT"
-    },
-    {
       "id": "56ba65643610ce38",
       "title": "Why packaging is becoming collectable",
       "source": "BBC",
@@ -306,6 +315,15 @@
       "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
       "summary": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
       "published": "Fri, 11 Dec 2026 00:02:31 GMT"
+    },
+    {
+      "id": "97eca2b4e87b9908",
+      "title": "From Christmas parties to leaving dos: Should you always go to work socials?",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
+      "summary": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.",
+      "published": "Fri, 11 Dec 2026 00:01:36 GMT"
     },
     {
       "id": "dfedc909c9b74238",
@@ -486,15 +504,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss",
       "summary": "The scandal hasn't done Abu Dhabi's reputation in the UK any good, but whether that applies more broadly is up for debate.",
       "published": "Wed, 09 Dec 2026 14:44:10 GMT"
-    },
-    {
-      "id": "505938985f46da93",
-      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
-      "summary": "Other personal information including names and dates of birth was compromised in the incident.",
-      "published": "Wed, 09 Dec 2026 19:19:54 GMT"
     },
     {
       "id": "5f73c6b047d92b6d",
@@ -776,11 +785,11 @@
       "published": "Thu, 10 Dec 2026 11:25:53 GMT"
     },
     {
-      "id": "9e79d7593eda1382",
+      "id": "f4a451ae733af4bc",
       "title": "Tech Life",
       "source": "BBC",
       "topic": "Technology",
-      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_americas?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&at_campaign=rss",
       "summary": "AI is helping to provide essential government services to the people of Ukraine.",
       "published": "Tue, 08 Dec 2026 21:00:00 GMT"
     },
@@ -891,15 +900,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
       "summary": "El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.",
       "published": "Thu, 10 Dec 2026 11:22:42 GMT"
-    },
-    {
-      "id": "705de36348efa669",
-      "title": "Tax rebates to help councils clear up illegal waste sites",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo?at_medium=RSS&at_campaign=rss",
-      "summary": "Landowners and farmers have criticised the government for failing to offer the rebate to other victims of waste crime.",
-      "published": "Thu, 10 Dec 2026 11:10:54 GMT"
     }
   ],
   "audio_lessons": {
@@ -924,11 +924,11 @@
       "title": "BBC News",
       "description": "실제 뉴스 앵커의 5분 뉴스 보도",
       "feed_url": "https://podcast.voice.api.bbci.co.uk/rss/audio/p002vsmz?api_key=JqAy8fGqi8lpxLsr3WaGxyG31AZ5URMr",
-      "episode_title": "12/12/2026 09:01 GMT",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vflnvnftv.mp3",
+      "episode_title": "12/12/2026 23:01 GMT",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vflnvq48n.mp3",
       "transcript_url": "",
-      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl0tjjpff7",
-      "published": "Sat, 12 Dec 2026 09:06:00 GMT",
+      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl0tjjr3w1",
+      "published": "Sat, 12 Dec 2026 23:06:00 GMT",
       "duration": "300",
       "audio_available": true,
       "transcript_available": false
