@@ -1,23 +1,59 @@
 {
-  "updated_at": "2026-12-13T09:50:45.036463+00:00",
+  "updated_at": "2026-12-13T23:14:34.213042+00:00",
   "articles": [
     {
-      "id": "073095d87e249e28",
-      "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
+      "id": "bd63981ee732bb58",
+      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
-      "summary": "Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
-      "published": "Sun, 13 Dec 2026 00:02:27 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+      "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+      "published": "Sun, 13 Dec 2026 20:59:41 GMT"
     },
     {
-      "id": "b3368552e6ac8c46",
-      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "id": "38fbe20c5917b4c1",
+      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-      "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
-      "published": "Sat, 12 Dec 2026 19:36:43 GMT"
+      "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+      "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
+      "published": "Sun, 13 Dec 2026 10:38:08 GMT"
+    },
+    {
+      "id": "0bd615c7995b0526",
+      "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+      "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
+      "published": "Sun, 13 Dec 2026 19:02:42 GMT"
+    },
+    {
+      "id": "f9884ee7c775223f",
+      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
+      "published": "Sun, 13 Dec 2026 11:33:40 GMT"
+    },
+    {
+      "id": "61e8bd691f9befda",
+      "title": "TV actor Lee Majors dies aged 87",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+      "summary": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
+      "published": "Sun, 13 Dec 2026 16:43:12 GMT"
+    },
+    {
+      "id": "854566d146b42003",
+      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
+      "published": "Sun, 13 Dec 2026 03:36:30 GMT"
     },
     {
       "id": "19bc150115308551",
@@ -26,16 +62,16 @@
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
       "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
-      "published": "Sun, 13 Dec 2026 00:13:23 GMT"
+      "published": "Sun, 13 Dec 2026 19:22:18 GMT"
     },
     {
-      "id": "2c79a68c8c5de59c",
-      "title": "500 applications and no luck: A top student's battle to find a job in China",
+      "id": "38bb0c03a678f21c",
+      "title": "Journey drummer Deen Castronovo dies aged 62",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-      "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
-      "published": "Sat, 12 Dec 2026 22:59:55 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
+      "summary": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
+      "published": "Sun, 13 Dec 2026 20:10:42 GMT"
     },
     {
       "id": "6c0c3bf527b1d3c8",
@@ -45,6 +81,15 @@
       "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
       "summary": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
       "published": "Sun, 13 Dec 2026 04:13:21 GMT"
+    },
+    {
+      "id": "2c79a68c8c5de59c",
+      "title": "500 applications and no luck: A top student's battle to find a job in China",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+      "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
+      "published": "Sat, 12 Dec 2026 22:59:55 GMT"
     },
     {
       "id": "f0c222c9eb51bbb7",
@@ -65,15 +110,6 @@
       "published": "Sat, 12 Dec 2026 19:03:04 GMT"
     },
     {
-      "id": "324c403773b102aa",
-      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-      "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
-      "published": "Sat, 12 Dec 2026 12:44:39 GMT"
-    },
-    {
       "id": "cdd37e6f9873bb22",
       "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
       "source": "BBC",
@@ -81,6 +117,15 @@
       "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
       "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
       "published": "Sat, 12 Dec 2026 13:56:31 GMT"
+    },
+    {
+      "id": "324c403773b102aa",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "published": "Sat, 12 Dec 2026 12:44:39 GMT"
     },
     {
       "id": "965922785f88724e",
@@ -101,85 +146,13 @@
       "published": "Sat, 12 Dec 2026 07:42:08 GMT"
     },
     {
-      "id": "d3d12ce9908fa365",
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "id": "073095d87e249e28",
+      "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
-      "published": "Sat, 12 Dec 2026 11:14:55 GMT"
-    },
-    {
-      "id": "50366b7f7c561a56",
-      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-      "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-      "published": "Sat, 12 Dec 2026 06:02:14 GMT"
-    },
-    {
-      "id": "ca87558896d427ad",
-      "title": "Senate passes funding bill to avert US government shutdown",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-      "summary": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
-      "published": "Sat, 12 Dec 2026 18:35:31 GMT"
-    },
-    {
-      "id": "494d059b2ae15664",
-      "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
-      "published": "Fri, 11 Dec 2026 19:32:10 GMT"
-    },
-    {
-      "id": "a710a1e8b6ad0c57",
-      "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
-      "summary": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
-      "published": "Fri, 11 Dec 2026 17:48:41 GMT"
-    },
-    {
-      "id": "000e27fe00d2d32f",
-      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
-      "published": "Fri, 11 Dec 2026 17:03:26 GMT"
-    },
-    {
-      "id": "35284842b33da97c",
-      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
-      "summary": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
-      "published": "Fri, 11 Dec 2026 15:11:21 GMT"
-    },
-    {
-      "id": "4cbea65798a59885",
-      "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
-      "summary": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
-      "published": "Fri, 11 Dec 2026 12:32:25 GMT"
-    },
-    {
-      "id": "4522dd864b822d3e",
-      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
-      "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
-      "published": "Fri, 11 Dec 2026 00:42:04 GMT"
+      "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
+      "summary": "Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
+      "published": "Sun, 13 Dec 2026 00:02:27 GMT"
     },
     {
       "id": "896a178419f20f3c",
@@ -254,13 +227,13 @@
       "published": "Sun, 13 Dec 2026 00:27:57 GMT"
     },
     {
-      "id": "f8d4a15620189699",
-      "title": "What we know about the deadly Serbia factory blast",
+      "id": "b3368552e6ac8c46",
+      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
-      "summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 11 people and injured hundreds.",
-      "published": "Sun, 13 Dec 2026 06:34:05 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+      "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
+      "published": "Sat, 12 Dec 2026 19:36:43 GMT"
     },
     {
       "id": "a5f13ae39835f65a",
@@ -308,6 +281,15 @@
       "published": "Sun, 13 Dec 2026 01:30:35 GMT"
     },
     {
+      "id": "d3d12ce9908fa365",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+      "published": "Sat, 12 Dec 2026 11:14:55 GMT"
+    },
+    {
       "id": "d37307f71a2ad6b0",
       "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
       "source": "BBC",
@@ -317,13 +299,13 @@
       "published": "Fri, 11 Dec 2026 21:49:15 GMT"
     },
     {
-      "id": "56ba65643610ce38",
-      "title": "Why packaging is becoming collectable",
+      "id": "f5f550440185d405",
+      "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
       "source": "BBC",
       "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
-      "summary": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
-      "published": "Fri, 11 Dec 2026 00:02:31 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
+      "summary": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
+      "published": "Sun, 13 Dec 2026 00:03:30 GMT"
     },
     {
       "id": "0ce2ec645c041ea8",
@@ -515,6 +497,15 @@
       "published": "Wed, 09 Dec 2026 19:05:08 GMT"
     },
     {
+      "id": "56ba65643610ce38",
+      "title": "Why packaging is becoming collectable",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+      "summary": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
+      "published": "Fri, 11 Dec 2026 00:02:31 GMT"
+    },
+    {
       "id": "5f73c6b047d92b6d",
       "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
       "source": "BBC",
@@ -623,6 +614,15 @@
       "published": "Fri, 20 Nov 2026 07:32:19 GMT"
     },
     {
+      "id": "ad7bcdffc01064e6",
+      "title": "I'm choosing Christmas for my son over fixing my tooth pain - I can't afford both",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/c95y1e7zzxdeo?at_medium=RSS&at_campaign=rss",
+      "summary": "Lucy Matthews works and gets universal credit, but says she cannot afford to have her tooth fixed.",
+      "published": "Sun, 13 Dec 2026 07:13:08 GMT"
+    },
+    {
       "id": "c76e241030b4a3ef",
       "title": "'Everything seems to be three times dearer' - how to keep Christmas affordable",
       "source": "BBC",
@@ -657,15 +657,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c6regp77nw8ro?at_medium=RSS&at_campaign=rss",
       "summary": "Rising demand and falling donations put increasing pressure on food banks across East Yorkshire.",
       "published": "Sat, 12 Dec 2026 09:07:35 GMT"
-    },
-    {
-      "id": "cc9dd2e4424d873f",
-      "title": "Recycling centre looking to make Christmas more affordable",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1zlv5l9eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Two containers have been filled with donated toys, and families can also bring their own to swap.",
-      "published": "Sat, 12 Dec 2026 07:05:58 GMT"
     },
     {
       "id": "27179cdad45769a7",
@@ -884,6 +875,24 @@
       "published": "Sat, 21 Nov 2026 01:00:00 GMT"
     },
     {
+      "id": "e9df9a9f1c7e4de2",
+      "title": "Geminid meteor shower to peak overnight in one of the most active displays of the year",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?",
+      "published": "Sun, 13 Dec 2026 13:57:23 GMT"
+    },
+    {
+      "id": "2c5924d5c36d4527",
+      "title": "Rare species of spider found in Wales for the first time",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss",
+      "summary": "A Rosser's Sac spider has been found for the first time in Wales at Crymlyn Bog wetlands.",
+      "published": "Sun, 13 Dec 2026 12:50:20 GMT"
+    },
+    {
       "id": "1edf4b97a90c20e1",
       "title": "Rare bats get £260,000 home renovation to protect species",
       "source": "BBC",
@@ -891,15 +900,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
       "summary": "A stone building and an old cottage are being renovated to make them better homes for rare bats.",
       "published": "Sat, 12 Dec 2026 07:12:44 GMT"
-    },
-    {
-      "id": "e9df9a9f1c7e4de2",
-      "title": "Will there be clear skies for the peak of the Geminid meteor shower?",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?",
-      "published": "Fri, 11 Dec 2026 17:06:23 GMT"
     }
   ],
   "audio_lessons": {
@@ -924,11 +924,11 @@
       "title": "BBC News",
       "description": "실제 뉴스 앵커의 5분 뉴스 보도",
       "feed_url": "https://podcast.voice.api.bbci.co.uk/rss/audio/p002vsmz?api_key=JqAy8fGqi8lpxLsr3WaGxyG31AZ5URMr",
-      "episode_title": "13/12/2026 09:01 GMT",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vflnvrbqy.mp3",
+      "episode_title": "13/12/2026 23:01 GMT",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vflnvt15r.mp3",
       "transcript_url": "",
-      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl0tjjsbbb",
-      "published": "Sun, 13 Dec 2026 09:06:00 GMT",
+      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl0tjjv0s4",
+      "published": "Sun, 13 Dec 2026 23:06:00 GMT",
       "duration": "300",
       "audio_available": true,
       "transcript_available": false
