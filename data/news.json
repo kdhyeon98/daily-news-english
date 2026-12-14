@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-14T10:26:47.366638+00:00",
+  "updated_at": "2026-12-14T23:33:54.543223+00:00",
   "articles": [
+    {
+      "id": "05d230e0a09635e5",
+      "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+      "published": "Mon, 14 Dec 2026 19:35:45 GMT"
+    },
     {
       "id": "361eab2883d63888",
       "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
@@ -8,7 +17,7 @@
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
       "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
-      "published": "Mon, 14 Dec 2026 09:43:56 GMT"
+      "published": "Mon, 14 Dec 2026 15:03:43 GMT"
     },
     {
       "id": "8b4b3a03fe794aa5",
@@ -17,16 +26,25 @@
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
       "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
-      "published": "Mon, 14 Dec 2026 09:52:37 GMT"
+      "published": "Mon, 14 Dec 2026 16:03:02 GMT"
     },
     {
-      "id": "d6174dd29332604f",
-      "title": "Burnham will call out Putin if he joins G20 via video",
+      "id": "661000f2e3a52112",
+      "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-      "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
-      "published": "Mon, 14 Dec 2026 09:15:49 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
+      "summary": "Human error, mechanical failure or state-sponsored sabotage – whatever the story of Prva Iskra may be, it is a defining one.",
+      "published": "Mon, 14 Dec 2026 17:55:28 GMT"
+    },
+    {
+      "id": "57d757d5af94bc72",
+      "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+      "summary": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
+      "published": "Mon, 14 Dec 2026 16:23:19 GMT"
     },
     {
       "id": "5026d20b9775ac93",
@@ -39,12 +57,57 @@
     },
     {
       "id": "ed8c8e639e590291",
-      "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
+      "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
       "source": "BBC",
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
       "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
-      "published": "Mon, 14 Dec 2026 10:00:36 GMT"
+      "published": "Mon, 14 Dec 2026 18:06:30 GMT"
+    },
+    {
+      "id": "2678f3701056d235",
+      "title": "Satellite images reveal scale of Serbia blast damage",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
+      "summary": "More than 2,000 buildings have been damaged or destroyed in a deadly blast at an explosives factory in Serbia, BBC Verify analysis shows.",
+      "published": "Mon, 14 Dec 2026 18:07:22 GMT"
+    },
+    {
+      "id": "8fb91060d7af638d",
+      "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
+      "summary": "Naizaya Gaddist will be tried as an adult in a criminal court, while the other two suspects, aged 13 and 15, will face the charges in a family court for the fatal attack.",
+      "published": "Mon, 14 Dec 2026 22:25:15 GMT"
+    },
+    {
+      "id": "d0ad7a661a2da103",
+      "title": "Japanese choose 'storm' as nation's word of the year",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss",
+      "summary": "\"Arashi\" was chosen because it best reflected the mood of the country, after a year of tumult and severe weather.",
+      "published": "Mon, 14 Dec 2026 17:17:00 GMT"
+    },
+    {
+      "id": "0d8653f3e47b8613",
+      "title": "At least 13 killed in armed attack in Colombia, president says",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+      "summary": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
+      "published": "Mon, 14 Dec 2026 18:16:02 GMT"
+    },
+    {
+      "id": "4f0ff3cafcba6672",
+      "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+      "summary": "King Mohammed VI expresses hope that the new Israeli PM, who has Moroccan Jewish roots, would mend ties with the Arab world.",
+      "published": "Mon, 14 Dec 2026 22:17:46 GMT"
     },
     {
       "id": "0b0cfa385be18bb5",
@@ -65,6 +128,15 @@
       "published": "Mon, 14 Dec 2026 07:54:07 GMT"
     },
     {
+      "id": "d036da5c672727bc",
+      "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+      "summary": "Air Chief Marshall Sir Richard Knighton said there would be \"gaps\" as old equipment was retired and replacements were not ready to be deployed.",
+      "published": "Mon, 14 Dec 2026 19:37:42 GMT"
+    },
+    {
       "id": "bd63981ee732bb58",
       "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
       "source": "BBC",
@@ -74,49 +146,13 @@
       "published": "Sun, 13 Dec 2026 20:59:41 GMT"
     },
     {
-      "id": "648d900fcd60ac0e",
-      "title": "Somalia's national airline takes off again after 35 years on the ground",
+      "id": "7e3aada017512c39",
+      "title": "Thousands dress up as Santa for annual Mexico City race",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
-      "summary": "Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.",
-      "published": "Mon, 14 Dec 2026 05:18:43 GMT"
-    },
-    {
-      "id": "33946a4068058ede",
-      "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
-      "summary": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
-      "published": "Sun, 13 Dec 2026 18:45:13 GMT"
-    },
-    {
-      "id": "38bb0c03a678f21c",
-      "title": "Journey drummer Deen Castronovo dies aged 62",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
-      "summary": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
-      "published": "Sun, 13 Dec 2026 20:10:42 GMT"
-    },
-    {
-      "id": "25aad6f57aa5e4a1",
-      "title": "Canada's former Prime Minister Paul Martin dies aged 88",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
-      "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
-      "published": "Mon, 14 Dec 2026 01:08:02 GMT"
-    },
-    {
-      "id": "2c79a68c8c5de59c",
-      "title": "500 applications and no luck: A top student's battle to find a job in China",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-      "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
-      "published": "Sat, 12 Dec 2026 22:59:55 GMT"
+      "url": "https://www.bbc.co.uk/news/videos/c5gm3rke4ywro?at_medium=RSS&at_campaign=rss",
+      "summary": "Runners were joined by children and pets also dressed in costume for the eighth annual run that took place on Sunday.",
+      "published": "Mon, 14 Dec 2026 19:31:20 GMT"
     },
     {
       "id": "038885f07184d5e9",
@@ -170,7 +206,16 @@
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
       "summary": "Opposition arrests and tensions with the Catholic Church fuel fears for Zambia's democratic future.",
-      "published": "Mon, 14 Dec 2026 00:28:12 GMT"
+      "published": "Mon, 14 Dec 2026 17:53:53 GMT"
+    },
+    {
+      "id": "ccac8020193c9022",
+      "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
+      "summary": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
+      "published": "Mon, 14 Dec 2026 14:56:59 GMT"
     },
     {
       "id": "354e588c3df7883c",
@@ -191,13 +236,13 @@
       "published": "Sun, 13 Dec 2026 00:27:57 GMT"
     },
     {
-      "id": "b3368552e6ac8c46",
-      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "id": "2bb322f8e9f635c7",
+      "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
       "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-      "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
-      "published": "Sat, 12 Dec 2026 19:36:43 GMT"
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+      "summary": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
+      "published": "Mon, 14 Dec 2026 17:52:09 GMT"
     },
     {
       "id": "99128cf524f7a31b",
@@ -206,7 +251,16 @@
       "topic": "Business",
       "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
       "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
-      "published": "Mon, 14 Dec 2026 10:01:31 GMT"
+      "published": "Mon, 14 Dec 2026 12:31:22 GMT"
+    },
+    {
+      "id": "fa60f9f4f9c1f184",
+      "title": "Trade wars, real wars and the economics of the G20",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+      "summary": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
+      "published": "Mon, 14 Dec 2026 15:44:55 GMT"
     },
     {
       "id": "e6d3c5a3a9868d91",
@@ -215,16 +269,16 @@
       "topic": "Business",
       "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
       "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
-      "published": "Mon, 14 Dec 2026 09:52:15 GMT"
+      "published": "Mon, 14 Dec 2026 12:53:07 GMT"
     },
     {
-      "id": "81cdaf8cc7a1091a",
-      "title": "Anthropic boss says 'we don't know how' AI models work",
+      "id": "f5f550440185d405",
+      "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
       "source": "BBC",
       "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
-      "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
-      "published": "Mon, 14 Dec 2026 04:45:19 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
+      "summary": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
+      "published": "Sun, 13 Dec 2026 00:03:30 GMT"
     },
     {
       "id": "bd8766659b7bf4d7",
@@ -236,13 +290,13 @@
       "published": "Mon, 14 Dec 2026 00:01:45 GMT"
     },
     {
-      "id": "f5f550440185d405",
-      "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+      "id": "81cdaf8cc7a1091a",
+      "title": "Anthropic boss says 'we don't know how' AI models work",
       "source": "BBC",
       "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
-      "summary": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
-      "published": "Sun, 13 Dec 2026 00:03:30 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+      "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+      "published": "Mon, 14 Dec 2026 04:45:19 GMT"
     },
     {
       "id": "747cdf060e57df7c",
@@ -396,24 +450,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss",
       "summary": "Royal Mail must currently deliver letters to UK addresses six days a week under its Universal Service Obligation.",
       "published": "Thu, 10 Dec 2026 12:48:14 GMT"
-    },
-    {
-      "id": "29b07a9029c8bee2",
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
-      "published": "Thu, 10 Dec 2026 10:10:25 GMT"
-    },
-    {
-      "id": "aa3adc68ffce41f0",
-      "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
-      "summary": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
-      "published": "Thu, 10 Dec 2026 13:26:22 GMT"
     },
     {
       "id": "56ba65643610ce38",
@@ -614,6 +650,24 @@
       "published": "Tue, 30 Jun 2026 23:05:19 GMT"
     },
     {
+      "id": "f3e757e7ccd0e325",
+      "title": "What's happening with BP's sell-off in the North Sea?",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/videos/cm5y15w1x743o?at_medium=RSS&at_campaign=rss",
+      "summary": "BP agrees $3.6bn deal to exit North Sea after 60 years. But what could it mean?",
+      "published": "Mon, 14 Dec 2026 14:38:35 GMT"
+    },
+    {
+      "id": "fd00544e13238a2a",
+      "title": "Woman wins a shop rent-free for a year",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/videos/cq4gnm01ygklo?at_medium=RSS&at_campaign=rss",
+      "summary": "Britain's high streets are in big trouble, buffeted by our shift to online shopping and rising costs. Empty shops and big brands on the brink have left many of them shadows of what they used to be. But in towns and cities up and down the land, people are coming together to do something about it and try to breathe new life into the communities they love.",
+      "published": "Mon, 14 Dec 2026 12:59:11 GMT"
+    },
+    {
       "id": "cbc39b1a5b190633",
       "title": "The Interview",
       "source": "BBC",
@@ -623,31 +677,13 @@
       "published": "Mon, 14 Dec 2026 00:30:00 GMT"
     },
     {
-      "id": "5dfd0df98e000bf5",
-      "title": "Business Daily",
+      "id": "e7fb4cf5ece8ce15",
+      "title": "UK must build more data centres to support AI, says ex-PM Blair",
       "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct8ggx?at_medium=RSS&at_campaign=rss",
-      "summary": "China bets on robotics and drone taxis as US chip restrictions tighten",
-      "published": "Sun, 13 Dec 2026 21:30:00 GMT"
-    },
-    {
-      "id": "b3a33af49f63f0d0",
-      "title": "We are championing 'overlooked' independent businesses",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/videos/ck24ey0rz4l0o?at_medium=RSS&at_campaign=rss",
-      "summary": "An initiative aiming to promote independent businesses in an area that one worker believes can be \"overlooked\" has been launched by four Oxford colleges.",
-      "published": "Fri, 11 Dec 2026 12:29:12 GMT"
-    },
-    {
-      "id": "dcf1a7d20372b5b7",
-      "title": "Woman claims £12m lottery prize after ticket thrown in bin",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/videos/cwlymezxx041o?at_medium=RSS&at_campaign=rss",
-      "summary": "Kath Main's winning ticket was accidentally thrown away before a six-month investigation confirmed her claim.",
-      "published": "Thu, 10 Dec 2026 15:32:07 GMT"
+      "topic": "Technology",
+      "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
+      "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
+      "published": "Mon, 14 Dec 2026 15:57:56 GMT"
     },
     {
       "id": "e59bede90fe8c00e",
@@ -675,15 +711,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
       "summary": "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT.",
       "published": "Fri, 11 Dec 2026 16:02:35 GMT"
-    },
-    {
-      "id": "47012cb6681a5784",
-      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
-      "source": "BBC",
-      "topic": "Technology",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-      "summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
-      "published": "Thu, 10 Dec 2026 19:28:58 GMT"
     },
     {
       "id": "f4a451ae733af4bc",
@@ -756,6 +783,15 @@
       "url": "https://www.bbc.co.uk/iplayer/episode/m0034tjc?at_medium=RSS&at_campaign=rss",
       "summary": "Alasdair Keane is in Naples exploring how tech is transforming the America's Cup race.",
       "published": "Sat, 21 Nov 2026 01:00:00 GMT"
+    },
+    {
+      "id": "e4f0ce110a4b15c2",
+      "title": "New environment minister appointed to tackle climate change challenge",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
+      "summary": "Sera Evans, MS for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
+      "published": "Mon, 14 Dec 2026 19:30:30 GMT"
     },
     {
       "id": "e9df9a9f1c7e4de2",
@@ -864,42 +900,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
       "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
       "published": "Thu, 10 Dec 2026 00:27:23 GMT"
-    },
-    {
-      "id": "245c981f48d89547",
-      "title": "Elephant grave offers rare glimpse into life of early humans",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
-      "summary": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
-      "published": "Wed, 09 Dec 2026 16:15:16 GMT"
-    },
-    {
-      "id": "3caeb1362744e9e0",
-      "title": "Landslip leaves 3ft cracks on fast-eroding coast",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/cjlydr0zdxvro?at_medium=RSS&at_campaign=rss",
-      "summary": "Road at Aldbrough collapses in places, but residents say they are \"used to living with\" the problem.",
-      "published": "Mon, 14 Dec 2026 05:59:52 GMT"
-    },
-    {
-      "id": "20675a58dca7e7df",
-      "title": "Investigation after hundreds of fish found dead",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/cqzjrlpzm9lro?at_medium=RSS&at_campaign=rss",
-      "summary": "The Environment Agency says there has been recent third party repair work to the watercourse.",
-      "published": "Sat, 12 Dec 2026 15:02:22 GMT"
-    },
-    {
-      "id": "90941209c55864ba",
-      "title": "Riverbank hero finds pulling up invasive plants 'extremely satisfying'",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/c38x028kqwvno?at_medium=RSS&at_campaign=rss",
-      "summary": "Nick Cheales, from Peebles, has cleared away huge swathes of Himalayan balsam along the River Tweed.",
-      "published": "Fri, 11 Dec 2026 09:28:48 GMT"
     }
   ],
   "audio_lessons": {
@@ -924,11 +924,11 @@
       "title": "BBC News",
       "description": "실제 뉴스 앵커의 5분 뉴스 보도",
       "feed_url": "https://podcast.voice.api.bbci.co.uk/rss/audio/p002vsmz?api_key=JqAy8fGqi8lpxLsr3WaGxyG31AZ5URMr",
-      "episode_title": "14/12/2026 10:01 GMT",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vfyy4z6nb.mp3",
+      "episode_title": "14/12/2026 23:01 GMT",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vfyy50sc0.mp3",
       "transcript_url": "",
-      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl15sv067q",
-      "published": "Mon, 14 Dec 2026 10:06:00 GMT",
+      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl15sv1ryd",
+      "published": "Mon, 14 Dec 2026 23:06:00 GMT",
       "duration": "300",
       "audio_available": true,
       "transcript_available": false
