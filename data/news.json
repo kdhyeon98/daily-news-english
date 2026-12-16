@@ -1,14 +1,158 @@
 {
-  "updated_at": "2026-12-16T08:59:16.732249+00:00",
+  "updated_at": "2026-12-16T22:44:16.008553+00:00",
   "articles": [
+    {
+      "id": "26c198d2b25344c0",
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+      "published": "Wed, 16 Dec 2026 20:46:34 GMT"
+    },
+    {
+      "id": "35cdc5e19a42b6b1",
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+      "published": "Wed, 16 Dec 2026 14:22:58 GMT"
+    },
+    {
+      "id": "20f02d502c48233e",
+      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+      "published": "Wed, 16 Dec 2026 21:50:42 GMT"
+    },
+    {
+      "id": "5d6cb807ce843966",
+      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+      "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+      "published": "Wed, 16 Dec 2026 14:21:56 GMT"
+    },
+    {
+      "id": "7c15e3ed50154570",
+      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+      "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+      "published": "Wed, 16 Dec 2026 19:26:16 GMT"
+    },
+    {
+      "id": "486b8d9a3ab62375",
+      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+      "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
+      "published": "Wed, 16 Dec 2026 17:45:34 GMT"
+    },
+    {
+      "id": "222ff2e2ee43dcbf",
+      "title": "Florida couple charged after pet raccoon kills baby at nursery",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+      "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
+      "published": "Wed, 16 Dec 2026 17:46:06 GMT"
+    },
+    {
+      "id": "d41e10d756e799e5",
+      "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
+      "summary": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
+      "published": "Wed, 16 Dec 2026 13:27:46 GMT"
+    },
+    {
+      "id": "e3fd4307c334c151",
+      "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
+      "summary": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
+      "published": "Wed, 16 Dec 2026 05:41:11 GMT"
+    },
+    {
+      "id": "7a1478ceb6c5e5bf",
+      "title": "Latvian security guard jailed for spying for Russia",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+      "summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
+      "published": "Wed, 16 Dec 2026 22:15:30 GMT"
+    },
+    {
+      "id": "fc3425478b7282a8",
+      "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
+      "summary": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
+      "published": "Wed, 16 Dec 2026 18:10:29 GMT"
+    },
+    {
+      "id": "ea3073310ad939a8",
+      "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
+      "summary": "The US court did not name the officials involved and no-one in Ghana has been charged over the matter.",
+      "published": "Wed, 16 Dec 2026 15:46:04 GMT"
+    },
+    {
+      "id": "96e6a95e594d2b8a",
+      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+      "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
+      "published": "Wed, 16 Dec 2026 16:02:12 GMT"
+    },
     {
       "id": "751a9a2c623a52f9",
       "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
       "source": "BBC",
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
-      "published": "Wed, 16 Dec 2026 05:53:15 GMT"
+      "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+      "published": "Wed, 16 Dec 2026 10:02:36 GMT"
+    },
+    {
+      "id": "912a0daed4ad3a68",
+      "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
+      "summary": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
+      "published": "Wed, 16 Dec 2026 07:38:40 GMT"
+    },
+    {
+      "id": "d933257d418baec1",
+      "title": "US immigration agent charged with murder over Alex Pretti shooting",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+      "summary": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
+      "published": "Wed, 16 Dec 2026 00:07:01 GMT"
+    },
+    {
+      "id": "9bac676cb6020929",
+      "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+      "summary": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
+      "published": "Wed, 16 Dec 2026 21:19:43 GMT"
     },
     {
       "id": "2186d160e5c36550",
@@ -20,166 +164,22 @@
       "published": "Wed, 16 Dec 2026 01:44:27 GMT"
     },
     {
-      "id": "293c17ada0fe1734",
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "id": "12e806f56b3b0e94",
+      "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-      "published": "Tue, 15 Dec 2026 21:32:38 GMT"
+      "url": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's South Asia correspondent Azadeh Moshiri reports from the scene as rescuers try to reach the remaining trapped miners.",
+      "published": "Wed, 16 Dec 2026 11:44:47 GMT"
     },
     {
-      "id": "3911d3ab548b4af6",
-      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "id": "a85c717d45d24582",
+      "title": "Why Trump's G20 press conference remarks matter for Ukraine",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-      "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
-      "published": "Tue, 15 Dec 2026 18:02:43 GMT"
-    },
-    {
-      "id": "87fe5fc055bb8874",
-      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-      "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
-      "published": "Tue, 15 Dec 2026 17:02:38 GMT"
-    },
-    {
-      "id": "dc2081815fb3974a",
-      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
-      "summary": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
-      "published": "Tue, 15 Dec 2026 19:32:53 GMT"
-    },
-    {
-      "id": "0fc3a1fa2cbcfea6",
-      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-      "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
-      "published": "Tue, 15 Dec 2026 18:22:58 GMT"
-    },
-    {
-      "id": "55069ff24b617857",
-      "title": "Israel and EU's top diplomats promise to repair strained relations",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
-      "summary": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
-      "published": "Tue, 15 Dec 2026 14:46:47 GMT"
-    },
-    {
-      "id": "c126289503879ec7",
-      "title": "Oklahoma town reels after police force quits following violent traffic stop",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
-      "summary": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
-      "published": "Tue, 15 Dec 2026 11:00:17 GMT"
-    },
-    {
-      "id": "a3e06395f55a444e",
-      "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
-      "summary": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
-      "published": "Tue, 15 Dec 2026 16:49:01 GMT"
-    },
-    {
-      "id": "4cd6177d65beb1b6",
-      "title": "Belgium confirms raids on houses linked to DR Congo president",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
-      "summary": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
-      "published": "Tue, 15 Dec 2026 16:49:17 GMT"
-    },
-    {
-      "id": "3b85852b8c1b3c11",
-      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
-      "summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
-      "published": "Tue, 15 Dec 2026 11:32:52 GMT"
-    },
-    {
-      "id": "765319ab7a216516",
-      "title": "Three people injured after planes clip tails at JFK airport in New York",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
-      "summary": "Authorities say three people received minor injuries and that the airport is running as normal.",
-      "published": "Tue, 15 Dec 2026 12:51:18 GMT"
-    },
-    {
-      "id": "a0f505e76cb7757c",
-      "title": "UN decries Haiti raids that killed nearly 300 people",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
-      "summary": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
-      "published": "Tue, 15 Dec 2026 17:32:27 GMT"
-    },
-    {
-      "id": "9a5aaed08a2eab96",
-      "title": "Top court asks for Air India crash report to be submitted confidentially",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
-      "summary": "Global standards on aircraft accident investigations require countries to make reports public.",
-      "published": "Tue, 15 Dec 2026 11:29:12 GMT"
-    },
-    {
-      "id": "376a2a301006b058",
-      "title": "Venezuela pardons more than 1,000 people detained over political protests",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
-      "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
-      "published": "Tue, 15 Dec 2026 11:21:45 GMT"
-    },
-    {
-      "id": "88a3143ff244468b",
-      "title": "US star Dionne Warwick, 86, announces retirement from performing",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
-      "summary": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
-      "published": "Tue, 15 Dec 2026 11:08:09 GMT"
-    },
-    {
-      "id": "e4e5140575e0bec1",
-      "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
-      "summary": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
-      "published": "Tue, 15 Dec 2026 07:53:08 GMT"
-    },
-    {
-      "id": "e6e37e6d51e6b8af",
-      "title": "South Africa's poet laureate Wally Serote dies aged 82",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
-      "summary": "Serote, 82, won numerous awards locally and internationally for his work, and also campaigned against apartheid.",
-      "published": "Tue, 15 Dec 2026 11:19:06 GMT"
-    },
-    {
-      "id": "53c0d85767b99638",
-      "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
-      "summary": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
-      "published": "Tue, 15 Dec 2026 17:42:03 GMT"
+      "url": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
+      "summary": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close.",
+      "published": "Wed, 16 Dec 2026 02:42:29 GMT"
     },
     {
       "id": "1e2817a59633b505",
@@ -191,33 +191,6 @@
       "published": "Tue, 15 Dec 2026 04:14:31 GMT"
     },
     {
-      "id": "adcbce63d3eed24a",
-      "title": "Massive search operation after mine explosion in West Bengal",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
-      "summary": "More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.",
-      "published": "Tue, 15 Dec 2026 11:15:07 GMT"
-    },
-    {
-      "id": "4c6c64e5bbc716c6",
-      "title": "'Some of them I do not like': Trump on G20 leaders",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
-      "summary": "Donald Trump hosted a banquet at Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
-      "published": "Tue, 15 Dec 2026 07:42:28 GMT"
-    },
-    {
-      "id": "ddaad4235b126fa4",
-      "title": "Diplomacy and Trump branding collide at G20 summit",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
-      "summary": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
-      "published": "Mon, 14 Dec 2026 21:38:18 GMT"
-    },
-    {
       "id": "7db2c7af46595c62",
       "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
       "source": "BBC",
@@ -227,8 +200,17 @@
       "published": "Wed, 16 Dec 2026 00:23:55 GMT"
     },
     {
+      "id": "63fc7f2de7a1dd9e",
+      "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
+      "summary": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.",
+      "published": "Wed, 16 Dec 2026 06:09:13 GMT"
+    },
+    {
       "id": "a10bfbd28f07ef6b",
-      "title": "Doomsday for Doomsday: Critics pan Marvel's Avengers reunion",
+      "title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
       "source": "BBC",
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
@@ -272,22 +254,76 @@
       "published": "Tue, 15 Dec 2026 00:03:13 GMT"
     },
     {
-      "id": "ccac8020193c9022",
-      "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
-      "summary": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
-      "published": "Mon, 14 Dec 2026 14:56:59 GMT"
-    },
-    {
-      "id": "02afdb071a1b5c61",
-      "title": "Government to propose £150 fee on all households to fund BBC",
+      "id": "6e68675eb90e6328",
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
       "source": "BBC",
       "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
-      "summary": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
-      "published": "Wed, 16 Dec 2026 07:59:26 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+      "published": "Wed, 16 Dec 2026 22:33:13 GMT"
+    },
+    {
+      "id": "bd9ab6075ca301a7",
+      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+      "published": "Wed, 16 Dec 2026 09:11:30 GMT"
+    },
+    {
+      "id": "428c317337fd4a77",
+      "title": "What is happening to UK prices?",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+      "summary": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
+      "published": "Wed, 16 Dec 2026 12:28:25 GMT"
+    },
+    {
+      "id": "eb1bb2ceb1f4ed38",
+      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+      "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+      "published": "Wed, 16 Dec 2026 21:15:58 GMT"
+    },
+    {
+      "id": "1cc6b8a7e0722bb4",
+      "title": "New BBC licence fee plan for every household set out by culture secretary",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+      "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+      "published": "Wed, 16 Dec 2026 21:27:42 GMT"
+    },
+    {
+      "id": "525e9a4a169e51d4",
+      "title": "Travelodge criticised for ending bookings for rough sleepers",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
+      "summary": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
+      "published": "Wed, 16 Dec 2026 14:12:01 GMT"
+    },
+    {
+      "id": "21816e2f9b1ea1c9",
+      "title": "Two arrested in fraud investigation at Evri",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss",
+      "summary": "The arrests follow claims Evri defrauded couriers by manipulating how parcels were categorised.",
+      "published": "Wed, 16 Dec 2026 16:53:13 GMT"
+    },
+    {
+      "id": "8c65bfef756ae0a9",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+      "published": "Wed, 16 Dec 2026 19:05:16 GMT"
     },
     {
       "id": "995c0b925577e572",
@@ -296,7 +332,25 @@
       "topic": "Business",
       "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
       "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-      "published": "Wed, 16 Dec 2026 05:55:59 GMT"
+      "published": "Wed, 16 Dec 2026 14:30:12 GMT"
+    },
+    {
+      "id": "0a60c9a8ded32920",
+      "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
+      "summary": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
+      "published": "Wed, 16 Dec 2026 12:01:59 GMT"
+    },
+    {
+      "id": "cf3eca0fdb76fedb",
+      "title": "Why cyber hacking is helping revive technology many thought obsolete",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o?at_medium=RSS&at_campaign=rss",
+      "summary": "A family business is helping Kodak's return to the international microfilm market.",
+      "published": "Wed, 16 Dec 2026 12:39:36 GMT"
     },
     {
       "id": "4c6f6af70b5ac954",
@@ -315,15 +369,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
       "summary": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
       "published": "Wed, 16 Dec 2026 03:00:46 GMT"
-    },
-    {
-      "id": "bd9ab6075ca301a7",
-      "title": "UK inflation rate remains at 3.6%",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-      "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
-      "published": "Wed, 16 Dec 2026 08:32:32 GMT"
     },
     {
       "id": "f73a09f09b473c1a",
@@ -443,69 +488,6 @@
       "published": "Mon, 14 Dec 2026 12:31:22 GMT"
     },
     {
-      "id": "fa60f9f4f9c1f184",
-      "title": "Trade wars, real wars and the economics of the G20",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
-      "summary": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
-      "published": "Mon, 14 Dec 2026 15:44:55 GMT"
-    },
-    {
-      "id": "bd8766659b7bf4d7",
-      "title": "Should I ask my family to pay towards Christmas dinner?",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
-      "summary": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
-      "published": "Mon, 14 Dec 2026 00:01:45 GMT"
-    },
-    {
-      "id": "e6d3c5a3a9868d91",
-      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-      "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
-      "published": "Mon, 14 Dec 2026 12:53:07 GMT"
-    },
-    {
-      "id": "81cdaf8cc7a1091a",
-      "title": "Anthropic boss says 'we don't know how' AI models work",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
-      "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
-      "published": "Mon, 14 Dec 2026 04:45:19 GMT"
-    },
-    {
-      "id": "db0148a0d52be38e",
-      "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
-      "published": "Sun, 13 Dec 2026 00:27:57 GMT"
-    },
-    {
-      "id": "747cdf060e57df7c",
-      "title": "Palace warning over Andrew bankers' North Korea links",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
-      "published": "Sun, 13 Dec 2026 06:01:25 GMT"
-    },
-    {
-      "id": "354e588c3df7883c",
-      "title": "Should India's bank customers be worried about their money?",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-      "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
-      "published": "Sun, 13 Dec 2026 23:34:11 GMT"
-    },
-    {
       "id": "f5f550440185d405",
       "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
       "source": "BBC",
@@ -615,12 +597,21 @@
     },
     {
       "id": "d2a0f8f878a5fa2a",
-      "title": "'December is our harvest' - the traders making hay at the busiest time of year",
+      "title": "'It's the year of the squishy' – the traders hoping for a boost before Christmas",
       "source": "BBC",
       "topic": "Business",
       "url": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&at_campaign=rss",
       "summary": "Rising household bills have put more pressure on the cost of living, so are shoppers in Northern Ireland spending less?",
-      "published": "Wed, 16 Dec 2026 07:41:22 GMT"
+      "published": "Wed, 16 Dec 2026 12:59:23 GMT"
+    },
+    {
+      "id": "9f27e8736b42de90",
+      "title": "Is Christmas more expensive this year?",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/videos/ckregy49d7nzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Is Christmas more expensive this year? One stallholder at this Canterbury Christmas Market said her costs have \"gone up dramatically”. The UK inflation rate stays at 3.6% in the year to November, the Office for National Statistics has said.",
+      "published": "Wed, 16 Dec 2026 11:50:47 GMT"
     },
     {
       "id": "7a25d69784419bbe",
@@ -630,15 +621,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c6d913j8y0vdo?at_medium=RSS&at_campaign=rss",
       "summary": "Nearly 400 members will have money returned after Medway Credit Union stopped trading.",
       "published": "Tue, 15 Dec 2026 20:12:06 GMT"
-    },
-    {
-      "id": "4dbc222917e6c2d8",
-      "title": "Families rethink festive spend as budgets tighten",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr59pvznjo?at_medium=RSS&at_campaign=rss",
-      "summary": "Some businesses in Devon and Cornwall say they are seeing signs of customers tightening their belts.",
-      "published": "Tue, 15 Dec 2026 15:59:28 GMT"
     },
     {
       "id": "27179cdad45769a7",
@@ -704,13 +686,13 @@
       "published": "Mon, 14 Dec 2026 21:30:00 GMT"
     },
     {
-      "id": "f3e757e7ccd0e325",
-      "title": "What's happening with BP's sell-off in the North Sea?",
+      "id": "be9b6d6e3c46cdb6",
+      "title": "Meta launches changes for teens in US following $18bn settlement",
       "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/videos/cm5y15w1x743o?at_medium=RSS&at_campaign=rss",
-      "summary": "BP agrees $3.6bn deal to exit North Sea after 60 years. But what could it mean?",
-      "published": "Mon, 14 Dec 2026 14:38:35 GMT"
+      "topic": "Technology",
+      "url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
+      "summary": "Teens will be told to take screen breaks and parents will be able to partly control their feeds.",
+      "published": "Wed, 16 Dec 2026 13:31:55 GMT"
     },
     {
       "id": "1d4bf704f89bfd59",
@@ -740,6 +722,15 @@
       "published": "Tue, 15 Dec 2026 23:08:57 GMT"
     },
     {
+      "id": "3911d3ab548b4af6",
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "source": "BBC",
+      "topic": "Technology",
+      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+      "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+      "published": "Tue, 15 Dec 2026 18:02:43 GMT"
+    },
+    {
       "id": "9908bd47c1758c7e",
       "title": "Dangerous AI incident could be weeks away, warns PM",
       "source": "BBC",
@@ -756,15 +747,6 @@
       "url": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
       "summary": "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films.",
       "published": "Tue, 15 Dec 2026 10:00:20 GMT"
-    },
-    {
-      "id": "e7fb4cf5ece8ce15",
-      "title": "UK must build more data centres to support AI, says ex-PM Blair",
-      "source": "BBC",
-      "topic": "Technology",
-      "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
-      "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
-      "published": "Mon, 14 Dec 2026 15:57:56 GMT"
     },
     {
       "id": "3a10e1099c1ee754",
@@ -839,6 +821,24 @@
       "published": "Sat, 21 Nov 2026 01:00:00 GMT"
     },
     {
+      "id": "2462c72da4b7bc2e",
+      "title": "Charting a comeback for one of Scotland's rarest birds",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss",
+      "summary": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie.",
+      "published": "Wed, 16 Dec 2026 16:45:38 GMT"
+    },
+    {
+      "id": "a3e06395f55a444e",
+      "title": "Europe votes to develop independent astronaut programme",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+      "summary": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
+      "published": "Tue, 15 Dec 2026 16:49:01 GMT"
+    },
+    {
       "id": "a0b28f3296fa6b4a",
       "title": "Ursid meteor shower to light up the night sky this week",
       "source": "BBC",
@@ -909,12 +909,12 @@
       "title": "Learning English from the News",
       "description": "학습자를 위한 뉴스 영어 콘텐츠",
       "feed_url": "https://podcasts.files.bbci.co.uk/p05hw4bq.rss",
-      "episode_title": "Social media ban for under 16s in UK",
-      "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps8wjq.mp3",
+      "episode_title": "A healthy diet can include some ultra-processed foods, research suggests",
+      "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptjv6x.mp3",
       "transcript_url": "",
-      "episode_url": "http://www.bbc.co.uk/programmes/p0ps8y33",
-      "published": "Wed, 09 Dec 2026 12:01:00 +0000",
-      "duration": "440",
+      "episode_url": "http://www.bbc.co.uk/programmes/p0ptk28m",
+      "published": "Wed, 16 Dec 2026 12:42:00 +0000",
+      "duration": "576",
       "audio_available": true,
       "transcript_available": false
     },
@@ -924,11 +924,11 @@
       "title": "BBC News",
       "description": "실제 뉴스 앵커의 5분 뉴스 보도",
       "feed_url": "https://podcast.voice.api.bbci.co.uk/rss/audio/p002vsmz?api_key=JqAy8fGqi8lpxLsr3WaGxyG31AZ5URMr",
-      "episode_title": "16/12/2026 08:01 GMT",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vfyy54rz8.mp3",
+      "episode_title": "16/12/2026 22:01 GMT",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vfyy56gf2.mp3",
       "transcript_url": "",
-      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl15sv5rkn",
-      "published": "Wed, 16 Dec 2026 08:06:00 GMT",
+      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl15sv7g0g",
+      "published": "Wed, 16 Dec 2026 22:06:00 GMT",
       "duration": "300",
       "audio_available": true,
       "transcript_available": false
