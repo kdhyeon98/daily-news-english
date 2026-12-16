@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-15T23:28:20.611311+00:00",
+  "updated_at": "2026-12-16T08:59:16.732249+00:00",
   "articles": [
+    {
+      "id": "751a9a2c623a52f9",
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+      "published": "Wed, 16 Dec 2026 05:53:15 GMT"
+    },
+    {
+      "id": "2186d160e5c36550",
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+      "published": "Wed, 16 Dec 2026 01:44:27 GMT"
+    },
     {
       "id": "293c17ada0fe1734",
       "title": "Russia and Ukraine begin largest prisoner exchange of the war",
@@ -11,22 +29,13 @@
       "published": "Tue, 15 Dec 2026 21:32:38 GMT"
     },
     {
-      "id": "0fc3a1fa2cbcfea6",
-      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "id": "3911d3ab548b4af6",
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-      "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
-      "published": "Tue, 15 Dec 2026 18:22:58 GMT"
-    },
-    {
-      "id": "c126289503879ec7",
-      "title": "Oklahoma town reels after police force quits following violent traffic stop",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
-      "summary": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
-      "published": "Tue, 15 Dec 2026 11:00:17 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+      "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+      "published": "Tue, 15 Dec 2026 18:02:43 GMT"
     },
     {
       "id": "87fe5fc055bb8874",
@@ -45,6 +54,33 @@
       "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
       "summary": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
       "published": "Tue, 15 Dec 2026 19:32:53 GMT"
+    },
+    {
+      "id": "0fc3a1fa2cbcfea6",
+      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+      "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+      "published": "Tue, 15 Dec 2026 18:22:58 GMT"
+    },
+    {
+      "id": "55069ff24b617857",
+      "title": "Israel and EU's top diplomats promise to repair strained relations",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+      "summary": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
+      "published": "Tue, 15 Dec 2026 14:46:47 GMT"
+    },
+    {
+      "id": "c126289503879ec7",
+      "title": "Oklahoma town reels after police force quits following violent traffic stop",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+      "summary": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
+      "published": "Tue, 15 Dec 2026 11:00:17 GMT"
     },
     {
       "id": "a3e06395f55a444e",
@@ -182,22 +218,31 @@
       "published": "Mon, 14 Dec 2026 21:38:18 GMT"
     },
     {
-      "id": "361218ba224152ec",
-      "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
+      "id": "7db2c7af46595c62",
+      "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
-      "summary": "Aapple Wong is suing the boy, his parents, school officials and the Malaysian government.",
-      "published": "Mon, 14 Dec 2026 23:08:01 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
+      "summary": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
+      "published": "Wed, 16 Dec 2026 00:23:55 GMT"
     },
     {
-      "id": "04f749c4cfbb9f82",
-      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+      "id": "a10bfbd28f07ef6b",
+      "title": "Doomsday for Doomsday: Critics pan Marvel's Avengers reunion",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
-      "published": "Tue, 15 Dec 2026 08:47:52 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+      "summary": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
+      "published": "Wed, 16 Dec 2026 04:54:22 GMT"
+    },
+    {
+      "id": "6cd7ccce9ed8aa46",
+      "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
+      "summary": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
+      "published": "Wed, 16 Dec 2026 00:25:42 GMT"
     },
     {
       "id": "a3c172be46a15101",
@@ -207,6 +252,15 @@
       "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
       "summary": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists.",
       "published": "Tue, 15 Dec 2026 00:31:52 GMT"
+    },
+    {
+      "id": "361218ba224152ec",
+      "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
+      "summary": "Aapple Wong is suing the boy, his parents, school officials and the Malaysian government.",
+      "published": "Mon, 14 Dec 2026 23:08:01 GMT"
     },
     {
       "id": "9b3f5107501d4776",
@@ -225,6 +279,51 @@
       "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
       "summary": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
       "published": "Mon, 14 Dec 2026 14:56:59 GMT"
+    },
+    {
+      "id": "02afdb071a1b5c61",
+      "title": "Government to propose £150 fee on all households to fund BBC",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+      "summary": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
+      "published": "Wed, 16 Dec 2026 07:59:26 GMT"
+    },
+    {
+      "id": "995c0b925577e572",
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
+      "published": "Wed, 16 Dec 2026 05:55:59 GMT"
+    },
+    {
+      "id": "4c6f6af70b5ac954",
+      "title": "Tesco plans grocery deliveries by drone",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+      "summary": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
+      "published": "Wed, 16 Dec 2026 07:44:32 GMT"
+    },
+    {
+      "id": "1dd205f2c2ce17d8",
+      "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
+      "published": "Wed, 16 Dec 2026 03:00:46 GMT"
+    },
+    {
+      "id": "bd9ab6075ca301a7",
+      "title": "UK inflation rate remains at 3.6%",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+      "published": "Wed, 16 Dec 2026 08:32:32 GMT"
     },
     {
       "id": "f73a09f09b473c1a",
@@ -254,15 +353,6 @@
       "published": "Tue, 15 Dec 2026 08:44:20 GMT"
     },
     {
-      "id": "2f833277792ac8b7",
-      "title": "Tesla's self-driving system approved for whole of EU",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-      "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
-      "published": "Tue, 15 Dec 2026 14:06:38 GMT"
-    },
-    {
       "id": "2e984d99b61ad91d",
       "title": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
       "source": "BBC",
@@ -270,6 +360,15 @@
       "url": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
       "summary": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
       "published": "Tue, 15 Dec 2026 15:14:24 GMT"
+    },
+    {
+      "id": "2f833277792ac8b7",
+      "title": "Tesla's self-driving system approved for whole of EU",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+      "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
+      "published": "Tue, 15 Dec 2026 14:06:38 GMT"
     },
     {
       "id": "6c1ff9e433c9af76",
@@ -407,60 +506,6 @@
       "published": "Sun, 13 Dec 2026 23:34:11 GMT"
     },
     {
-      "id": "92367cd45d189f12",
-      "title": "How to keep your parcels safe from thieves ahead of Christmas",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
-      "summary": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
-      "published": "Sun, 13 Dec 2026 01:30:35 GMT"
-    },
-    {
-      "id": "d3d12ce9908fa365",
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
-      "published": "Sat, 12 Dec 2026 11:14:55 GMT"
-    },
-    {
-      "id": "d37307f71a2ad6b0",
-      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
-      "published": "Fri, 11 Dec 2026 21:49:15 GMT"
-    },
-    {
-      "id": "0ce2ec645c041ea8",
-      "title": "UK economy stalls in October but overall growth robust",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-      "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
-      "published": "Fri, 11 Dec 2026 10:07:51 GMT"
-    },
-    {
-      "id": "7537fdd6ab01ce61",
-      "title": "Lego owner set to take over UK theme park giant",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
-      "summary": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
-      "published": "Sat, 12 Dec 2026 07:25:38 GMT"
-    },
-    {
-      "id": "1a60548a624e68ba",
-      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-      "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
-      "published": "Fri, 11 Dec 2026 13:47:05 GMT"
-    },
-    {
       "id": "f5f550440185d405",
       "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
       "source": "BBC",
@@ -569,6 +614,15 @@
       "published": "Tue, 24 Nov 2026 00:01:04 GMT"
     },
     {
+      "id": "d2a0f8f878a5fa2a",
+      "title": "'December is our harvest' - the traders making hay at the busiest time of year",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&at_campaign=rss",
+      "summary": "Rising household bills have put more pressure on the cost of living, so are shoppers in Northern Ireland spending less?",
+      "published": "Wed, 16 Dec 2026 07:41:22 GMT"
+    },
+    {
       "id": "7a25d69784419bbe",
       "title": "Credit union closes as members' savings returned",
       "source": "BBC",
@@ -585,15 +639,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cqkgr59pvznjo?at_medium=RSS&at_campaign=rss",
       "summary": "Some businesses in Devon and Cornwall say they are seeing signs of customers tightening their belts.",
       "published": "Tue, 15 Dec 2026 15:59:28 GMT"
-    },
-    {
-      "id": "8c15bd83e2c98d53",
-      "title": "Mis-sold car finance scheme scrapped - what happens now?",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/videos/c94gn1206y08o?at_medium=RSS&at_campaign=rss",
-      "summary": "Drivers who were mis-sold car finance could face more delays and upheaval in getting compensation after the UK's financial watchdog abandoned a scheme designed to ease the process.",
-      "published": "Tue, 15 Dec 2026 15:22:51 GMT"
     },
     {
       "id": "27179cdad45769a7",
@@ -641,6 +686,15 @@
       "published": "Tue, 30 Jun 2026 23:05:19 GMT"
     },
     {
+      "id": "8c15bd83e2c98d53",
+      "title": "Mis-sold car finance scheme scrapped - what happens now?",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/videos/c94gn1206y08o?at_medium=RSS&at_campaign=rss",
+      "summary": "Drivers who were mis-sold car finance could face more delays and upheaval in getting compensation after the UK's financial watchdog abandoned a scheme designed to ease the process.",
+      "published": "Tue, 15 Dec 2026 15:22:51 GMT"
+    },
+    {
       "id": "d6d5ee6c8d099053",
       "title": "Business Daily",
       "source": "BBC",
@@ -659,6 +713,24 @@
       "published": "Mon, 14 Dec 2026 14:38:35 GMT"
     },
     {
+      "id": "1d4bf704f89bfd59",
+      "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
+      "source": "BBC",
+      "topic": "Technology",
+      "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
+      "summary": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
+      "published": "Wed, 16 Dec 2026 07:42:40 GMT"
+    },
+    {
+      "id": "660eb7ba47311ead",
+      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+      "source": "BBC",
+      "topic": "Technology",
+      "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+      "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
+      "published": "Wed, 16 Dec 2026 06:21:05 GMT"
+    },
+    {
       "id": "024b36ea3595e9ec",
       "title": "Watch: Trying out South Korea's free official AI chatbot",
       "source": "BBC",
@@ -666,15 +738,6 @@
       "url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
       "summary": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go.",
       "published": "Tue, 15 Dec 2026 23:08:57 GMT"
-    },
-    {
-      "id": "3911d3ab548b4af6",
-      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-      "source": "BBC",
-      "topic": "Technology",
-      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-      "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
-      "published": "Tue, 15 Dec 2026 18:02:43 GMT"
     },
     {
       "id": "9908bd47c1758c7e",
@@ -702,15 +765,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
       "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
       "published": "Mon, 14 Dec 2026 15:57:56 GMT"
-    },
-    {
-      "id": "e59bede90fe8c00e",
-      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-      "source": "BBC",
-      "topic": "Technology",
-      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-      "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
-      "published": "Fri, 11 Dec 2026 20:56:01 GMT"
     },
     {
       "id": "3a10e1099c1ee754",
@@ -846,60 +900,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
       "summary": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
       "published": "Sun, 13 Dec 2026 02:25:54 GMT"
-    },
-    {
-      "id": "1edf4b97a90c20e1",
-      "title": "Rare bats get £260,000 home renovation to protect species",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
-      "summary": "A stone building and an old cottage are being renovated to make them better homes for rare bats.",
-      "published": "Sat, 12 Dec 2026 07:12:44 GMT"
-    },
-    {
-      "id": "16703625cb6539df",
-      "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
-      "summary": "The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.",
-      "published": "Fri, 11 Dec 2026 06:02:24 GMT"
-    },
-    {
-      "id": "c2561feedc71078b",
-      "title": "Second terminal to reopen at Holyhead Port in the new year",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o?at_medium=RSS&at_campaign=rss",
-      "summary": "The UK's second largest port has faced disruption for more than two years, partly due to weather damage.",
-      "published": "Thu, 10 Dec 2026 12:09:06 GMT"
-    },
-    {
-      "id": "4b90cdfbb2073279",
-      "title": "First area opens in nature reserve expansion project",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/c8vg2yey0dvko?at_medium=RSS&at_campaign=rss",
-      "summary": "Paxton Pits visitors can now explore additional footpaths, bird hides and viewpoints.",
-      "published": "Tue, 15 Dec 2026 06:11:26 GMT"
-    },
-    {
-      "id": "3caeb1362744e9e0",
-      "title": "Landslip leaves 3ft cracks on fast-eroding coast",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/cjlydr0zdxvro?at_medium=RSS&at_campaign=rss",
-      "summary": "Road at Aldbrough collapses in places, but residents say they are \"used to living with\" the problem.",
-      "published": "Mon, 14 Dec 2026 05:59:52 GMT"
-    },
-    {
-      "id": "2e2cd65ab04fbb77",
-      "title": "Nasa publishes first images of the Universe from new space telescope",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
-      "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
-      "published": "Mon, 07 Dec 2026 21:42:06 GMT"
     }
   ],
   "audio_lessons": {
@@ -924,11 +924,11 @@
       "title": "BBC News",
       "description": "실제 뉴스 앵커의 5분 뉴스 보도",
       "feed_url": "https://podcast.voice.api.bbci.co.uk/rss/audio/p002vsmz?api_key=JqAy8fGqi8lpxLsr3WaGxyG31AZ5URMr",
-      "episode_title": "15/12/2026 23:01 GMT",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vfyy53p83.mp3",
+      "episode_title": "16/12/2026 08:01 GMT",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vfyy54rz8.mp3",
       "transcript_url": "",
-      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl15sv4nvh",
-      "published": "Tue, 15 Dec 2026 23:06:00 GMT",
+      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl15sv5rkn",
+      "published": "Wed, 16 Dec 2026 08:06:00 GMT",
       "duration": "300",
       "audio_available": true,
       "transcript_available": false
