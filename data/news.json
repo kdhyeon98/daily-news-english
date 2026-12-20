@@ -1,23 +1,41 @@
 {
-  "updated_at": "2026-12-19T14:03:10.781994+00:00",
+  "updated_at": "2026-12-20T00:56:15.916172+00:00",
   "articles": [
     {
-      "id": "aec9b3356666164c",
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "id": "d4d299a5fe2315f5",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-      "published": "Fri, 18 Dec 2026 23:54:54 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "published": "Sat, 19 Dec 2026 17:22:40 GMT"
     },
     {
-      "id": "9221ae2c3c768e94",
-      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+      "id": "863b5ae581e82e8f",
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "published": "Sat, 19 Dec 2026 12:37:58 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "published": "Sat, 19 Dec 2026 19:12:38 GMT"
+    },
+    {
+      "id": "64173852d5ae617c",
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "published": "Sat, 19 Dec 2026 15:59:59 GMT"
+    },
+    {
+      "id": "2e74b245d747babd",
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+      "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+      "published": "Sat, 19 Dec 2026 19:07:20 GMT"
     },
     {
       "id": "cb97c1e13fbaf770",
@@ -29,6 +47,33 @@
       "published": "Sat, 19 Dec 2026 07:27:23 GMT"
     },
     {
+      "id": "85a9cb64731de381",
+      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+      "published": "Sat, 19 Dec 2026 04:47:47 GMT"
+    },
+    {
+      "id": "9221ae2c3c768e94",
+      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "published": "Sat, 19 Dec 2026 12:37:58 GMT"
+    },
+    {
+      "id": "231f0c25082d2626",
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+      "published": "Sat, 19 Dec 2026 20:38:17 GMT"
+    },
+    {
       "id": "3040a44c85de53a0",
       "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
       "source": "BBC",
@@ -38,13 +83,13 @@
       "published": "Sat, 19 Dec 2026 05:13:33 GMT"
     },
     {
-      "id": "ce4f5c93d251e836",
-      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "id": "a7de8fb3f0fdbacc",
+      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-      "published": "Sat, 19 Dec 2026 00:33:50 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+      "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+      "published": "Sat, 19 Dec 2026 13:01:23 GMT"
     },
     {
       "id": "da1a2bfb0891841b",
@@ -56,58 +101,13 @@
       "published": "Sat, 19 Dec 2026 00:12:39 GMT"
     },
     {
-      "id": "85a9cb64731de381",
-      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "id": "157c8fc19b5a3ae3",
+      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-      "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-      "published": "Sat, 19 Dec 2026 04:47:47 GMT"
-    },
-    {
-      "id": "2c631a0759f50e9a",
-      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-      "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-      "published": "Fri, 18 Dec 2026 19:55:02 GMT"
-    },
-    {
-      "id": "80e66cf9c5a8ae67",
-      "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-      "published": "Sat, 19 Dec 2026 03:33:24 GMT"
-    },
-    {
-      "id": "8f57fdb11ffa581b",
-      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-      "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
-      "published": "Sat, 19 Dec 2026 03:10:23 GMT"
-    },
-    {
-      "id": "112950f810608be6",
-      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-      "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-      "published": "Fri, 18 Dec 2026 19:57:35 GMT"
-    },
-    {
-      "id": "79ec5dcd8c9bf25f",
-      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-      "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-      "published": "Fri, 18 Dec 2026 21:18:24 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
+      "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
+      "published": "Sat, 19 Dec 2026 01:13:58 GMT"
     },
     {
       "id": "46caf4f167d91de2",
@@ -155,6 +155,24 @@
       "published": "Thu, 17 Dec 2026 01:51:07 GMT"
     },
     {
+      "id": "4e3d67c685016ee3",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "published": "Sat, 19 Dec 2026 23:05:29 GMT"
+    },
+    {
+      "id": "c1d9eef13a253074",
+      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+      "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+      "published": "Sun, 20 Dec 2026 00:49:44 GMT"
+    },
+    {
       "id": "374e92f1621e3ab5",
       "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
       "source": "BBC",
@@ -180,24 +198,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
       "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
       "published": "Sat, 19 Dec 2026 00:28:59 GMT"
-    },
-    {
-      "id": "57d123a7e115ce43",
-      "title": "A little boy's thank you letter takes this Indian film to Oscars",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
-      "summary": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
-      "published": "Sat, 19 Dec 2026 00:01:55 GMT"
-    },
-    {
-      "id": "10e7ff2737fac42d",
-      "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
-      "published": "Fri, 18 Dec 2026 02:38:57 GMT"
     },
     {
       "id": "16b8e88af6ccf38c",
@@ -632,6 +632,15 @@
       "published": "Thu, 17 Dec 2026 18:35:47 GMT"
     },
     {
+      "id": "bc50a72f23ca1c14",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "source": "BBC",
+      "topic": "Technology",
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "published": "Sun, 20 Dec 2026 00:40:33 GMT"
+    },
+    {
       "id": "ace164b97ed47beb",
       "title": "007 will return - James Bond game sequel revealed to be in the works",
       "source": "BBC",
@@ -666,15 +675,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
       "summary": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
       "published": "Thu, 17 Dec 2026 13:05:17 GMT"
-    },
-    {
-      "id": "995c0b925577e572",
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "source": "BBC",
-      "topic": "Technology",
-      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
-      "published": "Thu, 17 Dec 2026 02:23:09 GMT"
     },
     {
       "id": "3a10e1099c1ee754",
@@ -747,6 +747,24 @@
       "url": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
       "summary": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently.",
       "published": "Sat, 28 Nov 2026 01:00:00 GMT"
+    },
+    {
+      "id": "fa1a8a4339e85bbc",
+      "title": "Discovering birdsong's secret language during my painful year",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
+      "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
+      "published": "Sun, 20 Dec 2026 00:17:49 GMT"
+    },
+    {
+      "id": "e6bf2665b2c4a5ce",
+      "title": "Wales' longest drought in 20 years comes to an end",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Parts of the country were under drought status for a total of 148 days.",
+      "published": "Sat, 19 Dec 2026 19:17:14 GMT"
     },
     {
       "id": "1ca92453e84336ae",
@@ -848,33 +866,6 @@
       "published": "Tue, 15 Dec 2026 16:49:01 GMT"
     },
     {
-      "id": "e7e3cdea0208a038",
-      "title": "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss",
-      "summary": "Wales \"cannot deliver net zero emissions\" without \"urgent, co-ordinated action\" and funding, FM says.",
-      "published": "Tue, 15 Dec 2026 14:10:23 GMT"
-    },
-    {
-      "id": "6c1ff9e433c9af76",
-      "title": "Water firms to cut bills by £209m over poor performance, Ofwat says",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
-      "summary": "Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat.",
-      "published": "Tue, 15 Dec 2026 13:46:54 GMT"
-    },
-    {
-      "id": "a7de8fb3f0fdbacc",
-      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-      "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
-      "published": "Sat, 19 Dec 2026 13:01:23 GMT"
-    },
-    {
       "id": "d62fab58e86f9161",
       "title": "Designs sought for new public art trail",
       "source": "BBC",
@@ -893,13 +884,22 @@
       "published": "Sat, 19 Dec 2026 07:15:33 GMT"
     },
     {
-      "id": "8da33e0ce8a6127b",
-      "title": "Volunteer 'goat checkers' wanted in city park",
+      "id": "b7f78c241f5bf146",
+      "title": "Galaxy discovery casts light on how stars form",
       "source": "BBC",
       "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/cje399959w01o?at_medium=RSS&at_campaign=rss",
-      "summary": "The volunteers will monitor 10 goats that are being released to manage a park landscape.",
-      "published": "Fri, 18 Dec 2026 11:27:07 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss",
+      "summary": "Researchers say the discovery means we can view gas with evidence of the universe's first explosions.",
+      "published": "Wed, 16 Dec 2026 16:10:04 GMT"
+    },
+    {
+      "id": "4f3fc5fff94ab863",
+      "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
+      "summary": "Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.",
+      "published": "Mon, 14 Dec 2026 01:09:17 GMT"
     }
   ],
   "audio_lessons": {
@@ -924,11 +924,11 @@
       "title": "BBC News",
       "description": "실제 뉴스 앵커의 5분 뉴스 보도",
       "feed_url": "https://podcast.voice.api.bbci.co.uk/rss/audio/p002vsmz?api_key=JqAy8fGqi8lpxLsr3WaGxyG31AZ5URMr",
-      "episode_title": "19/12/2026 13:01 GMT",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vfyy5g2f6.mp3",
+      "episode_title": "20/12/2026 00:01 GMT",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vfyy5hdmm.mp3",
       "transcript_url": "",
-      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl15svh20l",
-      "published": "Sat, 19 Dec 2026 13:06:00 GMT",
+      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl15svjd70",
+      "published": "Sun, 20 Dec 2026 00:06:00 GMT",
       "duration": "300",
       "audio_available": true,
       "transcript_available": false
