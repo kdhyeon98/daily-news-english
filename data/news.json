@@ -1,41 +1,68 @@
 {
-  "updated_at": "2026-12-23T15:44:27.565064+00:00",
+  "updated_at": "2026-12-24T02:37:31.737494+00:00",
   "articles": [
+    {
+      "id": "5600293d04d4c9aa",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "published": "Wed, 23 Dec 2026 18:43:15 GMT"
+    },
+    {
+      "id": "8b29a8cb9400fba0",
+      "title": "US and China agree to extend trade truce by six months",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "published": "Thu, 24 Dec 2026 00:39:29 GMT"
+    },
+    {
+      "id": "d4103f1083f655b7",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "published": "Wed, 23 Dec 2026 23:54:02 GMT"
+    },
+    {
+      "id": "abc6ce23d96df4b8",
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+      "published": "Thu, 24 Dec 2026 01:46:12 GMT"
+    },
+    {
+      "id": "8c23a6ec2ac10274",
+      "title": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
+      "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
+      "published": "Wed, 23 Dec 2026 19:55:03 GMT"
+    },
     {
       "id": "cf0c95b50ee39154",
       "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
       "source": "BBC",
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "summary": "Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaimed actor and director.",
-      "published": "Wed, 23 Dec 2026 12:30:29 GMT"
+      "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+      "published": "Wed, 23 Dec 2026 16:02:19 GMT"
     },
     {
-      "id": "18b09a03e6209909",
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "id": "2506ea03c00fa9f2",
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
-      "published": "Wed, 23 Dec 2026 10:54:54 GMT"
-    },
-    {
-      "id": "40feb4f72b6a9813",
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-      "published": "Wed, 23 Dec 2026 15:26:37 GMT"
-    },
-    {
-      "id": "5600293d04d4c9aa",
-      "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-      "published": "Wed, 23 Dec 2026 13:37:26 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+      "published": "Wed, 23 Dec 2026 16:56:28 GMT"
     },
     {
       "id": "ea0f3d647be2bc3c",
@@ -56,6 +83,24 @@
       "published": "Wed, 23 Dec 2026 08:03:46 GMT"
     },
     {
+      "id": "9498ada475d6057c",
+      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+      "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+      "published": "Wed, 23 Dec 2026 16:54:36 GMT"
+    },
+    {
+      "id": "40feb4f72b6a9813",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "published": "Wed, 23 Dec 2026 15:26:37 GMT"
+    },
+    {
       "id": "e5f89c675babe467",
       "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
       "source": "BBC",
@@ -63,6 +108,15 @@
       "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
       "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
       "published": "Wed, 23 Dec 2026 11:09:01 GMT"
+    },
+    {
+      "id": "18b09a03e6209909",
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
+      "published": "Wed, 23 Dec 2026 10:54:54 GMT"
     },
     {
       "id": "45dcd58c20fa40fb",
@@ -128,62 +182,8 @@
       "published": "Tue, 22 Dec 2026 22:17:03 GMT"
     },
     {
-      "id": "ef1d3e2f4e32db9b",
-      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
-      "published": "Tue, 22 Dec 2026 16:41:08 GMT"
-    },
-    {
-      "id": "dbc9daa894462d63",
-      "title": "What we know about Ukraine's new ballistic missile",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-      "published": "Tue, 22 Dec 2026 20:04:03 GMT"
-    },
-    {
-      "id": "dfd84b20bf95e9d3",
-      "title": "Houthis and Yemen government trade blame after strike kills 17",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
-      "published": "Tue, 22 Dec 2026 17:11:51 GMT"
-    },
-    {
-      "id": "9b69f4a36feeff0e",
-      "title": "Iran blames US for deadly drone strike in Iraq",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-      "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
-      "published": "Tue, 22 Dec 2026 12:47:13 GMT"
-    },
-    {
-      "id": "30092d08d065c14a",
-      "title": "India bans foreigners from joining anti-government protests",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-      "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
-      "published": "Tue, 22 Dec 2026 07:46:08 GMT"
-    },
-    {
-      "id": "b92e44493f5db599",
-      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
-      "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
-      "published": "Tue, 22 Dec 2026 18:05:19 GMT"
-    },
-    {
       "id": "409ea6e23f96d0df",
-      "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+      "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
       "source": "BBC",
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
@@ -209,6 +209,33 @@
       "published": "Tue, 22 Dec 2026 07:35:32 GMT"
     },
     {
+      "id": "f02dad2aeddceb12",
+      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+      "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+      "published": "Wed, 23 Dec 2026 23:00:48 GMT"
+    },
+    {
+      "id": "4f15e726888d972e",
+      "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
+      "summary": "Japan has its version of Christmas - with lights, cake and, often, a date",
+      "published": "Wed, 23 Dec 2026 23:00:52 GMT"
+    },
+    {
+      "id": "3ead73366c77e383",
+      "title": "The doctor taking on India's healthcare giants to save children",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+      "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
+      "published": "Wed, 23 Dec 2026 22:54:43 GMT"
+    },
+    {
       "id": "f3274dff81c8affe",
       "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
       "source": "BBC",
@@ -225,33 +252,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
       "summary": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
       "published": "Wed, 23 Dec 2026 00:24:28 GMT"
-    },
-    {
-      "id": "584ed3669dfae413",
-      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-      "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
-      "published": "Tue, 22 Dec 2026 06:00:17 GMT"
-    },
-    {
-      "id": "6176c08f925f3715",
-      "title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
-      "summary": "While many Africans are seeking to leave, some of those with roots on the continent are going in the other direction.",
-      "published": "Tue, 22 Dec 2026 00:34:03 GMT"
-    },
-    {
-      "id": "f211be909e473666",
-      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-      "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
-      "published": "Tue, 22 Dec 2026 12:25:25 GMT"
     },
     {
       "id": "1c361bcaa3d0e84d",
@@ -470,15 +470,6 @@
       "published": "Fri, 18 Dec 2026 10:28:56 GMT"
     },
     {
-      "id": "01e3cb4434992eb6",
-      "title": "Amazon versus Walmart – the race for faster delivery",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-      "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
-      "published": "Fri, 18 Dec 2026 00:02:50 GMT"
-    },
-    {
       "id": "80b1f8fea3242c34",
       "title": "We're optimistic about the new Spanish government",
       "source": "BBC",
@@ -578,6 +569,15 @@
       "published": "Mon, 30 Nov 2026 00:20:52 GMT"
     },
     {
+      "id": "868dde8898a2e3f7",
+      "title": "Christmas hamper scheme marks 15th anniversary",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggrnglrp7o?at_medium=RSS&at_campaign=rss",
+      "summary": "Muslim and Christian women come together to pack and deliver Christmas hampers.",
+      "published": "Wed, 23 Dec 2026 17:15:48 GMT"
+    },
+    {
       "id": "c5eb7dafebd00928",
       "title": "Cost of living squeeze hitting foodbank donations",
       "source": "BBC",
@@ -612,15 +612,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cm1dvdpdwxw9o?at_medium=RSS&at_campaign=rss",
       "summary": "A successful festive appeal has ensured 300 people receive Christmas dinner and donated essentials.",
       "published": "Mon, 21 Dec 2026 05:49:49 GMT"
-    },
-    {
-      "id": "f80bc866084ff235",
-      "title": "BBQ was used to heat home, fire service says",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss",
-      "summary": "Fires involving portable heaters are also on the rise, according to an officer based in Hull.",
-      "published": "Sun, 20 Dec 2026 07:40:58 GMT"
     },
     {
       "id": "27179cdad45769a7",
@@ -794,6 +785,15 @@
       "published": "Sat, 28 Nov 2026 01:00:00 GMT"
     },
     {
+      "id": "439e391ba4439c74",
+      "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
+      "summary": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
+      "published": "Thu, 24 Dec 2026 02:24:17 GMT"
+    },
+    {
       "id": "65de2e2eca19eade",
       "title": "Severe weather threatens busy US holiday travel",
       "source": "BBC",
@@ -848,6 +848,15 @@
       "published": "Tue, 22 Dec 2026 19:30:55 GMT"
     },
     {
+      "id": "f211be909e473666",
+      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+      "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+      "published": "Tue, 22 Dec 2026 12:25:25 GMT"
+    },
+    {
       "id": "1961be6d196427e7",
       "title": "'Extraordinary response' as charity raises £13m to save historic estate",
       "source": "BBC",
@@ -857,24 +866,6 @@
       "published": "Tue, 22 Dec 2026 11:04:36 GMT"
     },
     {
-      "id": "f21f03665274be2a",
-      "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
-      "summary": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.",
-      "published": "Tue, 22 Dec 2026 01:03:42 GMT"
-    },
-    {
-      "id": "574dff44008e755b",
-      "title": "SpaceX successfully catches booster after Starship rocket launch",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
-      "summary": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
-      "published": "Mon, 21 Dec 2026 22:13:31 GMT"
-    },
-    {
       "id": "29d098a3a1dae7f0",
       "title": "Plans to expand Atlantic rainforest on remote Highland peninsula",
       "source": "BBC",
@@ -882,6 +873,15 @@
       "url": "https://www.bbc.co.uk/news/articles/cw4ggx83v9l2o?at_medium=RSS&at_campaign=rss",
       "summary": "The community-owned Knoydart Estate hopes to expand areas of its native woodland.",
       "published": "Tue, 22 Dec 2026 06:04:16 GMT"
+    },
+    {
+      "id": "f21f03665274be2a",
+      "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
+      "summary": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.",
+      "published": "Tue, 22 Dec 2026 01:03:42 GMT"
     },
     {
       "id": "f76769c78d5a2fda",
@@ -924,11 +924,11 @@
       "title": "BBC News",
       "description": "실제 뉴스 앵커의 5분 뉴스 보도",
       "feed_url": "https://podcast.voice.api.bbci.co.uk/rss/audio/p002vsmz?api_key=JqAy8fGqi8lpxLsr3WaGxyG31AZ5URMr",
-      "episode_title": "23/12/2026 15:01 GMT",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vgb6gyrt0.mp3",
+      "episode_title": "24/12/2026 02:01 GMT",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vgb6h030f.mp3",
       "transcript_url": "",
-      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl1k24zrdd",
-      "published": "Wed, 23 Dec 2026 15:06:00 GMT",
+      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl1k2512lt",
+      "published": "Thu, 24 Dec 2026 02:06:00 GMT",
       "duration": "300",
       "audio_available": true,
       "transcript_available": false
