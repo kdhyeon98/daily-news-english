@@ -1,50 +1,32 @@
 {
-  "updated_at": "2026-12-24T15:39:03.786542+00:00",
+  "updated_at": "2026-12-25T02:34:25.062720+00:00",
   "articles": [
     {
       "id": "5a5f096f126efeaa",
-      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
       "source": "BBC",
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-      "published": "Thu, 24 Dec 2026 13:27:00 GMT"
+      "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+      "published": "Thu, 24 Dec 2026 17:14:35 GMT"
     },
     {
-      "id": "d4103f1083f655b7",
-      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "id": "33e154471c26a3fb",
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-      "published": "Thu, 24 Dec 2026 12:52:12 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+      "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+      "published": "Thu, 24 Dec 2026 20:56:02 GMT"
     },
     {
-      "id": "e27dca1367a77838",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "id": "63d119cc4b0c11c8",
+      "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-      "published": "Thu, 24 Dec 2026 12:32:00 GMT"
-    },
-    {
-      "id": "abc6ce23d96df4b8",
-      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
-      "published": "Thu, 24 Dec 2026 14:53:43 GMT"
-    },
-    {
-      "id": "efb3091fe550a148",
-      "title": "Australian mainland set for first white Christmas in 20 years",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-      "published": "Thu, 24 Dec 2026 11:29:05 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "published": "Fri, 25 Dec 2026 01:21:15 GMT"
     },
     {
       "id": "b87f615ace2a4207",
@@ -56,6 +38,42 @@
       "published": "Thu, 24 Dec 2026 15:31:12 GMT"
     },
     {
+      "id": "927b54d824e30828",
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+      "published": "Thu, 24 Dec 2026 19:16:27 GMT"
+    },
+    {
+      "id": "68601bb01536e7c5",
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+      "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+      "published": "Thu, 24 Dec 2026 16:58:08 GMT"
+    },
+    {
+      "id": "b95846e706c2f61a",
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+      "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+      "published": "Thu, 24 Dec 2026 20:54:43 GMT"
+    },
+    {
+      "id": "e27dca1367a77838",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "published": "Thu, 24 Dec 2026 16:40:54 GMT"
+    },
+    {
       "id": "c3485574c9b7bab6",
       "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
       "source": "BBC",
@@ -63,6 +81,15 @@
       "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
       "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
       "published": "Thu, 24 Dec 2026 14:22:48 GMT"
+    },
+    {
+      "id": "efb3091fe550a148",
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+      "published": "Thu, 24 Dec 2026 23:45:25 GMT"
     },
     {
       "id": "ff72cc7bca685daa",
@@ -119,121 +146,40 @@
       "published": "Wed, 23 Dec 2026 12:36:17 GMT"
     },
     {
-      "id": "9498ada475d6057c",
-      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "id": "93bbc32f5d40645e",
+      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-      "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-      "published": "Wed, 23 Dec 2026 16:54:36 GMT"
+      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+      "summary": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
+      "published": "Thu, 24 Dec 2026 19:53:56 GMT"
     },
     {
-      "id": "cf0c95b50ee39154",
-      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "id": "dda00d0cfad5eb95",
+      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-      "published": "Wed, 23 Dec 2026 16:02:19 GMT"
+      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+      "published": "Thu, 24 Dec 2026 22:55:49 GMT"
     },
     {
-      "id": "1b513ef7bb7b763b",
-      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "id": "1e16c98ee57fbfa1",
+      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-      "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
-      "published": "Wed, 23 Dec 2026 08:03:46 GMT"
+      "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
+      "published": "Thu, 24 Dec 2026 17:33:06 GMT"
     },
     {
-      "id": "40feb4f72b6a9813",
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "id": "9032cdad9c8c5d24",
+      "title": "Why talk of US military action against Cuba is growing",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-      "published": "Wed, 23 Dec 2026 15:26:37 GMT"
-    },
-    {
-      "id": "2506ea03c00fa9f2",
-      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-      "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-      "published": "Wed, 23 Dec 2026 16:56:28 GMT"
-    },
-    {
-      "id": "e5f89c675babe467",
-      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-      "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-      "published": "Wed, 23 Dec 2026 11:09:01 GMT"
-    },
-    {
-      "id": "18b09a03e6209909",
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
-      "published": "Wed, 23 Dec 2026 10:54:54 GMT"
-    },
-    {
-      "id": "ff5eba56c99a1497",
-      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-      "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
-      "published": "Wed, 23 Dec 2026 01:18:57 GMT"
-    },
-    {
-      "id": "3c05674500476bcf",
-      "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-      "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
-      "published": "Wed, 23 Dec 2026 08:04:26 GMT"
-    },
-    {
-      "id": "f316c6655d03c284",
-      "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
-      "summary": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.",
-      "published": "Thu, 24 Dec 2026 13:22:27 GMT"
-    },
-    {
-      "id": "a5dc5d2d68a920ca",
-      "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
-      "summary": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
-      "published": "Thu, 24 Dec 2026 12:22:55 GMT"
-    },
-    {
-      "id": "9ef500a9c193314c",
-      "title": "Watch: Santa's many faces and festivities around the world",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/videos/ck0jj8g2wd86o?at_medium=RSS&at_campaign=rss",
-      "summary": "Skiing in Maine, surfing in Florida, swimming in Rio – Santas take on the festive season right across the world, reaching communities in their own special way.",
-      "published": "Thu, 24 Dec 2026 02:57:57 GMT"
-    },
-    {
-      "id": "0c3d5fe2c556a6b5",
-      "title": "The complicated politics of Clint Eastwood",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
-      "summary": "The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.",
-      "published": "Wed, 23 Dec 2026 22:56:45 GMT"
+      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+      "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
+      "published": "Thu, 24 Dec 2026 19:30:36 GMT"
     },
     {
       "id": "8c23a6ec2ac10274",
@@ -479,15 +425,6 @@
       "published": "Sun, 20 Dec 2026 00:40:33 GMT"
     },
     {
-      "id": "abe1efc0d9f714b4",
-      "title": "Iran bans sale of GTA 6 over violence and nudity",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-      "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-      "published": "Sun, 20 Dec 2026 09:37:08 GMT"
-    },
-    {
       "id": "80b1f8fea3242c34",
       "title": "We're optimistic about the new Spanish government",
       "source": "BBC",
@@ -587,6 +524,24 @@
       "published": "Mon, 30 Nov 2026 00:20:52 GMT"
     },
     {
+      "id": "66a4ceedbeca145e",
+      "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
+      "summary": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
+      "published": "Thu, 24 Dec 2026 22:54:03 GMT"
+    },
+    {
+      "id": "d6aebc5c044464ec",
+      "title": "Council seeks to reassure people over bank details request",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
+      "summary": "Colchester City Council has been contacting about 15,000 households about banking details.",
+      "published": "Thu, 24 Dec 2026 15:44:29 GMT"
+    },
+    {
       "id": "5d63064905eecbc4",
       "title": "Chris Mason: How a chart about disposable income helps explain politics now",
       "source": "BBC",
@@ -612,24 +567,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cq8jj7497jw9o?at_medium=RSS&at_campaign=rss",
       "summary": "Some customers were found to be missing out on up to 70p worth of beer per pint, a council says.",
       "published": "Thu, 24 Dec 2026 06:25:07 GMT"
-    },
-    {
-      "id": "7846574f259ec956",
-      "title": "Record numbers juggling two jobs, university says",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkk75zevkko?at_medium=RSS&at_campaign=rss",
-      "summary": "Research suggests more people than ever are taking on two jobs to sustain reasonable living costs.",
-      "published": "Thu, 24 Dec 2026 06:22:37 GMT"
-    },
-    {
-      "id": "99873f73add67b0b",
-      "title": "Foodbank welcomes Christmas vouchers to help families",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cxr554yl58nzo?at_medium=RSS&at_campaign=rss",
-      "summary": "North Tyneside families can apply for £50 vouchers to help with the cost of food over Christmas.",
-      "published": "Thu, 24 Dec 2026 06:13:23 GMT"
     },
     {
       "id": "27179cdad45769a7",
@@ -695,6 +632,15 @@
       "published": "Thu, 17 Dec 2026 18:35:47 GMT"
     },
     {
+      "id": "d4103f1083f655b7",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "source": "BBC",
+      "topic": "Technology",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "published": "Thu, 24 Dec 2026 12:52:12 GMT"
+    },
+    {
       "id": "efa63e8ccad9d747",
       "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
       "source": "BBC",
@@ -722,11 +668,11 @@
       "published": "Sat, 19 Dec 2026 23:05:29 GMT"
     },
     {
-      "id": "a842b8e53e6ba333",
+      "id": "a21c293310493f3d",
       "title": "Tech Life",
       "source": "BBC",
       "topic": "Technology",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service?at_medium=RSS&at_campaign=rss",
       "summary": "A fictional scenario tests international experts on how to handle an AI emergency.",
       "published": "Tue, 22 Dec 2026 22:30:00 GMT"
     },
@@ -794,6 +740,51 @@
       "published": "Sat, 28 Nov 2026 01:00:00 GMT"
     },
     {
+      "id": "08b3d7fc9fd06275",
+      "title": "DR Congo floods kill at least 115 in Kinshasa",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+      "published": "Thu, 24 Dec 2026 23:14:26 GMT"
+    },
+    {
+      "id": "178fd44739dc7088",
+      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&at_campaign=rss",
+      "summary": "A Scots-based scientist is spending her Christmas Day working on Christmas Island.",
+      "published": "Thu, 24 Dec 2026 22:02:12 GMT"
+    },
+    {
+      "id": "1e7fd736e8537c90",
+      "title": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
+      "summary": "The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says.",
+      "published": "Thu, 24 Dec 2026 21:34:42 GMT"
+    },
+    {
+      "id": "854b1b48a2420701",
+      "title": "Couple told to move caravan parked outside their flood-wrecked home",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast.",
+      "published": "Thu, 24 Dec 2026 18:33:42 GMT"
+    },
+    {
+      "id": "abc6ce23d96df4b8",
+      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
+      "published": "Thu, 24 Dec 2026 14:53:43 GMT"
+    },
+    {
       "id": "2ffe64046e042d94",
       "title": "Final supermoon of 2026 lights up sky across Scotland",
       "source": "BBC",
@@ -839,51 +830,6 @@
       "published": "Wed, 23 Dec 2026 09:18:38 GMT"
     },
     {
-      "id": "29db9554b965b84a",
-      "title": "Mistletoe claims world record for its super-sized genome",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
-      "summary": "European mistletoe has the largest genome of any organism to be sequenced and assembled into order.",
-      "published": "Wed, 23 Dec 2026 06:00:05 GMT"
-    },
-    {
-      "id": "25bc8c6ca45985ef",
-      "title": "SpaceX completes first full recovery of Starship rocket",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
-      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-      "published": "Wed, 23 Dec 2026 01:19:18 GMT"
-    },
-    {
-      "id": "151326d51d33ba28",
-      "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
-      "summary": "Look back at some of the most striking photographs sent in by BBC Weather Watchers.",
-      "published": "Wed, 23 Dec 2026 00:10:34 GMT"
-    },
-    {
-      "id": "51bbf9b791202b94",
-      "title": "SpaceX makes historic double catch of Starship rocket",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-      "published": "Tue, 22 Dec 2026 20:13:34 GMT"
-    },
-    {
-      "id": "5e8480f72e4a0335",
-      "title": "Severe storm to cause major holiday disruption in the US",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/videos/cvwyy98zn3yeo?at_medium=RSS&at_campaign=rss",
-      "summary": "Heavy rain, snowfall and flash flooding are all likely as the storm pushes east across the United States states during the Christmas travel period.",
-      "published": "Tue, 22 Dec 2026 19:30:55 GMT"
-    },
-    {
       "id": "07be282725adda61",
       "title": "Beavers return to valley after 500-year absence",
       "source": "BBC",
@@ -900,6 +846,60 @@
       "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
       "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
       "published": "Tue, 22 Dec 2026 12:25:25 GMT"
+    },
+    {
+      "id": "1961be6d196427e7",
+      "title": "'Extraordinary response' as charity raises £13m to save historic estate",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Woodland Trust has vowed to 'protect and restore' historic Nannau estate, in Eryri, north Wales.",
+      "published": "Tue, 22 Dec 2026 11:04:36 GMT"
+    },
+    {
+      "id": "29d098a3a1dae7f0",
+      "title": "Plans to expand Atlantic rainforest on remote Highland peninsula",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/cw4ggx83v9l2o?at_medium=RSS&at_campaign=rss",
+      "summary": "The community-owned Knoydart Estate hopes to expand areas of its native woodland.",
+      "published": "Tue, 22 Dec 2026 06:04:16 GMT"
+    },
+    {
+      "id": "f21f03665274be2a",
+      "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
+      "summary": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.",
+      "published": "Tue, 22 Dec 2026 01:03:42 GMT"
+    },
+    {
+      "id": "0a1dd59e745f1c67",
+      "title": "Christmas supermoon shines in festive skies",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yy5k5ld4do?at_medium=RSS&at_campaign=rss",
+      "summary": "December's supermoon, known as the Cold Moon, is the biggest of the year and the largest since 2018.",
+      "published": "Thu, 24 Dec 2026 11:39:33 GMT"
+    },
+    {
+      "id": "e6bf2665b2c4a5ce",
+      "title": "Wales' longest drought in 20 years comes to an end",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Parts of the country were under drought status for a total of 148 days.",
+      "published": "Sat, 19 Dec 2026 19:17:14 GMT"
+    },
+    {
+      "id": "469d93b3f8dc51d2",
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+      "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+      "published": "Thu, 17 Dec 2026 16:38:34 GMT"
     }
   ],
   "audio_lessons": {
@@ -924,11 +924,11 @@
       "title": "BBC News",
       "description": "실제 뉴스 앵커의 5분 뉴스 보도",
       "feed_url": "https://podcast.voice.api.bbci.co.uk/rss/audio/p002vsmz?api_key=JqAy8fGqi8lpxLsr3WaGxyG31AZ5URMr",
-      "episode_title": "24/12/2026 15:01 GMT",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vgb6h1nq3.mp3",
+      "episode_title": "25/12/2026 02:01 GMT",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vgb6h2zxj.mp3",
       "transcript_url": "",
-      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl1k252n9h",
-      "published": "Thu, 24 Dec 2026 15:06:00 GMT",
+      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl1k253zhx",
+      "published": "Fri, 25 Dec 2026 02:06:00 GMT",
       "duration": "300",
       "audio_available": true,
       "transcript_available": false
