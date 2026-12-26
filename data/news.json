@@ -1,23 +1,14 @@
 {
-  "updated_at": "2026-12-25T15:39:41.599156+00:00",
+  "updated_at": "2026-12-26T02:20:13.430979+00:00",
   "articles": [
     {
-      "id": "523362927da6fdee",
-      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+      "id": "1a50a51f4c0107d9",
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
-      "published": "Fri, 25 Dec 2026 13:03:48 GMT"
-    },
-    {
-      "id": "33e154471c26a3fb",
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-      "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-      "published": "Thu, 24 Dec 2026 20:56:02 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+      "published": "Sat, 26 Dec 2026 02:03:46 GMT"
     },
     {
       "id": "6e48c1f1e40fa634",
@@ -30,12 +21,30 @@
     },
     {
       "id": "1c664f2b5312d482",
-      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
       "source": "BBC",
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "summary": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
-      "published": "Fri, 25 Dec 2026 13:26:26 GMT"
+      "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+      "published": "Fri, 25 Dec 2026 21:15:05 GMT"
+    },
+    {
+      "id": "133392b9d0b4e85b",
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+      "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+      "published": "Fri, 25 Dec 2026 16:09:00 GMT"
+    },
+    {
+      "id": "75e52bf72b46c732",
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+      "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+      "published": "Fri, 25 Dec 2026 19:26:38 GMT"
     },
     {
       "id": "927b54d824e30828",
@@ -47,15 +56,6 @@
       "published": "Thu, 24 Dec 2026 19:16:27 GMT"
     },
     {
-      "id": "68601bb01536e7c5",
-      "title": "Belgium's king uses Christmas message to call for end to political crisis",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-      "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
-      "published": "Thu, 24 Dec 2026 16:58:08 GMT"
-    },
-    {
       "id": "4a003715848de2c5",
       "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
       "source": "BBC",
@@ -63,15 +63,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
       "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
       "published": "Fri, 25 Dec 2026 00:22:28 GMT"
-    },
-    {
-      "id": "b95846e706c2f61a",
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-      "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-      "published": "Thu, 24 Dec 2026 20:54:43 GMT"
     },
     {
       "id": "08b3d7fc9fd06275",
@@ -83,6 +74,15 @@
       "published": "Thu, 24 Dec 2026 23:14:26 GMT"
     },
     {
+      "id": "b95846e706c2f61a",
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+      "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+      "published": "Thu, 24 Dec 2026 20:54:43 GMT"
+    },
+    {
       "id": "e27dca1367a77838",
       "title": "Sale of Meta smart glasses banned in Netherlands",
       "source": "BBC",
@@ -90,6 +90,15 @@
       "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
       "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
       "published": "Thu, 24 Dec 2026 16:40:54 GMT"
+    },
+    {
+      "id": "68601bb01536e7c5",
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+      "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+      "published": "Thu, 24 Dec 2026 16:58:08 GMT"
     },
     {
       "id": "efb3091fe550a148",
@@ -117,42 +126,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
       "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
       "published": "Thu, 24 Dec 2026 15:31:12 GMT"
-    },
-    {
-      "id": "ff72cc7bca685daa",
-      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-      "summary": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
-      "published": "Thu, 24 Dec 2026 12:35:23 GMT"
-    },
-    {
-      "id": "5d88da0edeedf95f",
-      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
-      "summary": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
-      "published": "Thu, 24 Dec 2026 04:06:39 GMT"
-    },
-    {
-      "id": "8b29a8cb9400fba0",
-      "title": "US and China agree to extend trade truce by six months",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "published": "Thu, 24 Dec 2026 14:25:11 GMT"
-    },
-    {
-      "id": "e0e4f03e113c347b",
-      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-      "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-      "published": "Thu, 24 Dec 2026 03:20:17 GMT"
     },
     {
       "id": "93bbc32f5d40645e",
@@ -191,15 +164,6 @@
       "published": "Thu, 24 Dec 2026 19:30:36 GMT"
     },
     {
-      "id": "8c23a6ec2ac10274",
-      "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
-      "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
-      "published": "Wed, 23 Dec 2026 19:55:03 GMT"
-    },
-    {
       "id": "898bbb4544b9be5b",
       "title": "Why are tensions high between the US and Cuba right now?",
       "source": "BBC",
@@ -218,13 +182,13 @@
       "published": "Fri, 25 Dec 2026 00:09:13 GMT"
     },
     {
-      "id": "f3274dff81c8affe",
-      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "id": "3fcff874eb77be04",
+      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-      "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
-      "published": "Wed, 23 Dec 2026 00:36:26 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+      "summary": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
+      "published": "Fri, 25 Dec 2026 00:02:53 GMT"
     },
     {
       "id": "3ead73366c77e383",
@@ -236,6 +200,15 @@
       "published": "Wed, 23 Dec 2026 22:54:43 GMT"
     },
     {
+      "id": "8c23a6ec2ac10274",
+      "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
+      "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
+      "published": "Wed, 23 Dec 2026 19:55:03 GMT"
+    },
+    {
       "id": "22df9d878eef14e7",
       "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
       "source": "BBC",
@@ -245,13 +218,13 @@
       "published": "Thu, 24 Dec 2026 15:28:06 GMT"
     },
     {
-      "id": "f13ff7154f03fc61",
-      "title": "Giant airship company goes into administration",
+      "id": "8b29a8cb9400fba0",
+      "title": "US and China agree to extend trade truce by six months",
       "source": "BBC",
       "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-      "summary": "The company says it has been unable to secure the necessary funding to take it into production.",
-      "published": "Thu, 24 Dec 2026 13:34:28 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "published": "Thu, 24 Dec 2026 14:25:11 GMT"
     },
     {
       "id": "1c361bcaa3d0e84d",
@@ -261,6 +234,24 @@
       "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
       "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
       "published": "Wed, 23 Dec 2026 15:14:00 GMT"
+    },
+    {
+      "id": "e0e4f03e113c347b",
+      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+      "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
+      "published": "Thu, 24 Dec 2026 03:20:17 GMT"
+    },
+    {
+      "id": "f13ff7154f03fc61",
+      "title": "Giant airship company goes into administration",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+      "summary": "The company says it has been unable to secure the necessary funding to take it into production.",
+      "published": "Thu, 24 Dec 2026 13:34:28 GMT"
     },
     {
       "id": "27c766ab67cc14cb",
@@ -432,15 +423,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
       "summary": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.",
       "published": "Mon, 21 Dec 2026 05:59:06 GMT"
-    },
-    {
-      "id": "bc50a72f23ca1c14",
-      "title": "I asked an AI bot to make my phone calls. Here's what happened",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-      "published": "Sun, 20 Dec 2026 00:40:33 GMT"
     },
     {
       "id": "80b1f8fea3242c34",
@@ -648,6 +630,15 @@
       "url": "https://www.bbc.co.uk/news/videos/ckjwjjyy3v8yo?at_medium=RSS&at_campaign=rss",
       "summary": "Some Poundland staff in Paisley gave their reactions after finding out the retailer has been saved.",
       "published": "Thu, 17 Dec 2026 18:35:47 GMT"
+    },
+    {
+      "id": "8848a0120791f8a2",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "source": "BBC",
+      "topic": "Technology",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+      "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+      "published": "Sat, 26 Dec 2026 00:15:05 GMT"
     },
     {
       "id": "d4103f1083f655b7",
@@ -900,6 +891,15 @@
       "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
       "summary": "Parts of the country were under drought status for a total of 148 days.",
       "published": "Sat, 19 Dec 2026 19:17:14 GMT"
+    },
+    {
+      "id": "469d93b3f8dc51d2",
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+      "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+      "published": "Thu, 17 Dec 2026 16:38:34 GMT"
     }
   ],
   "audio_lessons": {
@@ -924,11 +924,11 @@
       "title": "BBC News",
       "description": "실제 뉴스 앵커의 5분 뉴스 보도",
       "feed_url": "https://podcast.voice.api.bbci.co.uk/rss/audio/p002vsmz?api_key=JqAy8fGqi8lpxLsr3WaGxyG31AZ5URMr",
-      "episode_title": "25/12/2026 15:01 GMT",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vgb6h4km6.mp3",
+      "episode_title": "26/12/2026 02:01 GMT",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vgb6h5wtm.mp3",
       "transcript_url": "",
-      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl1k255k6l",
-      "published": "Fri, 25 Dec 2026 15:06:00 GMT",
+      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl1k256wf0",
+      "published": "Sat, 26 Dec 2026 02:06:00 GMT",
       "duration": "300",
       "audio_available": true,
       "transcript_available": false
