@@ -1,13 +1,31 @@
 {
-  "updated_at": "2026-12-26T14:51:42.990073+00:00",
+  "updated_at": "2026-12-27T01:29:42.245442+00:00",
   "articles": [
     {
+      "id": "c6caf96f59b1a341",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "published": "Sun, 27 Dec 2026 00:38:41 GMT"
+    },
+    {
+      "id": "e986c20bd5d1efc5",
+      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "published": "Sun, 27 Dec 2026 00:40:13 GMT"
+    },
+    {
       "id": "1a50a51f4c0107d9",
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
       "source": "BBC",
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
       "published": "Sat, 26 Dec 2026 13:05:14 GMT"
     },
     {
@@ -17,7 +35,43 @@
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
       "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-      "published": "Sat, 26 Dec 2026 13:50:26 GMT"
+      "published": "Sat, 26 Dec 2026 16:48:08 GMT"
+    },
+    {
+      "id": "ca00577a794f4e33",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "published": "Sat, 26 Dec 2026 19:03:59 GMT"
+    },
+    {
+      "id": "71a67b355a98c127",
+      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+      "published": "Sat, 26 Dec 2026 23:03:13 GMT"
+    },
+    {
+      "id": "458577b4eab5d0f2",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+      "published": "Sat, 26 Dec 2026 16:14:23 GMT"
+    },
+    {
+      "id": "a0c3d31fea72fdaa",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+      "published": "Sat, 26 Dec 2026 20:45:16 GMT"
     },
     {
       "id": "fa9a80dae9c5fcbd",
@@ -26,7 +80,7 @@
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
       "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-      "published": "Sat, 26 Dec 2026 08:34:20 GMT"
+      "published": "Sat, 26 Dec 2026 15:19:58 GMT"
     },
     {
       "id": "46fd93d8e7105cd8",
@@ -75,12 +129,12 @@
     },
     {
       "id": "1c664f2b5312d482",
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "title": "US storm continues to disrupt holiday travel",
       "source": "BBC",
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-      "published": "Fri, 25 Dec 2026 21:15:05 GMT"
+      "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
+      "published": "Sat, 26 Dec 2026 15:12:08 GMT"
     },
     {
       "id": "4a003715848de2c5",
@@ -137,40 +191,22 @@
       "published": "Thu, 24 Dec 2026 23:14:26 GMT"
     },
     {
-      "id": "b95846e706c2f61a",
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "id": "0893733163d2873a",
+      "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-      "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-      "published": "Thu, 24 Dec 2026 20:54:43 GMT"
+      "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.",
+      "published": "Sat, 26 Dec 2026 23:06:43 GMT"
     },
     {
-      "id": "e27dca1367a77838",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "id": "173c2179f3844891",
+      "title": "Watch: Landslide captured on CCTV in Indonesia",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-      "published": "Thu, 24 Dec 2026 16:40:54 GMT"
-    },
-    {
-      "id": "c3485574c9b7bab6",
-      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-      "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
-      "published": "Thu, 24 Dec 2026 14:22:48 GMT"
-    },
-    {
-      "id": "b87f615ace2a4207",
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-      "published": "Thu, 24 Dec 2026 15:31:12 GMT"
+      "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+      "summary": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
+      "published": "Sat, 26 Dec 2026 20:33:37 GMT"
     },
     {
       "id": "f87ae7335213cf90",
@@ -200,13 +236,22 @@
       "published": "Thu, 24 Dec 2026 22:55:49 GMT"
     },
     {
-      "id": "1e16c98ee57fbfa1",
-      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+      "id": "6df4c9ea2c04903b",
+      "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
-      "published": "Thu, 24 Dec 2026 17:33:06 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+      "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
+      "published": "Sun, 27 Dec 2026 00:03:03 GMT"
+    },
+    {
+      "id": "8201378f02f68fa4",
+      "title": "Korean food is having a global moment - but is struggling at home",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+      "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
+      "published": "Sat, 26 Dec 2026 23:05:52 GMT"
     },
     {
       "id": "b4b7d56e693152fe",
@@ -224,7 +269,7 @@
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
       "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-      "published": "Fri, 25 Dec 2026 14:55:53 GMT"
+      "published": "Sat, 26 Dec 2026 17:10:46 GMT"
     },
     {
       "id": "2413644003ad6924",
@@ -236,31 +281,13 @@
       "published": "Fri, 25 Dec 2026 00:09:13 GMT"
     },
     {
-      "id": "3fcff874eb77be04",
-      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
-      "summary": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
-      "published": "Fri, 25 Dec 2026 00:02:53 GMT"
-    },
-    {
-      "id": "3ead73366c77e383",
-      "title": "The doctor taking on India's healthcare giants to save children",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
-      "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
-      "published": "Wed, 23 Dec 2026 22:54:43 GMT"
-    },
-    {
       "id": "fd50458b1af2b29f",
-      "title": "Boxing Day sales off to steady start, early data suggests",
+      "title": "Boxing Day sales footfall down 11% year on year",
       "source": "BBC",
       "topic": "Business",
       "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-      "summary": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
-      "published": "Sat, 26 Dec 2026 13:45:48 GMT"
+      "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+      "published": "Sat, 26 Dec 2026 18:08:04 GMT"
     },
     {
       "id": "af3ebdc7f40514c2",
@@ -279,6 +306,15 @@
       "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
       "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
       "published": "Thu, 24 Dec 2026 15:28:06 GMT"
+    },
+    {
+      "id": "e27dca1367a77838",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "published": "Thu, 24 Dec 2026 16:40:54 GMT"
     },
     {
       "id": "927b54d824e30828",
@@ -668,6 +704,15 @@
       "published": "Tue, 30 Jun 2026 23:05:19 GMT"
     },
     {
+      "id": "14c547bd1305feed",
+      "title": "Watch: Are Boxing Day sales as popular as they used to be?",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
+      "summary": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.",
+      "published": "Sat, 26 Dec 2026 16:45:35 GMT"
+    },
+    {
       "id": "cc38bf95f3a7e882",
       "title": "What's your total Christmas present spend?",
       "source": "BBC",
@@ -675,15 +720,6 @@
       "url": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss",
       "summary": "Many of us are busy buying Christmas presents, but do you know how much other people spend?",
       "published": "Sat, 19 Dec 2026 06:39:30 GMT"
-    },
-    {
-      "id": "e9749aee04ee96ff",
-      "title": "Christmas joy for Poundland workers after jobs are saved",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/videos/ckjwjjyy3v8yo?at_medium=RSS&at_campaign=rss",
-      "summary": "Some Poundland staff in Paisley gave their reactions after finding out the retailer has been saved.",
-      "published": "Thu, 17 Dec 2026 18:35:47 GMT"
     },
     {
       "id": "8848a0120791f8a2",
@@ -830,6 +866,15 @@
       "published": "Thu, 24 Dec 2026 21:34:42 GMT"
     },
     {
+      "id": "b95846e706c2f61a",
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+      "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+      "published": "Thu, 24 Dec 2026 20:54:43 GMT"
+    },
+    {
       "id": "854b1b48a2420701",
       "title": "Couple told to move caravan parked outside their flood-wrecked home",
       "source": "BBC",
@@ -848,58 +893,13 @@
       "published": "Thu, 24 Dec 2026 14:53:43 GMT"
     },
     {
-      "id": "2ffe64046e042d94",
-      "title": "Final supermoon of 2026 lights up sky across Scotland",
+      "id": "c3485574c9b7bab6",
+      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
       "source": "BBC",
       "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/c3zxxrypp5j7o?at_medium=RSS&at_campaign=rss",
-      "summary": "BBC Weather Watchers caught a glimpse of the Cold Moon between the clouds on Wednesday.",
-      "published": "Thu, 24 Dec 2026 11:02:29 GMT"
-    },
-    {
-      "id": "439e391ba4439c74",
-      "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
-      "summary": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
-      "published": "Thu, 24 Dec 2026 02:24:17 GMT"
-    },
-    {
-      "id": "65de2e2eca19eade",
-      "title": "Severe weather threatens busy US holiday travel",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-      "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
-      "published": "Wed, 23 Dec 2026 12:54:11 GMT"
-    },
-    {
-      "id": "0339a7afb41ad3a3",
-      "title": "How the West's new animal arrivals are settling in",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Keepers give the BBC an update on several new arrivals to mark Christmas and have shared new pictures of the young animals.",
-      "published": "Fri, 25 Dec 2026 08:32:25 GMT"
-    },
-    {
-      "id": "07be282725adda61",
-      "title": "Beavers return to valley after 500-year absence",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/cr1553welkl7o?at_medium=RSS&at_campaign=rss",
-      "summary": "The family of beavers is making their home on a 2,500-acre estate in West Yorkshire",
-      "published": "Thu, 24 Dec 2026 06:17:34 GMT"
-    },
-    {
-      "id": "f211be909e473666",
-      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-      "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
-      "published": "Tue, 22 Dec 2026 12:25:25 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+      "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+      "published": "Thu, 24 Dec 2026 14:22:48 GMT"
     }
   ],
   "audio_lessons": {
@@ -924,11 +924,11 @@
       "title": "BBC News",
       "description": "실제 뉴스 앵커의 5분 뉴스 보도",
       "feed_url": "https://podcast.voice.api.bbci.co.uk/rss/audio/p002vsmz?api_key=JqAy8fGqi8lpxLsr3WaGxyG31AZ5URMr",
-      "episode_title": "26/12/2026 14:01 GMT",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vgb6h7bs5.mp3",
+      "episode_title": "27/12/2026 01:01 GMT",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vgb6h8nzl.mp3",
       "transcript_url": "",
-      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl1k258bck",
-      "published": "Sat, 26 Dec 2026 14:06:00 GMT",
+      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl1k259nkz",
+      "published": "Sun, 27 Dec 2026 01:06:00 GMT",
       "duration": "300",
       "audio_available": true,
       "transcript_available": false
