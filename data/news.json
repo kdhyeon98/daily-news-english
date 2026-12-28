@@ -1,14 +1,23 @@
 {
-  "updated_at": "2026-12-27T15:16:35.439927+00:00",
+  "updated_at": "2026-12-28T02:08:27.917106+00:00",
   "articles": [
     {
       "id": "c6caf96f59b1a341",
-      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
       "source": "BBC",
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "published": "Sun, 27 Dec 2026 12:53:59 GMT"
+      "published": "Sun, 27 Dec 2026 17:51:10 GMT"
+    },
+    {
+      "id": "3f73da3aab01ebd2",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "published": "Sun, 27 Dec 2026 21:08:48 GMT"
     },
     {
       "id": "bb28e622952efd44",
@@ -18,6 +27,42 @@
       "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
       "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
       "published": "Sun, 27 Dec 2026 08:33:11 GMT"
+    },
+    {
+      "id": "003845e95fe127b9",
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+      "published": "Sun, 27 Dec 2026 13:34:38 GMT"
+    },
+    {
+      "id": "f47567dab1f9744c",
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+      "published": "Sun, 27 Dec 2026 22:37:54 GMT"
+    },
+    {
+      "id": "393d1392e4441ab8",
+      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+      "published": "Sun, 27 Dec 2026 21:55:31 GMT"
+    },
+    {
+      "id": "d57ee52324591aed",
+      "title": "Historic Paris BHV department store closes after 170 years",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+      "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+      "published": "Sun, 27 Dec 2026 16:09:39 GMT"
     },
     {
       "id": "e986c20bd5d1efc5",
@@ -38,15 +83,6 @@
       "published": "Sun, 27 Dec 2026 12:01:12 GMT"
     },
     {
-      "id": "003845e95fe127b9",
-      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-      "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-      "published": "Sun, 27 Dec 2026 13:34:38 GMT"
-    },
-    {
       "id": "71a67b355a98c127",
       "title": "Beirut flights to resume after street protests stopped air travel",
       "source": "BBC",
@@ -54,24 +90,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
       "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
       "published": "Sun, 27 Dec 2026 09:18:03 GMT"
-    },
-    {
-      "id": "41a07f670976962d",
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-      "published": "Sat, 26 Dec 2026 16:48:08 GMT"
-    },
-    {
-      "id": "393d1392e4441ab8",
-      "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
-      "published": "Sun, 27 Dec 2026 07:26:19 GMT"
     },
     {
       "id": "a0c3d31fea72fdaa",
@@ -92,6 +110,15 @@
       "published": "Sat, 26 Dec 2026 19:03:59 GMT"
     },
     {
+      "id": "41a07f670976962d",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "published": "Sat, 26 Dec 2026 16:48:08 GMT"
+    },
+    {
       "id": "458577b4eab5d0f2",
       "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
       "source": "BBC",
@@ -110,40 +137,22 @@
       "published": "Sat, 26 Dec 2026 15:19:58 GMT"
     },
     {
-      "id": "1a50a51f4c0107d9",
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "id": "9fe92311189ab962",
+      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-      "published": "Sat, 26 Dec 2026 13:05:14 GMT"
+      "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+      "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+      "published": "Sun, 27 Dec 2026 19:07:14 GMT"
     },
     {
-      "id": "cfb81bea2bb9a5d5",
-      "title": "Japan's defence minister admits failures over soldier's death",
+      "id": "536f4fa411ffa1fd",
+      "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-      "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-      "published": "Sat, 26 Dec 2026 05:10:00 GMT"
-    },
-    {
-      "id": "46fd93d8e7105cd8",
-      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-      "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-      "published": "Sat, 26 Dec 2026 12:10:29 GMT"
-    },
-    {
-      "id": "7ae4a142137a5613",
-      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
-      "summary": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
-      "published": "Sat, 26 Dec 2026 00:02:20 GMT"
+      "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+      "summary": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
+      "published": "Sun, 27 Dec 2026 16:40:24 GMT"
     },
     {
       "id": "1a2405c304544cb4",
@@ -162,24 +171,6 @@
       "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
       "summary": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.",
       "published": "Sat, 26 Dec 2026 23:06:43 GMT"
-    },
-    {
-      "id": "173c2179f3844891",
-      "title": "Watch: Landslide captured on CCTV in Indonesia",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
-      "summary": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
-      "published": "Sat, 26 Dec 2026 20:33:37 GMT"
-    },
-    {
-      "id": "93bbc32f5d40645e",
-      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
-      "summary": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
-      "published": "Thu, 24 Dec 2026 19:53:56 GMT"
     },
     {
       "id": "6df4c9ea2c04903b",
@@ -227,13 +218,22 @@
       "published": "Fri, 25 Dec 2026 00:09:13 GMT"
     },
     {
+      "id": "6263e927d1d273a5",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+      "published": "Sun, 27 Dec 2026 22:57:46 GMT"
+    },
+    {
       "id": "100d83b27df88300",
       "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
       "source": "BBC",
       "topic": "Business",
       "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
       "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-      "published": "Sun, 27 Dec 2026 14:00:47 GMT"
+      "published": "Sun, 27 Dec 2026 19:16:26 GMT"
     },
     {
       "id": "fd50458b1af2b29f",
@@ -254,13 +254,13 @@
       "published": "Sat, 26 Dec 2026 09:50:53 GMT"
     },
     {
-      "id": "6e48c1f1e40fa634",
-      "title": "China warns of global economic chaos over US chip law",
+      "id": "5d0251d6d6cade93",
+      "title": "Record rush to court before no-fault evictions ended",
       "source": "BBC",
       "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-      "published": "Fri, 25 Dec 2026 14:01:20 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+      "summary": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
+      "published": "Sun, 27 Dec 2026 08:03:38 GMT"
     },
     {
       "id": "22df9d878eef14e7",
@@ -315,6 +315,15 @@
       "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
       "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
       "published": "Wed, 23 Dec 2026 15:14:00 GMT"
+    },
+    {
+      "id": "6e48c1f1e40fa634",
+      "title": "China warns of global economic chaos over US chip law",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "published": "Fri, 25 Dec 2026 14:01:20 GMT"
     },
     {
       "id": "f13ff7154f03fc61",
@@ -443,31 +452,13 @@
       "published": "Tue, 22 Dec 2026 03:30:59 GMT"
     },
     {
-      "id": "c8068779d253e3f5",
-      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "id": "685e3d160f100d54",
+      "title": "You don't need a receipt - your rights to return Christmas presents",
       "source": "BBC",
       "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
-      "published": "Mon, 21 Dec 2026 20:46:23 GMT"
-    },
-    {
-      "id": "6907129f9106a043",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "published": "Mon, 21 Dec 2026 22:46:57 GMT"
-    },
-    {
-      "id": "60a6b06ae00b2a9f",
-      "title": "'Dunesday' helps smash US box office record with $465m weekend",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-      "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
-      "published": "Sun, 20 Dec 2026 20:05:13 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+      "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+      "published": "Mon, 28 Dec 2026 00:45:30 GMT"
     },
     {
       "id": "80b1f8fea3242c34",
@@ -560,15 +551,6 @@
       "published": "Fri, 27 Nov 2026 00:02:19 GMT"
     },
     {
-      "id": "3897b6292c1ee9ad",
-      "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
-      "summary": "India's biggest water brand has pushed back after regulators said they found a sample from it to be unsafe.",
-      "published": "Mon, 30 Nov 2026 00:20:52 GMT"
-    },
-    {
       "id": "d7b207f798dcdcf6",
       "title": "The woman who went from bankruptcy to helping others with money woes",
       "source": "BBC",
@@ -603,15 +585,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
       "summary": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
       "published": "Fri, 25 Dec 2026 08:19:46 GMT"
-    },
-    {
-      "id": "6e2c8887450823fa",
-      "title": "Christmas shows 'our fears can be met with hope beyond measure'",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss",
-      "summary": "Isle of Man bishop Tricia Hillas says a message of hope for the future is at the heart of Christmas.",
-      "published": "Fri, 25 Dec 2026 07:52:16 GMT"
     },
     {
       "id": "27179cdad45769a7",
@@ -677,6 +650,15 @@
       "published": "Sat, 19 Dec 2026 06:39:30 GMT"
     },
     {
+      "id": "cd0b26629de9e144",
+      "title": "Indian courts have more than 50 million pending cases - can AI help?",
+      "source": "BBC",
+      "topic": "Technology",
+      "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+      "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+      "published": "Mon, 28 Dec 2026 00:20:31 GMT"
+    },
+    {
       "id": "8848a0120791f8a2",
       "title": "German voice actors who fear being dubbed out of existence by AI",
       "source": "BBC",
@@ -704,13 +686,22 @@
       "published": "Tue, 22 Dec 2026 17:21:29 GMT"
     },
     {
-      "id": "6055157d4cefa543",
-      "title": "China vows measures against US laws to restrict AI chip exports",
+      "id": "6907129f9106a043",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
       "source": "BBC",
       "topic": "Technology",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-      "published": "Mon, 21 Dec 2026 15:54:41 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "published": "Mon, 21 Dec 2026 22:46:57 GMT"
+    },
+    {
+      "id": "c8068779d253e3f5",
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "source": "BBC",
+      "topic": "Technology",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+      "published": "Mon, 21 Dec 2026 20:46:23 GMT"
     },
     {
       "id": "a842b8e53e6ba333",
@@ -783,6 +774,15 @@
       "url": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
       "summary": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently.",
       "published": "Sat, 28 Nov 2026 01:00:00 GMT"
+    },
+    {
+      "id": "a6dba3b430e94e2f",
+      "title": "US northeast braces for another powerful winter storm",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+      "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
+      "published": "Sun, 27 Dec 2026 22:04:40 GMT"
     },
     {
       "id": "91f90098d1e3f2de",
@@ -884,15 +884,6 @@
       "published": "Thu, 24 Dec 2026 14:22:48 GMT"
     },
     {
-      "id": "2ffe64046e042d94",
-      "title": "Final supermoon of 2026 lights up sky across Scotland",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/c3zxxrypp5j7o?at_medium=RSS&at_campaign=rss",
-      "summary": "BBC Weather Watchers caught a glimpse of the Cold Moon between the clouds on Wednesday.",
-      "published": "Thu, 24 Dec 2026 11:02:29 GMT"
-    },
-    {
       "id": "774cc7d0a85a2f3d",
       "title": "New Manx scheme could pay landowners to help nature",
       "source": "BBC",
@@ -900,6 +891,15 @@
       "url": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko?at_medium=RSS&at_campaign=rss",
       "summary": "Proposed rules would allow restoration projects to generate carbon credits that could be sold to businesses.",
       "published": "Sun, 27 Dec 2026 07:17:44 GMT"
+    },
+    {
+      "id": "69ae052cc3a0fc58",
+      "title": "Beavers and their baby create new wetland habitat",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&at_campaign=rss",
+      "summary": "It is hoped the family of beavers will protect the area, in Lincolnshire, from floods and drought.",
+      "published": "Sun, 27 Dec 2026 07:14:48 GMT"
     }
   ],
   "audio_lessons": {
@@ -924,11 +924,11 @@
       "title": "BBC News",
       "description": "실제 뉴스 앵커의 5분 뉴스 보도",
       "feed_url": "https://podcast.voice.api.bbci.co.uk/rss/audio/p002vsmz?api_key=JqAy8fGqi8lpxLsr3WaGxyG31AZ5URMr",
-      "episode_title": "27/12/2026 15:01 GMT",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vgb6hbcfd.mp3",
+      "episode_title": "28/12/2026 02:01 GMT",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vgpgshjwz.mp3",
       "transcript_url": "",
-      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl1k25cc0s",
-      "published": "Sun, 27 Dec 2026 15:06:00 GMT",
+      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl1xbgjjhc",
+      "published": "Mon, 28 Dec 2026 02:06:00 GMT",
       "duration": "300",
       "audio_available": true,
       "transcript_available": false
