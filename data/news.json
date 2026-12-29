@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-28T18:55:40.070879+00:00",
+  "updated_at": "2026-12-29T04:13:07.571657+00:00",
   "articles": [
     {
-      "id": "86927aa3d9988afa",
-      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "id": "80787b264e9098e9",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-      "published": "Mon, 28 Dec 2026 10:58:53 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+      "published": "Tue, 29 Dec 2026 00:02:30 GMT"
     },
     {
       "id": "6263e927d1d273a5",
@@ -66,7 +66,7 @@
     },
     {
       "id": "4dce5960e0102786",
-      "title": "Japan executes man who stabbed 19 people in a care home",
+      "title": "Japan executes man who stabbed 19 people to death in a care home",
       "source": "BBC",
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
@@ -170,7 +170,16 @@
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
       "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "published": "Mon, 28 Dec 2026 16:36:02 GMT"
+      "published": "Tue, 29 Dec 2026 02:58:07 GMT"
+    },
+    {
+      "id": "6bb899dae7ab6626",
+      "title": "How Canada is turning its cultural hits into a soft power play",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+      "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
+      "published": "Tue, 29 Dec 2026 00:08:40 GMT"
     },
     {
       "id": "6df4c9ea2c04903b",
@@ -198,15 +207,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
       "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
       "published": "Sat, 26 Dec 2026 02:46:24 GMT"
-    },
-    {
-      "id": "2413644003ad6924",
-      "title": "The Nairobi roundabout home to 50 churches",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
-      "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
-      "published": "Fri, 25 Dec 2026 00:09:13 GMT"
     },
     {
       "id": "685e3d160f100d54",
@@ -614,6 +614,15 @@
       "published": "Sat, 19 Dec 2026 06:39:30 GMT"
     },
     {
+      "id": "c6b098d3d3ffa203",
+      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "source": "BBC",
+      "topic": "Technology",
+      "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+      "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+      "published": "Tue, 29 Dec 2026 01:44:59 GMT"
+    },
+    {
       "id": "cd0b26629de9e144",
       "title": "Indian courts have more than 50 million pending cases - can AI help?",
       "source": "BBC",
@@ -657,15 +666,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
       "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
       "published": "Tue, 22 Dec 2026 02:55:57 GMT"
-    },
-    {
-      "id": "6907129f9106a043",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "source": "BBC",
-      "topic": "Technology",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "published": "Mon, 21 Dec 2026 22:46:57 GMT"
     },
     {
       "id": "a842b8e53e6ba333",
@@ -924,11 +924,11 @@
       "title": "BBC News",
       "description": "실제 뉴스 앵커의 5분 뉴스 보도",
       "feed_url": "https://podcast.voice.api.bbci.co.uk/rss/audio/p002vsmz?api_key=JqAy8fGqi8lpxLsr3WaGxyG31AZ5URMr",
-      "episode_title": "28/12/2026 18:01 GMT",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vgpgskgv1.mp3",
+      "episode_title": "29/12/2026 04:01 GMT",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vgpgslp9b.mp3",
       "transcript_url": "",
-      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl1xbglgff",
-      "published": "Mon, 28 Dec 2026 18:06:00 GMT",
+      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl1xbgmnwq",
+      "published": "Tue, 29 Dec 2026 04:06:00 GMT",
       "duration": "300",
       "audio_available": true,
       "transcript_available": false
