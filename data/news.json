@@ -1,41 +1,104 @@
 {
-  "updated_at": "2026-12-31T02:40:46.646054+00:00",
+  "updated_at": "2026-12-31T16:19:21.489463+00:00",
   "articles": [
     {
+      "id": "ada96f44d1c571ea",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "published": "Thu, 31 Dec 2026 13:29:33 GMT"
+    },
+    {
+      "id": "8dd6e856996f492c",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "published": "Thu, 31 Dec 2026 12:33:17 GMT"
+    },
+    {
       "id": "4ac98e53006750fd",
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
       "source": "BBC",
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "published": "Wed, 30 Dec 2026 21:03:27 GMT"
+      "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+      "published": "Thu, 31 Dec 2026 14:55:56 GMT"
     },
     {
-      "id": "e8a826c17cd72eb7",
-      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+      "id": "3461cff3f5e5c450",
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-      "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-      "published": "Wed, 30 Dec 2026 16:12:12 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+      "published": "Thu, 31 Dec 2026 08:35:33 GMT"
     },
     {
-      "id": "227353d98591a2fc",
-      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "id": "d67f178c42aef0d9",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-      "published": "Wed, 30 Dec 2026 18:49:24 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "published": "Thu, 31 Dec 2026 07:20:23 GMT"
+    },
+    {
+      "id": "a3023d75828d083c",
+      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+      "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
+      "published": "Thu, 31 Dec 2026 10:11:44 GMT"
+    },
+    {
+      "id": "26086b128fc0d05d",
+      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+      "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+      "published": "Thu, 31 Dec 2026 11:08:35 GMT"
+    },
+    {
+      "id": "8bea8b8d3f09a65d",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "published": "Thu, 31 Dec 2026 10:52:37 GMT"
     },
     {
       "id": "2439b1307edcd984",
-      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
       "source": "BBC",
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
       "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
       "published": "Thu, 31 Dec 2026 01:52:39 GMT"
+    },
+    {
+      "id": "4f400812df89e81c",
+      "title": "Former Liberia vice-president ordered back to prison over drug charges",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+      "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
+      "published": "Thu, 31 Dec 2026 06:48:52 GMT"
+    },
+    {
+      "id": "0173cf46ed369237",
+      "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+      "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+      "published": "Thu, 31 Dec 2026 10:26:02 GMT"
     },
     {
       "id": "b8a6f79d53479c82",
@@ -56,15 +119,6 @@
       "published": "Wed, 30 Dec 2026 18:02:06 GMT"
     },
     {
-      "id": "88aa0a374d207634",
-      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
-      "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
-      "published": "Wed, 30 Dec 2026 19:17:46 GMT"
-    },
-    {
       "id": "2ab9f93400bc54ef",
       "title": "Bishop says more than 30 Christians beheaded in Mozambique",
       "source": "BBC",
@@ -74,13 +128,22 @@
       "published": "Thu, 31 Dec 2026 01:16:09 GMT"
     },
     {
+      "id": "e8a826c17cd72eb7",
+      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+      "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+      "published": "Wed, 30 Dec 2026 16:12:12 GMT"
+    },
+    {
       "id": "f07a8e33ca9e605f",
       "title": "California's Rose Parade postponed for first time ever over relentless storm",
       "source": "BBC",
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
-      "published": "Thu, 31 Dec 2026 02:19:56 GMT"
+      "summary": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning.",
+      "published": "Thu, 31 Dec 2026 14:48:18 GMT"
     },
     {
       "id": "22fd0c9c006e0e74",
@@ -155,15 +218,6 @@
       "published": "Wed, 30 Dec 2026 10:47:35 GMT"
     },
     {
-      "id": "0173cf46ed369237",
-      "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-      "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-      "published": "Wed, 30 Dec 2026 11:56:25 GMT"
-    },
-    {
       "id": "211fcc62cc83e8a2",
       "title": "Watch: On the ground in Cuba after US strikes",
       "source": "BBC",
@@ -200,6 +254,33 @@
       "published": "Wed, 30 Dec 2026 17:22:24 GMT"
     },
     {
+      "id": "6cc16fc448708692",
+      "title": "Why has the US banned Chinese cars?",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+      "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+      "published": "Thu, 31 Dec 2026 15:16:36 GMT"
+    },
+    {
+      "id": "88aa0a374d207634",
+      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+      "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+      "published": "Wed, 30 Dec 2026 19:17:46 GMT"
+    },
+    {
+      "id": "227353d98591a2fc",
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+      "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+      "published": "Wed, 30 Dec 2026 18:49:24 GMT"
+    },
+    {
       "id": "7f8d4ffb3e6e1cf9",
       "title": "The 'quiet' Indian films that made a mark in 2026",
       "source": "BBC",
@@ -207,24 +288,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
       "summary": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
       "published": "Wed, 30 Dec 2026 23:17:53 GMT"
-    },
-    {
-      "id": "c695a92080892ec7",
-      "title": "The end of the world? Why some experts are worried - and others aren't",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-      "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
-      "published": "Wed, 30 Dec 2026 01:03:49 GMT"
-    },
-    {
-      "id": "957574ad63e8308f",
-      "title": "'The space mission that's kept me awake at night'",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
-      "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
-      "published": "Wed, 30 Dec 2026 06:05:25 GMT"
     },
     {
       "id": "4b3bf4347b8fd6fe",
@@ -236,13 +299,31 @@
       "published": "Wed, 30 Dec 2026 11:43:44 GMT"
     },
     {
-      "id": "4407e32cb5d9ba0a",
-      "title": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
+      "id": "a1dfd0cc104b248b",
+      "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
       "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
-      "summary": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
-      "published": "Wed, 30 Dec 2026 03:31:51 GMT"
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+      "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
+      "published": "Thu, 31 Dec 2026 12:06:55 GMT"
+    },
+    {
+      "id": "b2b321e149bd31de",
+      "title": "Household energy bills forecast to fall in spring - but by just 1%",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+      "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+      "published": "Thu, 31 Dec 2026 09:21:59 GMT"
+    },
+    {
+      "id": "4e639be27f944fb5",
+      "title": "Bet365 boss gets £276m payout but profits fall",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+      "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
+      "published": "Thu, 31 Dec 2026 08:11:04 GMT"
     },
     {
       "id": "0579597d382d6fc4",
@@ -252,6 +333,15 @@
       "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
       "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
       "published": "Thu, 31 Dec 2026 00:07:05 GMT"
+    },
+    {
+      "id": "c695a92080892ec7",
+      "title": "The end of the world? Why some experts are worried - and others aren't",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+      "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+      "published": "Wed, 30 Dec 2026 01:03:49 GMT"
     },
     {
       "id": "696ad47df451b270",
@@ -398,51 +488,6 @@
       "published": "Wed, 23 Dec 2026 15:14:00 GMT"
     },
     {
-      "id": "6e48c1f1e40fa634",
-      "title": "China warns of global economic chaos over US chip law",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-      "published": "Fri, 25 Dec 2026 14:01:20 GMT"
-    },
-    {
-      "id": "f13ff7154f03fc61",
-      "title": "Giant airship company goes into administration",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-      "summary": "The company says it has been unable to secure the necessary funding to take it into production.",
-      "published": "Thu, 24 Dec 2026 13:34:28 GMT"
-    },
-    {
-      "id": "27c766ab67cc14cb",
-      "title": "Festive 1p supermarket veg sale causes farmer fury",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-      "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
-      "published": "Tue, 22 Dec 2026 15:02:11 GMT"
-    },
-    {
-      "id": "3a613b3d692e11f8",
-      "title": "Why new US chip controls will be all but impossible to enforce",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-      "published": "Wed, 23 Dec 2026 09:57:01 GMT"
-    },
-    {
-      "id": "ea0f3d647be2bc3c",
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-      "published": "Wed, 23 Dec 2026 12:36:17 GMT"
-    },
-    {
       "id": "80b1f8fea3242c34",
       "title": "We're optimistic about the new Spanish government",
       "source": "BBC",
@@ -560,15 +605,6 @@
       "published": "Tue, 29 Dec 2026 06:28:44 GMT"
     },
     {
-      "id": "d7b207f798dcdcf6",
-      "title": "The woman who went from bankruptcy to helping others with money woes",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
-      "summary": "Joy Edwards, from Huddersfield, says she wants to \"pay it forward\" after her own cash struggles.",
-      "published": "Sun, 27 Dec 2026 07:22:19 GMT"
-    },
-    {
       "id": "27179cdad45769a7",
       "title": "My hometown shows that high streets have to change or die",
       "source": "BBC",
@@ -659,6 +695,15 @@
       "published": "Sat, 26 Dec 2026 00:15:05 GMT"
     },
     {
+      "id": "6e48c1f1e40fa634",
+      "title": "China warns of global economic chaos over US chip law",
+      "source": "BBC",
+      "topic": "Technology",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "published": "Fri, 25 Dec 2026 14:01:20 GMT"
+    },
+    {
       "id": "d4103f1083f655b7",
       "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
       "source": "BBC",
@@ -666,6 +711,15 @@
       "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
       "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
       "published": "Thu, 24 Dec 2026 12:52:12 GMT"
+    },
+    {
+      "id": "ea0f3d647be2bc3c",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "source": "BBC",
+      "topic": "Technology",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "published": "Wed, 23 Dec 2026 12:36:17 GMT"
     },
     {
       "id": "ceda5e9044ee88ae",
@@ -740,6 +794,33 @@
       "published": "Sat, 28 Nov 2026 01:00:00 GMT"
     },
     {
+      "id": "fea5adb0b3b4c43b",
+      "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+      "summary": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
+      "published": "Thu, 31 Dec 2026 12:34:04 GMT"
+    },
+    {
+      "id": "9d2b31e7e452a2f8",
+      "title": "Yellow weather warning for icy surfaces across NI on NYE",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g3z2mggo?at_medium=RSS&at_campaign=rss",
+      "summary": "The warning comes into force at 18:00 GMT on Thursday and is valid until 11:00 on Friday.",
+      "published": "Thu, 31 Dec 2026 11:20:21 GMT"
+    },
+    {
+      "id": "c78c912be601f971",
+      "title": "Record rainfall and summer heatwaves, NI's weather in 2026",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss",
+      "summary": "From the wettest January in almost 150 years to four summer heatwaves, 2026 has been a year of contrasting weather across Northern Ireland.",
+      "published": "Thu, 31 Dec 2026 06:52:41 GMT"
+    },
+    {
       "id": "0ea77d47264d4f2a",
       "title": "England's record-breaking coastal path facing rerouting in battle with sea",
       "source": "BBC",
@@ -776,6 +857,15 @@
       "published": "Wed, 30 Dec 2026 07:25:07 GMT"
     },
     {
+      "id": "957574ad63e8308f",
+      "title": "'The space mission that's kept me awake at night'",
+      "source": "BBC",
+      "topic": "Science",
+      "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+      "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
+      "published": "Wed, 30 Dec 2026 06:05:25 GMT"
+    },
+    {
       "id": "998b0be08ccfddb0",
       "title": "Flooding and power outages as storms hit US coasts",
       "source": "BBC",
@@ -803,103 +893,13 @@
       "published": "Mon, 28 Dec 2026 14:16:14 GMT"
     },
     {
-      "id": "a6dba3b430e94e2f",
-      "title": "US northeast braces for another powerful winter storm",
+      "id": "1d4c34d1ac221656",
+      "title": "What hit the headlines in Sussex this year?",
       "source": "BBC",
       "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
-      "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
-      "published": "Sun, 27 Dec 2026 22:04:40 GMT"
-    },
-    {
-      "id": "003845e95fe127b9",
-      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-      "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-      "published": "Sun, 27 Dec 2026 13:34:38 GMT"
-    },
-    {
-      "id": "91f90098d1e3f2de",
-      "title": "Can putting away digital screens make for a happier life?",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo?at_medium=RSS&at_campaign=rss",
-      "summary": "Many UK adults spend more than four hours online a day - should we do something else with that time?",
-      "published": "Sun, 27 Dec 2026 06:38:24 GMT"
-    },
-    {
-      "id": "1c664f2b5312d482",
-      "title": "US storm continues to disrupt holiday travel",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
-      "published": "Sat, 26 Dec 2026 15:12:08 GMT"
-    },
-    {
-      "id": "dafe3c7263f0a862",
-      "title": "Butterfly numbers booming in an 'unlikely spot'",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o?at_medium=RSS&at_campaign=rss",
-      "summary": "Butterfly numbers are up 60% in an area monitored by volunteers since 1976.",
-      "published": "Wed, 30 Dec 2026 14:14:11 GMT"
-    },
-    {
-      "id": "8541aed9bbc42345",
-      "title": "New woodland on course for half a million trees",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/c68j4d3g3z30o?at_medium=RSS&at_campaign=rss",
-      "summary": "The project aims to increase tree coverage in Lincolnshire, which is among the lowest in the UK.",
-      "published": "Wed, 30 Dec 2026 10:19:59 GMT"
-    },
-    {
-      "id": "fbbd7ee391812405",
-      "title": "What is the state of wildlife and nature in the West?",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/cwdd8dyy6861o?at_medium=RSS&at_campaign=rss",
-      "summary": "The West has enjoyed a number of success stories this year, including the reintroduction of beavers.",
-      "published": "Wed, 30 Dec 2026 06:20:43 GMT"
-    },
-    {
-      "id": "9f3e89c58ceda8a3",
-      "title": "Wildlife shelter to honour farmer",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss",
-      "summary": "The project at Bere Marsh Farm, near Shillingstone, was in memory of livestock farmer John Hawtin.",
-      "published": "Tue, 29 Dec 2026 08:11:52 GMT"
-    },
-    {
-      "id": "0a87f028391a9550",
-      "title": "'Fireball' meteor shower to end the year and start 2027",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/videos/c6qxx005l8xlo?at_medium=RSS&at_campaign=rss",
-      "summary": "Sky watchers can expect a dazzling start to the new year as the Quadrantid meteor shower peaks between 3 and 4 January.",
-      "published": "Tue, 29 Dec 2026 07:06:39 GMT"
-    },
-    {
-      "id": "9fd053d08154d1dc",
-      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss",
-      "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
-      "published": "Sun, 27 Dec 2026 21:44:10 GMT"
-    },
-    {
-      "id": "9fe92311189ab962",
-      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
-      "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
-      "published": "Sun, 27 Dec 2026 19:07:14 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1np9qpqwo?at_medium=RSS&at_campaign=rss",
+      "summary": "Forgotten what happened this year? Here are some of Sussex's biggest stories of 2026.",
+      "published": "Thu, 31 Dec 2026 06:13:34 GMT"
     }
   ],
   "audio_lessons": {
@@ -924,11 +924,11 @@
       "title": "BBC News",
       "description": "실제 뉴스 앵커의 5분 뉴스 보도",
       "feed_url": "https://podcast.voice.api.bbci.co.uk/rss/audio/p002vsmz?api_key=JqAy8fGqi8lpxLsr3WaGxyG31AZ5URMr",
-      "episode_title": "31/12/2026 02:01 GMT",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vgpgss7m8.mp3",
+      "episode_title": "31/12/2026 16:01 GMT",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vgpgsty22.mp3",
       "transcript_url": "",
-      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl1xbgt76n",
-      "published": "Thu, 31 Dec 2026 02:06:00 GMT",
+      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl1xbgvxng",
+      "published": "Thu, 31 Dec 2026 16:06:00 GMT",
       "duration": "300",
       "audio_available": true,
       "transcript_available": false
