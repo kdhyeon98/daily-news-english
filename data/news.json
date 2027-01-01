@@ -1,14 +1,59 @@
 {
-  "updated_at": "2027-01-01T02:44:02.268476+00:00",
+  "updated_at": "2027-01-01T16:36:24.707119+00:00",
   "articles": [
     {
-      "id": "174385392d9621a8",
-      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "id": "e683747af9ea2d33",
+      "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
-      "published": "Fri, 01 Jan 2027 01:43:18 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+      "published": "Fri, 01 Jan 2027 10:41:37 GMT"
+    },
+    {
+      "id": "6dd555cc3a30172d",
+      "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "published": "Fri, 01 Jan 2027 13:10:09 GMT"
+    },
+    {
+      "id": "0f1d1b94c6bded7b",
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "published": "Fri, 01 Jan 2027 16:22:45 GMT"
+    },
+    {
+      "id": "6f7ab794be5b8f72",
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+      "published": "Fri, 01 Jan 2027 15:21:46 GMT"
+    },
+    {
+      "id": "794e4c354d445ab7",
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+      "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+      "published": "Fri, 01 Jan 2027 11:47:07 GMT"
+    },
+    {
+      "id": "759557194f5026d3",
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+      "published": "Fri, 01 Jan 2027 06:13:43 GMT"
     },
     {
       "id": "15372f75db46864e",
@@ -17,25 +62,7 @@
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
       "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "published": "Thu, 31 Dec 2026 23:49:15 GMT"
-    },
-    {
-      "id": "7f0306afe8793d1c",
-      "title": "'The toughest year for Cubans' - BBC reports from Havana",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-      "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-      "published": "Thu, 31 Dec 2026 21:09:02 GMT"
-    },
-    {
-      "id": "e683747af9ea2d33",
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-      "published": "Thu, 31 Dec 2026 21:46:27 GMT"
+      "published": "Fri, 01 Jan 2027 04:10:27 GMT"
     },
     {
       "id": "f5c3bd0675389c9e",
@@ -45,6 +72,15 @@
       "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
       "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
       "published": "Fri, 01 Jan 2027 01:08:55 GMT"
+    },
+    {
+      "id": "8b578f75cf3c4ecd",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "published": "Fri, 01 Jan 2027 02:52:11 GMT"
     },
     {
       "id": "4ac98e53006750fd",
@@ -209,31 +245,31 @@
       "published": "Wed, 30 Dec 2026 11:30:30 GMT"
     },
     {
-      "id": "3089f8c7e3e9069e",
-      "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
+      "id": "e0429e562a725543",
+      "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
-      "summary": "All five crew members are now dead - investigators are trying to determine the cause of the crash.",
-      "published": "Wed, 30 Dec 2026 10:28:38 GMT"
+      "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+      "summary": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.",
+      "published": "Fri, 01 Jan 2027 12:16:53 GMT"
     },
     {
-      "id": "778be0e5044e225c",
-      "title": "Corsican crime figure shot dead in French Riviera",
+      "id": "7f0306afe8793d1c",
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
-      "summary": "Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.",
-      "published": "Wed, 30 Dec 2026 11:50:23 GMT"
+      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+      "published": "Thu, 31 Dec 2026 21:09:02 GMT"
     },
     {
-      "id": "1afc445574e60860",
-      "title": "New Dune film to be released in China despite cancellation of premiere",
+      "id": "fb5deeab8b8fd1a6",
+      "title": "As war drags on, what are Russians' hopes and fears for 2027?",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
-      "summary": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
-      "published": "Wed, 30 Dec 2026 12:51:21 GMT"
+      "url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.",
+      "published": "Fri, 01 Jan 2027 14:39:55 GMT"
     },
     {
       "id": "09cd5a3f829a0eda",
@@ -241,7 +277,7 @@
       "source": "BBC",
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
-      "summary": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
+      "summary": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.",
       "published": "Thu, 31 Dec 2026 22:01:34 GMT"
     },
     {
@@ -335,6 +371,15 @@
       "published": "Wed, 30 Dec 2026 18:49:24 GMT"
     },
     {
+      "id": "cf38c42d9f596266",
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+      "published": "Fri, 01 Jan 2027 10:43:50 GMT"
+    },
+    {
       "id": "a1dfd0cc104b248b",
       "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
       "source": "BBC",
@@ -342,15 +387,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
       "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
       "published": "Thu, 31 Dec 2026 12:06:55 GMT"
-    },
-    {
-      "id": "b2b321e149bd31de",
-      "title": "Household energy bills forecast to fall in spring - but by just 1%",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-      "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-      "published": "Thu, 31 Dec 2026 09:21:59 GMT"
     },
     {
       "id": "4e639be27f944fb5",
@@ -369,6 +405,15 @@
       "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
       "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
       "published": "Thu, 31 Dec 2026 00:07:05 GMT"
+    },
+    {
+      "id": "b2b321e149bd31de",
+      "title": "Household energy bills forecast to fall in spring - but by just 1%",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+      "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+      "published": "Thu, 31 Dec 2026 09:21:59 GMT"
     },
     {
       "id": "ca8471ef906928b7",
@@ -515,24 +560,6 @@
       "published": "Thu, 24 Dec 2026 03:20:17 GMT"
     },
     {
-      "id": "8b29a8cb9400fba0",
-      "title": "US and China agree to extend trade truce by six months",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "published": "Thu, 24 Dec 2026 14:25:11 GMT"
-    },
-    {
-      "id": "1c361bcaa3d0e84d",
-      "title": "Pet owners given more information on vet costs as reforms kick in",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-      "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
-      "published": "Wed, 23 Dec 2026 15:14:00 GMT"
-    },
-    {
       "id": "80b1f8fea3242c34",
       "title": "We're optimistic about the new Spanish government",
       "source": "BBC",
@@ -623,40 +650,40 @@
       "published": "Fri, 27 Nov 2026 00:02:19 GMT"
     },
     {
-      "id": "80e2a13ab4b5d9af",
-      "title": "Will I get the £100 energy payment and when will I receive it?",
-      "source": "BBC",
-      "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss",
-      "summary": "Here is what you need to know about the payment that millions will receive from January.",
-      "published": "Fri, 01 Jan 2027 01:36:19 GMT"
-    },
-    {
       "id": "ea4a6f618532f789",
-      "title": "Four things to consider as energy prices soar",
+      "title": "Energy bills are soaring - here are four things you can do",
       "source": "BBC",
       "topic": "Business",
       "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
       "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
-      "published": "Fri, 01 Jan 2027 01:34:37 GMT"
+      "published": "Fri, 01 Jan 2027 09:15:44 GMT"
     },
     {
       "id": "c7355635153ae2e0",
-      "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
+      "title": "It's now easier to end a subscription - here's how to do it",
       "source": "BBC",
       "topic": "Business",
       "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
       "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
-      "published": "Fri, 01 Jan 2027 00:15:13 GMT"
+      "published": "Fri, 01 Jan 2027 08:59:50 GMT"
     },
     {
-      "id": "cf38c42d9f596266",
-      "title": "Energy bills rise for millions as new price cap kicks in",
+      "id": "f12545f723c3602b",
+      "title": "Why it's getting easier to end your subscriptions",
       "source": "BBC",
       "topic": "Business",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-      "summary": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
-      "published": "Fri, 01 Jan 2027 00:03:35 GMT"
+      "url": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss",
+      "summary": "Why it's getting easier to end your subscriptions",
+      "published": "Fri, 01 Jan 2027 06:41:47 GMT"
+    },
+    {
+      "id": "68f5dd9c046f5ad2",
+      "title": "Could you be entitled to a £100 energy payment?",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss",
+      "summary": "Up to 20 million households in England will get a £100 payment to help with their energy bills this month. From January, a typical energy bill is will rise by 26%. Therefore many people will still feel worse off despite the payment.",
+      "published": "Fri, 01 Jan 2027 06:18:08 GMT"
     },
     {
       "id": "27179cdad45769a7",
@@ -776,11 +803,11 @@
       "published": "Wed, 23 Dec 2026 12:36:17 GMT"
     },
     {
-      "id": "a21c293310493f3d",
+      "id": "ceda5e9044ee88ae",
       "title": "Tech Life",
       "source": "BBC",
       "topic": "Technology",
-      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
       "summary": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
       "published": "Tue, 29 Dec 2026 20:30:00 GMT"
     },
@@ -848,13 +875,13 @@
       "published": "Sat, 28 Nov 2026 01:00:00 GMT"
     },
     {
-      "id": "0218f56f5b7d9da6",
-      "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+      "id": "fea5adb0b3b4c43b",
+      "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
       "source": "BBC",
       "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
-      "summary": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history.",
-      "published": "Thu, 31 Dec 2026 19:11:20 GMT"
+      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+      "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+      "published": "Fri, 01 Jan 2027 15:42:07 GMT"
     },
     {
       "id": "ada96f44d1c571ea",
@@ -863,43 +890,16 @@
       "topic": "Science",
       "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
       "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "published": "Thu, 31 Dec 2026 17:53:40 GMT"
+      "published": "Fri, 01 Jan 2027 15:17:33 GMT"
     },
     {
-      "id": "fea5adb0b3b4c43b",
-      "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
+      "id": "19b5a6ab3344eea7",
+      "title": "Storm Eric brings snow and ice warnings for parts of UK",
       "source": "BBC",
       "topic": "Science",
-      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-      "summary": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
-      "published": "Thu, 31 Dec 2026 12:34:04 GMT"
-    },
-    {
-      "id": "9d2b31e7e452a2f8",
-      "title": "Yellow weather warning for icy surfaces across NI on NYE",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/cw622g3z2mggo?at_medium=RSS&at_campaign=rss",
-      "summary": "The warning comes into force at 18:00 GMT on Thursday and is valid until 11:00 on Friday.",
-      "published": "Thu, 31 Dec 2026 11:20:21 GMT"
-    },
-    {
-      "id": "c78c912be601f971",
-      "title": "Record rainfall and summer heatwaves, NI's weather in 2026",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss",
-      "summary": "From the wettest January in almost 150 years to four summer heatwaves, 2026 has been a year of contrasting weather across Northern Ireland.",
-      "published": "Thu, 31 Dec 2026 06:52:41 GMT"
-    },
-    {
-      "id": "0ea77d47264d4f2a",
-      "title": "England's record-breaking coastal path facing rerouting in battle with sea",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
-      "summary": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
-      "published": "Thu, 31 Dec 2026 00:10:50 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+      "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
+      "published": "Fri, 01 Jan 2027 12:47:33 GMT"
     }
   ],
   "audio_lessons": {
@@ -924,11 +924,11 @@
       "title": "BBC News",
       "description": "실제 뉴스 앵커의 5분 뉴스 보도",
       "feed_url": "https://podcast.voice.api.bbci.co.uk/rss/audio/p002vsmz?api_key=JqAy8fGqi8lpxLsr3WaGxyG31AZ5URMr",
-      "episode_title": "01/01/2027 02:01 GMT",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vgpgsw4jc.mp3",
+      "episode_title": "01/01/2027 16:01 GMT",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vgpgsxtz5.mp3",
       "transcript_url": "",
-      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl1xbgx43r",
-      "published": "Fri, 01 Jan 2027 02:06:00 GMT",
+      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl1xbgytkk",
+      "published": "Fri, 01 Jan 2027 16:06:00 GMT",
       "duration": "300",
       "audio_available": true,
       "transcript_available": false
