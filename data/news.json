@@ -1,32 +1,41 @@
 {
-  "updated_at": "2027-01-01T16:36:24.707119+00:00",
+  "updated_at": "2027-01-02T02:41:20.179800+00:00",
   "articles": [
     {
-      "id": "e683747af9ea2d33",
-      "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-      "published": "Fri, 01 Jan 2027 10:41:37 GMT"
-    },
-    {
       "id": "6dd555cc3a30172d",
-      "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
       "source": "BBC",
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-      "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
-      "published": "Fri, 01 Jan 2027 13:10:09 GMT"
+      "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "published": "Fri, 01 Jan 2027 17:37:50 GMT"
+    },
+    {
+      "id": "0f6c73c345781c3e",
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+      "published": "Fri, 01 Jan 2027 17:12:38 GMT"
+    },
+    {
+      "id": "4761c0f5fb6e0cce",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "published": "Fri, 01 Jan 2027 18:18:02 GMT"
     },
     {
       "id": "0f1d1b94c6bded7b",
-      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
       "source": "BBC",
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
       "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-      "published": "Fri, 01 Jan 2027 16:22:45 GMT"
+      "published": "Fri, 01 Jan 2027 22:20:53 GMT"
     },
     {
       "id": "6f7ab794be5b8f72",
@@ -38,6 +47,15 @@
       "published": "Fri, 01 Jan 2027 15:21:46 GMT"
     },
     {
+      "id": "157a93b234be8f32",
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+      "published": "Fri, 01 Jan 2027 23:42:46 GMT"
+    },
+    {
       "id": "794e4c354d445ab7",
       "title": "In pictures: World rings in new year with spectacular celebrations",
       "source": "BBC",
@@ -47,13 +65,22 @@
       "published": "Fri, 01 Jan 2027 11:47:07 GMT"
     },
     {
-      "id": "759557194f5026d3",
-      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "id": "4af59a20ddcbb37e",
+      "title": "Truck explosion in New York City injures eight people",
       "source": "BBC",
       "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-      "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-      "published": "Fri, 01 Jan 2027 06:13:43 GMT"
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+      "published": "Fri, 01 Jan 2027 20:38:39 GMT"
+    },
+    {
+      "id": "f0985852d136cd9e",
+      "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "source": "BBC",
+      "topic": "World",
+      "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+      "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+      "published": "Fri, 01 Jan 2027 19:52:32 GMT"
     },
     {
       "id": "15372f75db46864e",
@@ -75,12 +102,12 @@
     },
     {
       "id": "8b578f75cf3c4ecd",
-      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
       "source": "BBC",
       "topic": "World",
       "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-      "published": "Fri, 01 Jan 2027 02:52:11 GMT"
+      "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+      "published": "Fri, 01 Jan 2027 21:48:47 GMT"
     },
     {
       "id": "4ac98e53006750fd",
@@ -216,33 +243,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
       "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
       "published": "Fri, 01 Jan 2027 02:43:08 GMT"
-    },
-    {
-      "id": "22fd0c9c006e0e74",
-      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-      "published": "Wed, 30 Dec 2026 15:32:19 GMT"
-    },
-    {
-      "id": "6cc44bfcea6df295",
-      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-      "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
-      "published": "Wed, 30 Dec 2026 08:25:19 GMT"
-    },
-    {
-      "id": "3ce67dbff0207809",
-      "title": "Resident investigated after eight killed in German building collapse",
-      "source": "BBC",
-      "topic": "World",
-      "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
-      "summary": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
-      "published": "Wed, 30 Dec 2026 11:30:30 GMT"
     },
     {
       "id": "e0429e562a725543",
@@ -414,6 +414,15 @@
       "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
       "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
       "published": "Thu, 31 Dec 2026 09:21:59 GMT"
+    },
+    {
+      "id": "22fd0c9c006e0e74",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "source": "BBC",
+      "topic": "Business",
+      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+      "published": "Wed, 30 Dec 2026 15:32:19 GMT"
     },
     {
       "id": "ca8471ef906928b7",
@@ -875,31 +884,22 @@
       "published": "Sat, 28 Nov 2026 01:00:00 GMT"
     },
     {
-      "id": "fea5adb0b3b4c43b",
-      "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
+      "id": "fb9634bd7b9aea13",
+      "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
       "source": "BBC",
       "topic": "Science",
-      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-      "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
-      "published": "Fri, 01 Jan 2027 15:42:07 GMT"
-    },
-    {
-      "id": "ada96f44d1c571ea",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "source": "BBC",
-      "topic": "Science",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "published": "Fri, 01 Jan 2027 15:17:33 GMT"
+      "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
+      "summary": "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.",
+      "published": "Sat, 02 Jan 2027 01:17:07 GMT"
     },
     {
       "id": "19b5a6ab3344eea7",
-      "title": "Storm Eric brings snow and ice warnings for parts of UK",
+      "title": "Storm Eric brings snow and ice for parts of the UK",
       "source": "BBC",
       "topic": "Science",
       "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-      "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
-      "published": "Fri, 01 Jan 2027 12:47:33 GMT"
+      "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.",
+      "published": "Sat, 02 Jan 2027 00:36:58 GMT"
     }
   ],
   "audio_lessons": {
@@ -924,11 +924,11 @@
       "title": "BBC News",
       "description": "실제 뉴스 앵커의 5분 뉴스 보도",
       "feed_url": "https://podcast.voice.api.bbci.co.uk/rss/audio/p002vsmz?api_key=JqAy8fGqi8lpxLsr3WaGxyG31AZ5URMr",
-      "episode_title": "01/01/2027 16:01 GMT",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vgpgsxtz5.mp3",
+      "episode_title": "02/01/2027 02:01 GMT",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msm0vgpgsz1fg.mp3",
       "transcript_url": "",
-      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl1xbgytkk",
-      "published": "Fri, 01 Jan 2027 16:06:00 GMT",
+      "episode_url": "http://www.bbc.co.uk/programmes/w1730nl1xbh010v",
+      "published": "Sat, 02 Jan 2027 02:06:00 GMT",
       "duration": "300",
       "audio_available": true,
       "transcript_available": false
